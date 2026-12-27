@@ -1,0 +1,23 @@
+{
+    "userId": "p019",
+    "profile": {
+        "age": "68",
+        "gender": "先生",
+        "education": "專科/大學",
+        "hometown": "瑞芳",
+        "nativeLanguageOther": "",
+        "speechHealth": ""
+    },
+    "deviceInfo": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "deviceType": "Desktop",
+        "label": "N/A",
+        "sampleRate": "N/A",
+        "channelCount": "N/A",
+        "mimeType": "N/A",
+        "autoGainControl": "N/A",
+        "noiseSuppression": "N/A",
+        "echoCancellation": "N/A"
+    },
+    "submissionTimestamp": "2026-02-09T06:25:18.478Z"
+}

@@ -1,0 +1,216 @@
+
+<S002:A> kong2<gloss =2 "say,tell, talk:Verb"> chhai2kiu5<gloss = "start:Verb"> si7<gloss = "is:Copula"> a2ne1<gloss = "in this manner:Predicate modifier> lah3<gloss = "Sentence terminal">
+   "Speaking of plastic bouquet, it is like this..."
+
+<S002:A> in1ui7<gloss = "because:Clause connector"> sng3<gloss = "count:Verb"> kong1<gloss = "say,tell, talk:Verb"> chu7cho3<gloss = "produce:Verb"> hoN1<gloss = "Filler"> pun2lai5<gloss = "originally:Predicate modifier"> [tong1lu4]<gloss = "access:Noun"> hoN1<gloss = "Filler"> beh4<gloss = "want, wish:Verb"> kiaN1<gloss = "walk:Verb"> chhut4 lai<gloss = "exit:Verb"> bo5<gloss = "Negation"> kan2tan4<gloss = "easy:Stative verb"> lah3<gloss = "Sentence terminal">  
+   "It is not easy to produce and have a distribution channel."
+
+<S002:A> bo5<gloss = "Negation"> kan2tan4<gloss = "easy:Stative verb"> chim2ma<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> kong2<gloss = "say,tell, talk:Verb"> in1ui7 <gloss = "because:Clause connector"> kong2<gloss = "say,tell, talk:Verb"> kah4<gloss = "accompany, go along with:Verb"> chia1<gloss = "here:Place word"> e5<gloss = "Attributive marker"> gin2a2<gloss = "child:Noun"> kong2<gloss = "say,tell, talk:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive> lai5<gloss = "come:Verb"> [shang4wang3]<gloss = "log on to the internet">
+   "It is not easy. Now I am talking about this. I told my children that we do that on the internet."
+
+<S002:A> le7<gloss = "Progressive marker"> [kai1wang3ye4]<gloss = "set up a webpage"> tai7ke1<gloss = "everybody:Pronoun"> long2<gloss = "all:Predicate modifier"> kong2<gloss = "say,tell, talk:Verb"> m5<gloss = "Negation"> ho2<gloss = "good:Stative verb"> lah3<gloss = "Sentence terminal"> o1<gloss = "Filler"> [wang3ye4]<gloss = "webpage"> m5<gloss = "Negation"> ho2<gloss = "good:Stative verb">
+   "Everybody said that having a webpage is not good. It's not good to have a webpage."
+
+<S002:A> bo5hau7<gloss = "useless:Stative verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal"> kiatko2<gloss = "as a result:Preicate modifier"> [chuo4wu4]<gloss = "mistake"> a2<gloss = ><gloss = "Clause connector"> si7<gloss = "is:Copula"> goa2<gloss = "I:1st Pronoun SG"> khah4<gloss = "more:Comparative marker"> khiau2<gloss = "smart:Stative verb">
+   "It is useless. However, it was wrong. I am the one who is smarter."
+
+<S002:A> goa2<gloss = "I:1st Pronoun SG"> lo5boe7<gloss = "at the end:Predicate modifier"> siuN1<gloss = "think:Verb"> siuN1<gloss = "think:Verb"> e5<gloss = "Attributive marker"> tui3<gloss = "start:Verb"> cho3<gloss = "make, do:Verb"> [wang3ye4]<gloss = "webpage"> khai7si7<gloss = "start:Verb"> choan5po7<gloss = "all:Predicate modifier"> chu1liau7<gloss = "data:Noun"> goa2<gloss = "I:1st Pronoun SG"> lok8 <gloss="fall:Verb"> khi3<gloss = "go:Verb"> choan5<gloss = "prepar:Verb"> ham4<gloss = "and:Connector"> ji7<gloss = "word:Noun"> long2<gloss = "all:Predicate modifier"> goa2<gloss = "I:1st Pronoun SG"> ka1ki7<gloss = "self:Pronoun"> goa2<gloss = "I:1st Pronoun SG"> ka1ki7<gloss = "self:Pronoun"> chhu2li2<gloss = "manage:Verb">
+   "At the end, I thought again and again. I prepared for everything:from making a webpage to all of the data, including words."
+
+<S002:A> chhu2li2<gloss = "manage:Verb"> kah4<gloss = "reach:Verb"> ho2<gloss = "good:Stative verb"> ka2na2<gloss = "only:Predicate modifier"> kio3<gloss = "ask:Verb"> [zuo4 wang3ye4]<gloss = "making webpage"> ka2na2<gloss = "only:Predicate modifier"> kah4<gloss = "company, go along with:Verb"> cho3<gloss = "make, do:Verb"> [jian3dan1de1 cao3gao3 er2i3]<gloss = "simple draft only"> kiat4ko2<gloss = "as a result:Preidcate modifier"> chhut4 khi3<gloss = "exit:verb; go:Verb"> to2<gloss = "then:Clause connector"> bo5<gloss = "Negation"> kang7<gloss = "same:Stative verb"> ah2 <gloss= "Sentence final particle">
+   "When everything was ready, I asked the one who made webpages to make an easy draft for me. As a result, it was different on the market."
+
+<S002:A> [wan2quan2 yi4bai3ba1shi2 du4 gai3bian4] <gloss="[It changed as if it turned around 180 degree]">
+   "It changed as if it turned around 180 degree."
+
+<S002:A> goa2<gloss = "I:1st Pronoun SG"> chim2ma<gloss = "now:Time word"> choan5<gloss = "the whole:Determiner"> seng2<gloss = "province:Noun"> hoN1<gloss = "Filler"> [quan2sheng3]<gloss = "the whole province"> choan5po7<gloss = "entirely:Predicate modifier"> long2<gloss = "all:Predicate modifier"> goa2<gloss = "I:1st Pronoun SG"> e5<gloss = "Attributive marker"> thian4ha7<gloss = "world:Noun">
+   "Now the whole province is my world."
+
+<S002:A> tan2si7<gloss = "but:Clause connector"> goa2<gloss = "I:1st Pronoun SG"> cho3<gloss = "make, do:Verb"> ko1kip4<gloss = "high class:Stative verb"> e5<gloss = "Attributive marker">
+   "However, I make high quality products."
+
+<S002:A> goa2<gloss = "I:1st Pronoun SG"> chhu3mng5<gloss = "go out:Verb"> hoN1<gloss = "Filler"> tin2tang7<gloss = "move:Verb"> lok8 <gloss="fall:Verb"> khi3<gloss = "go:Verb"> long2<gloss = "all:Predicate modifier"> ai3<gloss = "need to:Verb"> chiuN7<gloss = "over:Verb"> kui2lo7<gloss = "Classifier"> chhin4<gloss = "thousand:Noun"> chiah4<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> cho3<gloss = "make, do:Verb"> bo5<gloss = "Negation"> bo5<gloss = "Negation"> chhu4mng5<gloss = "go out:Verb"> e5<gloss = "Attributive marker">
+   "I would go out only when there are thousands dollars to earn; otherwise, I wouldn't go out."
+
+<S002:A> chhut4li2<gloss = "go out:Verb"> koh4<gloss ="furthermore:Predicate modifier"> [shou4 ren2jia1]<gloss = "[being respected]">
+   "When I go out, people respect me."
+
+<S002:B> kui2a1 <gloss = "Classifier"> chhin4  <gloss = "thousand:Noun"> lui2 <gloss= "Classifier"> hioh8  <gloss = "Question marker"> 
+   "thousands of bouquets?"
+
+<S002:A> heN1<gloss = "Filler"> 
+   "yes"
+   
+<S002:A> m5<gloss = "Negation"> si7<gloss = "is:Copula"> kui2a1<gloss = "Classifier"> chhin4<gloss = > lui2<gloss = "Classifier"> kui2a1<gloss = "Classifier"> chhin4<gloss = "thousand:Noun"> kho1<gloss = "Classifier"> chiah4<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> than3<gloss = "earn:Verb">
+   "No. It's not thousands of bouquet. Only when there are thousands of dollars would I go to make."
+
+   "Moreover, when I go out and I am going to get profit from people. People give me money happily and say Mr. Wang, thank you. Something like this."
+   [er2qie3 chu1men2 de1hua4 zhuan4 ren2jia1 de1 qian2 shi4 ren2jia1]<gloss = "And we go out to earn money from people."> hoN1 <gloss= "Filler"> beh4<gloss = "want, wish:Verb"> theh8<gloss = "take:Verb"> chiN5<gloss = "money:Noun"> ho7<gloss = "give:Verb"> li2<gloss = "you:2nd Pronoun SG"> a2ne1<gloss = "in this manner:Predicate modifier"> hoan4hoan4hi2hi2<gloss = "joyful:Stative verb"> o1<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifier"> [wang2xian1sheng1 xie4xie4 ni3]<gloss = "Mr. Wang, thank you."> a2ne1<gloss = "in this manner:Predicate modifier">  
+
+<S002:A> "theh8"<gloss = "take:Verb"> kah4<gloss = "reach:Verb"> chhiu2<gloss = "hand:Noun"> e5<gloss = "Attributive marker"> lai5<gloss = "come:Verb"> goa2<gloss = "I:1st Pronoun SG"> chiok4<gloss = "very:Intensifier"> hoan4hi2<gloss = "happy:Stative verb"> e5<gloss = "Attributive marker">
+   "When (the money) was in my hands, I was very happy."
+
+<S002:A> sui2jian5<gloss = "although:Clause connector"> bok8chiN1<gloss = "at present:Predicate modifier"> bo5<gloss = "Negation"> than3<gloss = "earn:Verb"> chin4<gloss = "very:Intensifier"> che7<gloss = "much, many:Stative verb"> chiN1<gloss = "money:Noun"> lah3<gloss = "Sentence terminal">
+   "Although I haven't made a lot of money so far."
+
+<S002:A> tan7si7<gloss = "but:Clause connector"> goa2<gloss = "I:1st Pronoun SG"> [hen3 goa1xing4 zhen1de1 hen3 gao1xing4]<gloss = "[I am happy; I am really happy]">
+   "However, I am very happy, really happy."
+
+<S002:B> li2 <gloss = "you:2nd Pronoun SG"> e7tang3  <gloss = "can:Auxiliary"> theh8  <gloss = "take:Verb"> le7  <gloss = "Progressive marker">  i2 <"you:2nd Pronoun SG"> u5  <gloss = "have:Verb">  kau3  <gloss = "enough:Stative verb"> tng5 <gloss = "long:Stative verb"> li1 <gloss = "you:2nd Pronoun SG"> iong4  <gloss = "use:Verb"> theh8  <gloss = "take:Verb"> le7  <gloss = "Progressive marker">
+   "You can hold it. It is long enough. You hold it."
+
+<S002:A> [zhen1de5 hen3 gao1xing4 la1]<gloss = "[I am really happy]">
+   "Really happy"
+
+<S002:A> an2na1<gloss = "how:Question word"> kong2<gloss = "say,tell, talk:Verb"> li2<gloss = "you:2nd Pronoun SG"> chai1<gloss = "know:Verb"> bo5<gloss = "Negation">
+   "Do you know why?"
+
+<S002:A> siong7<gloss = "the most:Intensifier"> khi2ma3<gloss = "at least:Predicate modifier"> hoN1<gloss = "Filler"> m5<gloss = "Negation"> si7<gloss = "is:Copula"> kong2<gloss = "say,tell, talk:Verb"> lang5<gloss = "people:Noun"> si7<gloss = "is:Copula"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> [cheng2jiu4gan3]<gloss = "the sense of accomplishment"> nia7<gloss = "only:Predicate modifier"> hoN1<gloss = "Filler">
+   "At least, it is not just about the sense of achivement."
+
+<S002:A> he1<gloss = "that:Demonstrative"> chhiouN1<gloss = "like:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> chhu4khi3<gloss = "exit:Verb; go:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> hoN1<gloss = "Filler"> goaN1<gloss = "we:1st Pronoun PL inclusive"> a2ne1<gloss = "in this manner:Predicate modifier"> chhut4 khi3<gloss = "exit:Verb; go:Verb"> a2ne1<gloss = "in this manner:Predicate modifier">  hoN1<gloss = "Filler">
+   "It's like when we go out..."
+
+<S002:A> [yin2hang2]<gloss = "[bank]"> a1<gloss = "Filler"> ho2<gloss = "good:Stative verb"> [gong2jia1 ji1guan1]<gloss = "[government agencies]"> chhiouN1<gloss = "like:Verb"> inN2<gloss = "they:3rd Pronoun PL"> he1<gloss = "that:Demonstrative"> [jiao4yu4bu4]<gloss = "[Ministry of Education]"> e5<gloss = "Attributive marker">
+   "Bank or government agencies like the Ministry of Education."
+
+<S002:A> liN2<gloss = "you:2nd Pronoun PL"> he1<gloss = "that:Demonstrative"> [jiao4yu4bu4]<gloss = "[Ministry of Education]"> [guan1yuan2]<gloss = "[officials]"> goaN2<gloss = "we:1st Pronoun PL inclusive"> chim2ma<gloss = "now:Time word"> ma7<gloss = "also, too:Predicate modifier"> in1<gloss = "they:3rd Pronoun PL"> ma7<gloss = "also, too:Predicate modifier"> u5<gloss = "have:Verb"> goa2<gloss = "I:1st Pronoun SG"> e5<gloss = "Attributive marker"> chu1liau7<gloss = "data:Noun"> goa2<gloss = "I:1st Pronoun SG"> ma7<gloss = "also, too:Predicate modifier"> u5<gloss = "have:Verb"> i1<gloss = "he/she/it:3rd Pronoun SG> e5<gloss = "Attributive marker"> chu1liau7<gloss = "data:Noun"> hoN1<gloss = "Filler"> goaN2<gloss = "we:1st Pronoun PL inclusive> ma7<gloss = "also, too:Predicate modifier"> thang4ho2<gloss = "can:Auxiliary"> phah4<gloss = "dial:Verb"> tian7oe7<gloss = "telephone:Noun"> ho7<gloss = "give:Verb"> i1<gloss = "him/her:3rd Pronoun SG">
+   "The officials in the Ministry of Education got my number and I also got their numbers. I can phone them."
+
+<S002:A> [jiao1tong1bu4]<gloss = "[Ministry of Transportation and Communications]"> ma7<gloss = "also, too:Predicate modifier"> u5<gloss = "have:Verb"> tioh8<gloss = "correct:Stative verb"> bo5<gloss = "Negation">
+   "And also the Ministry of Transportation and Communications."
+
+<S002:A> goaN2<gloss = "we:1st Pronoun PL inclusive"> he1<gloss = "that:Demonstrative"> chit8<gloss = "one:Number"> si3ke3<gloss = "everywhere:Pronoun"> koh4<gloss = "furthermore:Predicate modifier"> chit8<gloss = "one:Number"> koa2<gloss = "Classifier"> in1<gloss = "they:3rd Pronoun PL"> chit8<gloss = "one:Number"> koa2<gloss = "Classifier"> he1<gloss = "that:Demonstrative">
+   "There is also some stuff everywhere."
+
+<S002:A> tin2<gloss = "top:Place word"> bin7tin2<gloss = "top:Place word"> koan5<gloss = "high:Stative verb"> e5<gloss = "Attributive marker"> hia1<gloss = "there:Place word"> chit8<gloss = "one:Number"> koa2<gloss = "Classifier"> [da4xue2 jiao4shou4]<gloss = "university professors">
+   "There are some professors in universities."
+
+<S002:A> tioh8<gloss = "correct:Stative verb"> bo5<gloss = "Negation"> khoan2<gloss = "see:Verb"> tioh8<gloss = "Perfective marker"> lan2<gloss = "we:1st Pronoun PL inclusive"> e5<gloss = "Attributive marker"> mih8kiaN7<gloss = "thing:Noun"> ai3<gloss = "need to:Verb"> chan3<gloss = "great:Stative verb"> sui2<gloss = "pretty:Stative verb">
+   "Right? When (they) see our products, love, great, pretty."
+
+<S002:A> e5<gloss = "Filler"> a2<gloss = "Filler"> [tai2zhong1 ze3me5 you3 zhe4zhong3 dong1xi1 a5]<gloss = "[How come there is something like this in Taichung?]"> [zhe4ge5 bu2zai4 tai2bei3 zai4] <gloss = "[How come this is not made in Taipei?]">
+   "Heh? How come there is something like this in Taichung?"
+
+<S002:A> [zhe4ge5 bu2zai4 tai2bei3 zai4] <gloss="[How come this is not made in Taipei]"> haN1<gloss = "Filler"> [long2jing3 xiang1]<gloss = "[Long Jing xiang]">
+   "How come this is not made in Taipei? What? Long Jing?"
+
+<S002:A> [xiang1xia4]<gloss = "[country side]"> o5<gloss = "Filler">
+   "It's a countryside!"
+
+<S002:A> a2ne1<gloss = "in this manner:Predicate modifier"> ne3<gloss = "Filler"> [zhen1 de5]<gloss = "[really]"> li1<gloss = "you:2nd Pronoun SG"> mng7<gloss = "ask:Verb"> i1<gloss = "you:2nd Pronoun SG">
+   "It's like this. Really. You can ask her."
+
+<S002:A> [zhong1zheng3 ji4nian4tang2]<gloss = "[CKS Memorial Hall]"> lai7te2<gloss = "inside:Place word"> he1<gloss = "that:Demonstrative"> [bo2shi4]<gloss = "[doctor]"> he1<gloss = "that:Demonstrative"> [bo2shi4]<gloss = "[doctor]"> neh4<gloss = "Sentence final particle">
+   "It is in CKS Memorial Hall. He is a doctor. He is a doctor."
+
+<S002:A> he1<gloss = "that:Demonstrative"> lan2<gloss = "we:1st Pronoun PL inclusive> lan2<gloss = "we:1st Pronoun PL inclusive> lan2<gloss = "we:1st Pronoun PL inclusive> he1<gloss = "that:Demonstrative"> ho7<gloss = "is named:Verb"> cho3<gloss = "make, do:Verb"> chiong4hoa3<gloss = "Pronoun:Place name"> lang5<gloss = "person:Noun">
+   "He is from Zhanghua."
+
+<S002:A> i1<gloss = "he/she/it:3rd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> haN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> [guan3zhang3]<gloss = "curator"> neh4<gloss = "Sentence final particle">
+   "He said, huh? He is a curator."
+
+<S002:A> haN1<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> [meishi]<gloss = "[name card]"> theh8<gloss = "take:Verb"> ho7<gloss = "give:Verb"> i1<gloss = "he/she/it:3rd Pronoun SG"> a5<gloss = "question marker">
+   "huh? You gave him the name card. huh?"
+
+<S002:A> [xiang1xia4 long2jing3 xiang1] <gloss= "[countryside Long Jing]"> o1<gloss = "Filler">
+   "Countryside? Long Jing?"
+
+<S002:A> che1<gloss = "this:Specifier"> m5<gloss = "Negation"> ti7<gloss = "Preposition"> tai5pak5<gloss = "Taipei:Place name"> cho3<gloss = "make, do:Verb"> li2<gloss = "you:2nd Pronoun SG"> chau2<gloss = "run:Verb"> khi3<gloss = "go:Verb"> chau2<gloss = "run:Verb"> khi3<gloss = "go:Verb"> [xiang1xia4]<gloss = "[countryside]"> tioh8<gloss = "correct:Stative verb"> bo5<gloss = "Negation">
+   "Why don't you manufacture (the bouquets) in Taipei? You ran to the countryside?"
+
+<S002:A> khoaN3<gloss = "see, watch, look:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> u5<gloss = "have:Veerb"> chhu3bi1<gloss = "interesting:Stative verb">
+   "Isn't it interesting?"
+
+<S002:A> tan7si7<gloss = "but:Clause connector"> li2<gloss = "you:2nd Pronoun SG"> e7ki3tit4<gloss = "remember:Verb"> bo5 <gloss = "Negation"> iau3kin3<gloss = "important:Stative verb">
+   "However, remember, it is okay."
+
+<S002:A> [wo3 man4man4 lai2]<gloss = "[I take my time]">
+   "I take my time."
+
+<S002:A> goa2<gloss = "I:1st Pronoun SG"> chit4<gloss = "this:Specifier"> chun7<gloss = "time:Time word"> cho3<gloss = "make, do:Verb"> e5<gloss = "Attributive marker"> si7<gloss = "is:Copula">
+   "Now what I am making is..."
+
+<S002:A> kong2<gloss = "say,tell, talk:Verb"> khi2 <gloss="rise:Verb"> lai5 <gloss="come:Verb"> hoN1<gloss = "Filler"> chha1put4to1<gloss = "approximately:Predicate modifier">
+   "When it comes to this, it is about..."
+
+<S002:A> [da4da4 xiao3xiao3]<gloss = "[big and small]"> lah3<gloss = "Sentence terminal"> chhiouN1<gloss = "like:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> mui2<gloss = "each:Pronoun">
+   "more or less something like this"
+
+<S002:A> mui2<gloss = "each:Pronoun"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> khah4<gloss = "more:Comparative marker"> khah4<gloss = "more:Comparative marker"> khah4<gloss = "more:Comparative marker"> [ting3jian1]<gloss = "excellent"> e5<gloss = "Attributive marker"> lah3<gloss = "Sentence terminal"> in4ui7<gloss = "because:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive"> e5<gloss = "Attributive marker"> kui3<gloss = "expensive:Stative verb"> lah3<gloss = "Sentence terminal">
+   "Each of...it is more on the top, because ours is more expensive."
+
+<S002:A> khah4<gloss = "more:Comparative marker"> [ting3jian1]<gloss = "excellent"> e5<gloss = "Attributive marker"> long2<gloss = "all:Predicate modifier"> cha1<gloss = "almost:Predicate modifier"> iong7<gloss = "use:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> e5<gloss = "Attributive marker"> lah3<gloss = "Sentence terminal">
+   "Those that are better use ours."
+
+<S002:A> [yin2hang2]<gloss = "[bank]"> lo2<gloss = "Filler"> [xue2xiao4]<gloss = "[school]"> lo2<gloss = "Filler">
+   "Banks, schools, etc."
+
+<S002:A> a2<gloss = "Filler"> [gong1jia1 ji1guan1]<gloss = "[governement agencies]"> lo2<gloss = "Filler">
+   "Government agencies."
+
+<S002:A> long2<gloss = "all:Predicate modifier"> ma7<gloss = "also, too:Predicate modifier"> iong7<gloss = "use:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> e5<gloss = "Attributive marker"> tioh8<gloss = "correct:Stative verb"> bo5<gloss = "Negation">
+   "They all use ours."
+
+<S002:A> a2ne1<gloss = "in this manner:Predicate modifier"> sng3<gloss = "count:Verb"> khi2 <gloss="rise:Verb"> lai5 <gloss="come:Verb"> si7<gloss = "is:Copula"> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> bai3<gloss = "bad:Stative verb"> lah3<gloss = "Sentence terminal">
+   "It is not bad like this."
+
+<S002:A> so2i1<gloss = "therefore:Clause connector"> lang5<gloss = "people:Noun"> hoN1<gloss = "Filler"> [you3shi2hou4]<gloss = "[sometimes]"> hoN1<gloss = "Filler">
+   "Thus, sometimes, people..."
+
+<S002:A> [qiong2 ze2 bian4 bian4 ze2 tong1] <gloss = "[There is always a solution]">
+   "Where there's a will, there is a way."
+
+<S002:A> ai3<gloss = "need to:Verb"> u5<gloss = "have:Verb"> hit4<gloss = "that:Demonstrative"> chiong2<gloss = "Classifier"> nai7siN3<gloss = "patience:Noun"> a2<gloss = "Filler"> kah4<gloss = "accompany, go along:Verb> with:Verb" he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> [fa1hui1 na4ge1 zhuan1chang2]<gloss = "[do what you are good at]"> hoN1<gloss = "Filler">
+   "We need to have the patience and do whatever we are good at."
+
+<S002:A> [you2shi2hou4 e3 hen3 hao3 wa5]<gloss = "[sometimes it is funny]">
+   Sometimes it is funny."
+
+<S002:A> a2<gloss ="Clause connector"> chhiouN1<gloss = "like:Verb"> tan3<gloss = "Preposition"> chhu3<gloss = "home:Noun"> e5<gloss = "Attributive marker"> na7<gloss = "if:Clause connector"> bo5<gloss = "Negation"> bo5<gloss = "Negation"> tai7chi3<gloss = "matter:Noun"> goa2<gloss = "I:1st Pronoun SG"> chim2ma2<gloss = "now:Time word"> ma7<gloss = "also, too:Predicate > modifier" [shen1ju1jian3chu1]<gloss = "[I seldom go out]"> goa2<gloss = "I:1st Pronoun SG"> e7sai3<gloss = "it is permissible to:Auxiliary"> am3si5<gloss = "evening:Noun"> cha1cha1<gloss = "early:Stative verb"> to2<gloss = "then:Clause connector"> giu2<gloss = "pull:Verb"> lok8 <gloss="fall:Verb"> lai5 <gloss = "come:Verb"> a1<gloss = "Sentence final particle">
+   "When we stay home and have nothing to do, I don't really go anywhere. When it's night, I close my door early."
+
+<S002:A> a2<gloss = "Filler"> te5<gloss = "tea:Noun"> be2<gloss = "buy:Verb"> khah4<gloss = "more:Comparative marker"> ho2<gloss = "good:Stative verb"> e5<gloss = "Attributive marker"> lai5<gloss = "come:Verb"> phau3<gloss = "mix (with water):Verb">
+   "I buy better tea."
+
+<S002:A> che1<gloss = "this:Specifier"> te5<gloss = "tea:Noun"> chit8<gloss = "one:Number"> kin4<gloss = "Classifier"> long2<gloss = "all:Predicate > modifier" nng7<gloss = "two:Number"> chhin4<gloss = "thousand:Noun"> goa7<gloss = "Classifier"> e5<gloss = "Attributive > marker" haN1<gloss = "Filler">
+   "The tea costs more than 2000 dollars."
+
+<S002:A> che1<gloss = "this:Specifier"> m5<gloss = "Negation"> si7<gloss = "is:Copula"> siok8<gloss = "cheap:Stative verb"> e5<gloss = "Attributive marker"> nng7<gloss = "two:Number"> saN1<gloss = "three:Number"> chhin4<gloss = "thousand:Noun"> kho1<gloss = "Classifier"> le5<gloss = "Filler">
+   "This is not something cheap. 2 or 3 thousand dollars."
+
+<S002:A> a2<gloss = "Filler"> chhu4 <gloss = "exit:Verb"> lai5<gloss = "come:Verb"> chhit4toh5<gloss = "have fun:Verb"> chhia1<gloss = "car:Noun"> sai2<gloss = "drive:Verb"> le7<gloss = "Progressive marker"> chhu4 <gloss = "exit:Verb"> lai5<gloss = "come:Verb">
+   "We go out and have fun. We drive and go out."
+
+<S002:A> [you2shan1 wan2shui3]<gloss = "[Going to a trip]"> [GPS]<gloss = "GPS"> kah4<gloss = "accompany, go along with:Verb"> tau3<gloss = "install:Verb"> le7<gloss = "Progressive marker">
+   "We go sightseeing everywhere. Install the GPS."
+
+<S002:A> kau3<gloss = "arrive:Verb"> to2ui7<gloss = "anywhere:Pronoun"> long2<gloss = "all:Predicate > modifier" m5bian2<gloss = "no need:Stative verb"> hoan5lo2<gloss = "worry:Verb">
+   "I don't have to worry no matter where I go."
+
+<S002:A> [jing3dian3]<gloss = "[sightseeing spot]"> kah4<gloss = "accompany, go along with:Verb"> tiam2<gloss = "point:Verb"> lok8 <gloss="fall:Verb"> khi3<gloss = "go:Verb">
+   "Choose a sightseeing spot."
+
+<S002:A> lai5<gloss = "come:Verb"> chia1<gloss = "here:Place word"> u5<gloss = "have:Verb"> saN1mih8<gloss = "thing:Noun"> ho2<gloss = "good:Stative verb"> chhit4tho5<gloss = "have fun:Verb"> e5<gloss = "Attributive > marker" liN2<gloss = "you:2nd Pronoun PL"> a1so2<gloss = "sister-in-law:Noun"> nng7<gloss = "two:Number"> e5<gloss = "Attributive marker"> chio1<gloss = "invite:Verb"> le7<gloss = "Progressive marker">
+   "Come! Let's see whether there's any good sightseeing spot. Your sister-in-law and I, two of us, invite ourselves."
+
+<S002:A> goaN2<gloss = "we:1st Pronoun PL inclusive"> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> chiah8<gloss = "eat:Verb"> chin4<gloss = "really:Intensifier"> ho2<gloss = "good:Stative verb"> lah3<gloss = "Sentence terminal">
+   "We don't eat expensive food."
+
+<S002:A> lai5<gloss ="come:Verb"> chhit4tho5<gloss = "have fun:Verb"> choan5<gloss = "the whole:Determiner"> siN1<gloss = "province:Noun"> chhit4tho5<gloss = "have fun:Verb"> thau3thau3<gloss = "thorough:Stative verb">
+   "Let's have fun. The whole province."
+
+<S002:B> li2 <gloss = "you:2nd Pronoun SG"> kah4  <gloss = "accompany, go along with:Verb"> goa2 <gloss = "I:1st Pronoun SG">  <gloss = "say,tell, talk:Verb"> kong2  chit8  <gloss = "one:Number">   le5 <gloss = "Classifierle5"> hit4tang7 <gloss = "at that time:Time word"> ui3  <gloss = "start:Verb"> [cao3chuang4]<gloss = "start:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> khai1si6 <gloss="start:Verb"> 
+   "Tell us how you start your business."  <gloss = "you:2nd Pronoun SG">
+
+<S002:B> chit8  <gloss = "one:Number">  lo7  <gloss = "road:Noun">  kiaN5  <gloss = "walk:Verb">  kah4  <gloss = "reach:Verb">  chim2ma2 <gloss = "now:Time word">  a2ne1 <gloss = "in this manner: Predicate modifier">
+   "All the way till now like this."
+
+<S002:A> wa1<gloss = "Filler"> [xin1ku3]<gloss = "[tedious]"> lah3<gloss = "Sentence terminal">
+   "Ah. It's tedious."
+
+<S002:A> gao2<gloss = "I:1st Pronoun SG"> chim2ma<gloss = "now:Time word"> le7<gloss = "Progressive marker"> cho3<gloss = "make, do:Verb"> 
+   "What I am doing..."
+
+<S002:B> tan2 <gloss = "wait:Verb"> chit8  <gloss = "one:Number"> le5 <gloss= "Classifier"> o1 <gloss = "Filler">  goa2 <gloss = "I:1st Pronoun SG">  chit4  <gloss = "this:Specifier">  le5  <gloss = "Classifier">  siN8 <gloss = "first:Predicate modifier">  lok8  <gloss = "record:Verb">  siN8 <gloss = "first:Predicate modifier">  [cun2dang3]  <gloss = "[save the file]"> o1 <gloss = "Filler">
+   "Wait, let me save this file."

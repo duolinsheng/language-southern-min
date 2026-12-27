@@ -1,0 +1,23 @@
+{
+    "userId": "p002",
+    "profile": {
+        "age": "57",
+        "gender": "小姐",
+        "education": "專科/大學",
+        "hometown": "宜蘭市",
+        "nativeLanguageOther": "",
+        "speechHealth": ""
+    },
+    "deviceInfo": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+        "deviceType": "Desktop",
+        "label": "N/A",
+        "sampleRate": "N/A",
+        "channelCount": "N/A",
+        "mimeType": "N/A",
+        "autoGainControl": "N/A",
+        "noiseSuppression": "N/A",
+        "echoCancellation": "N/A"
+    },
+    "submissionTimestamp": "2026-02-09T05:08:02.000Z"
+}

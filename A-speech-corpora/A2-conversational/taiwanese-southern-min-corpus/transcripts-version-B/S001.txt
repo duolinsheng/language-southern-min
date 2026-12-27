@@ -1,0 +1,966 @@
+
+<S001:B> a2 bo5 li2 kah4 goaN2 kong2 cho3 chhan5 beh4 an2na1 cho3
+"Why don't you tell us how to till the land (for rice field)?"
+
+<S001:A> o1 cho3 chhan5 to2 goa2 kong2 ho7 li2 thiaN1 lah3 cho3 chhan5 chia1 lan2 chia1 si7 to1so3 long2 nng2 tang4 m1bo5 hoN1
+"Ah. Tilling the land. Let me tell you (about it). Here we usually grow the rice twice a year."
+
+<S001:A> a2 to2 cha1 tang7a2
+"That is, early in the year."
+
+<S001:A> chim2ma2 lan2 tai5oan5 m1 tai7ke1 long2 chiat4seng2 hit4 le5 kang4chu2 hoN1
+Now in Taiwan we'd like to save in expenditure on wages."
+
+<S001:A> a2 he1 le5 long2 cha2 tang4 po3 po3 chit8 tang4 nia7 lah3
+"we transplanted rice only one time early in the year."
+
+<S001:A> po3 chit8 tang4 nia7 lah3 a2 chit8 tang4 to2 chu2 a2ne1 lau5 thau5
+"(we) grow (the rice)one time a year. The other time we just leave the head (of the rice plant)."
+
+<S001:B> siaN2mih8 ho7 cho3
+"What is it?"
+
+<S001:A> chai1siang4 tiu7 lah3
+"Ratooning rice."
+
+<S001:A> lan2 nng7 ki5 m1 a2 te7it4 ki5 kah4 te7ji5 ki5 e5 hun4piat8 m1
+"We (have) two periods. That is the difference bettwen Period 1 and Period 2."
+
+<S001:A> a2 te7ji5 te7it4 ki5 to2 si7 u5 po3 u5 po3 chhan5 khah4 sit8chai7
+"So in Period (we have to) indeed grow the rice plant."
+
+<S001:A> u5 cheng2chhan5ho2
+"There is a farming machine."
+
+<S001:A> a2 chiah4 u5 chiah4 u5 chhong3 po3chhan5ki1 po3 chhan5 m1 hoN1
+"And (we) sow the field with a rice sowing machine."
+
+<S001:A> a2 te7ji5 ki5 to2 bo5 a2 lah3 te7ji5 ki5 e5 choaN1 a2ne1 ho7cho3 chai3seng4 tiu7 chu7 a2ne1 koah4 khi2 lai5
+"We don't do it like that for Period 2. In period 2, it is called ratooning rice. We just cut it."
+
+<S001:A> koh3 ho7 hoat4 hoat4 iN2 seng5tiong2 ah2
+"Again we just let it germinate. Growing on its own."
+
+<S001:A> hoat4 iN2 e5 m5 bian2 po3 lah3 a2 bo5 koh4 phang3 lah3
+"Just germinating. There's no need to plough."
+ 
+<S001:A> chu7 he1 chhan5 li2 a2ne1 koh4 ia7 pui5 lok8 khi3 a2 chu7 he1 lo5 koh4 ho7 hoat4iN1 hoat4 iN2
+"Just applying fertilizer to the land. Let it gernimate."
+
+<S001:A> a2ne1 ho7 cho3 chai3seng4 tiu7 lah3
+"This is called ratooning rice.
+
+<S001:A> a2 chai3seng4 tiu7 u5 e5 khah4 kang4hu1 e5 si7 u5 koe3 phut4 lah3
+"Some people work harder on the ratooning rice. They trim the rice plant."
+
+<S001:A> koe3 phut4 au7jit8a1 khah4 che5chaN2 a2ne1 li2 thiaN1 u5 bo5
+"If the rice stalk is trimmed,it will be tidy later on."
+ 
+<S001:A> a2 na7 bo5 phut4
+"If it is not trimmed."
+
+<S001:A> he1 to2 au7jit8 a2 u5 le7 chhut4 e5 a2 u5 he1 toa7 bat4to7 e5 a2 u5 hit4 lo5 e 5chin4 hok8 si7 khia1 a2ne1 beh4 che5 lah3
+Later on, some will be uneven and some will be larg. It would be untidy."
+
+<S001:A> be7 che5 au7jit8a1 he1 le5 he1 le5 phin2chit4 tiu7a1 e5 phin2chit4 hoN1 tai5seng4 chhut4 e5 m5 to2 khng3 te7 hia1 le7 ng5 ah2 le7
+"If it is not trimmed, later on, the quality of the rice...those that grew first will be yellowing."
+
+<S001:A> a2 u5 e5 khng3 e7 a2 chim2ma2 lan2 he1 lo7boe2 lo7boe2 e5 lang5 hoN1 lo7boe2 e5 he1 hoN1 koh4 chhut4 khi2 lai5
+"Some are put away. Now people...those grow later on."
+
+<S001:A> i1 to2 khia1 lo7boe2 chhut4 e5 khah4 ban7 a2 khah4 koaN1 neh4
+"It was like...Those grow later will be slower and taller."
+
+<S001:A> a2 tai5seng4 chhut4 e5 khah4 e2 e5 
+"Those grow earlier...shorter."
+
+<S001:A> a2 to2 khah4 kau3 bo5 kau3 iaN5iong7 hun7 to2 khah4 e2 ti7 e5te2 m1 hoN1
+"There is not enough nutrition. So it's shorter and grow at the lower part."
+
+<S001:A> a2 he1 au7jit8 he1 le5 bi2 to2 toe3 hia1 ni5ku2goeh8chhim4 to2 e7 ak4ho7 a2 to2 e7 kau3 khi3 m1 hoN1
+"Later on the rice grains get damp from the rain and the grains will become (?)."
+
+<S001:A> a2 he1 bi2 chit4 to2 khah4 bai2 khah3 o1 lah3
+"The quality of the rice will be worse and the rice will be darker."
+
+<S001:A> a2ne1 he1 chai3seng4 tiu7 e5 phin2chit4 si7 khah4 bo5 ho2 lah3
+"In that way, the quality of the ratooning rice is worse."
+
+<S001:A> hoN1 a2 na7 u5 koe3 phut4 lan2 chim2ma2 tiu7a1 ho7 tiu7iN1 ho7 he1 lo5 u5 hoat4 ho7 che5chaN2 khi2 lai5 hoN1
+"So if it is trimmed, the rice sprout will grow tidily. "
+
+<S001:A> a2 chiah4 chhong3 he1 lo5 phut4chhoa2 ki1 hoN1 koh3 a2ne1 kah4 chian2 chit8 pai2 hoN1
+"And trimming the rice again with a rice cutter."
+
+<S001:A> hoN1 a2 hoN1 chiah4 kah4 ho2 hoat4 khi2 lai5
+"And let it grow."
+
+<S001:A> a2ne1 to2 khah4
+"In this way, it is more."
+
+<S001:A> he1 le5 tiu7a1 au7jit8 to2 long12 khah4 che5chaN2 tang5che5 koh4 chai3 hoat4 khi2 lai5 m1 hoN1
+"Later one the rice plant will be tidier because they grow at the same time."
+
+<S001:A> khia7 a2ne1 khah4 che5 che5chaN2 to2 tioh8 lah3 kah4 lan2 po3 chhan5 e5 kang7khoan2 lah3
+"This way, it will be tidier and will be the same with those that are sown."
+
+<S001:A> to2 bo5 chha1 lah3 he1 le5 phin2chit4 to2 au7jit8a1 koah4 e5 he1 tiu7a1 phin2chit4 to2 be7 bai3 chiah8 to2 bo5 chha1 a2 a2ne1 to2 tioh8 lah3
+"There will be no difference. Later on the quality of the rice when harvested...it will be tasty."
+
+<S001:B> goa2 goa2 goa2 e5 i3su3 si7 goa2 bun7 koh4 bun7 chit8 le5 bun7te5 to2 si7 kong2
+"What I meant was...I have a question again."
+
+<S001:B> liN2 he1 cho3 chhan5 e5 si5chun7 lan2 e5 kho2pi2 kong2 goa2 chim2ma beh4 po3 liN2 m5 si7 long2 e7 siaN2mih8 po3 ng4a2 saN1 u5 he1 koe3seng5
+"When you farm, for example,I'd like to farm...don't you have some procedures?"
+
+<S001:B> he1 chit4khai1si2 kho2pi2 goa2 chim2ma2 na7 beh4 oh8 cho3 chhan5 goa2 ai3 an2na1 he1 le5 he1 le5 he1 le5 [bu4zou4] si7 beh4 ai3 an2na1 cho3
+"At the beginning, say, I'd like to learn how to farm. What are the steps?"
+
+<S001:A> po3 chaN3 chim2ma2 to2 chin4 kan2tan4 a1
+"Farming is easy now."
+
+<S001:A> chim2ma2 to2 sai2 chhan5 le7 lai5 long2 it4chhiu2 long2 ho7 lang5 pau5pan7 nah4 
+"Now the farming is outsourced. "
+
+<S001:A> lan2 long2 lai5 le7 bauh8 a1
+"People will come and provide the service."
+
+<S001:A> "a2 li1 he1 na7 na7 u5 siaN2mih8 he1 lo5 bo5
+"Is there anything...? No..."
+
+<S001:A> lan2 ma7 bo5 siaN2 le7
+"We don't need to..."
+
+<S001:A> na7 u5 na7 u5 si5 iong7 siaN2 he1 long2 m5 he1 long2 m7bian2 lah3 kan4na1 chhan5 kong2 chit4 khu1 to2 goa2 e5
+"Nothing needs to be done. You just tell them that this paddy field belongs me."
+
+<S001:A> li2 na7 li2 na7 kah4 sai2 i1 to2 kah4 li2 kah4 li2 phang2 m1 hoN1
+"You come and farm for me. And he will come to plow the land.  "
+
+<S001:A> a2 pang2 khoaN3 li2 u5 beh4 he7 chu5te7 pui5 bo5
+"When plowing, it depends on whether you'd like to fertilize."
+
+<S001:A> li2 na7 beh4 he1 chu5te7 si7 ia2be7 po3 tiu7a1 chin3cheng5 to2 ia7 lok8 khi3 chhan5 e7
+"If you'd like to fertilize, before you plant the rice, you apply the fertilizier to the field."
+
+<S001:A> a2 ho7 chhong3 phang4chann5ki1 hoN1 lok8 khi3 phang4 m1 hoN1
+"And the land will be sown with the cultivators."
+
+<S001:A> a2ne1 na7 a2ne1 khi3 ho7 phang4 na7 a2ne1 to2 e7 he1 ho7 i1 ho7 cho3 chu5te7 lah3
+Like this, the land is tilled. It is applying fertilizer to the subsoil."
+
+<S001:A> he7 ki1chho2 pui5 to2 tioh8 lah3
+"That is applying the base fertilizer."
+
+<S001:A> he1 le5 ki1chho2 e5 ki1chho2 pui5 e7te2 pui5 to2 tioh8 lah3
+"The base fertilizer. That is the fertilizer for the subsoil."
+
+<S001:A> hoN1 a2 chim2ma2 na7 si7 po3 ho7 ho2 bo5 ai3
+"Now if it is farmed but we don't want it."
+
+<S001:A> po3 ho2 siaN2mih8 saN1 kang4 a2 go7 kang4
+"Three to five days after farming."
+
+<S001:A> hoN1 he1 chiah4 kah4 ia7 cho3 kho2pi2 nng7 pian3 saN1 pian3 ia7 a2ne1 hoN1
+"Applying (the fertilier) twice or three times."
+
+<S001:A> chiah4 kah4 ia7 lok8 khi3 ho7 chiah8 a2ne1 a2 e7sai3 li2 lah3
+"It works too applying the fertilizer to the land."
+
+<S001:A> hoN1 a2 li2 beh4 he7 chu5te7 a2 sai3 le7
+"It works to if you'd like to apply the base fertilizer."
+
+<S001:A> li2 kong2 li2 hoN1 m5 bat4 cho3 thau5 chit8 le5 beh4 cho3 hoN1 li2 to2 pin5toaN7 lan2 u5 e5 chim2ma2 si7 kong2 long2 a2ne1 ta1ta1 khah4 ho2 kiaN5 m1 hoN1
+"You said that you have never farmed. This is the first time and you are lazy to do it yourself. Now...it is easy for walking when it is dry."
+
+<S001:A> a2 lan2 kah4 he7 chu5te7 lok8 khi3 to2 tioh8 lah3 he1 ho7 cho3 chu5te7 pui5 ki1chho2 pui5 lah3
+"Like this, just apply the base fertilizer. It is called base fertilizer."
+
+<S001:B> a2 goa2 si7 kong2 chim2ma2 lan2 na7 kho2pi2 lan2 ti7 lan2 ti7 ko2cha2 u5 bo5 ko2cha2 e5 si5chun7 bo5 hia1 e5 ki1hai5 ah2 a2 ko2cha2 long2 an2na1 an2na1 cho3 chhan5
+"Now what I am saying is that...for instance, in earlier times, there were no machines. In earlier times, how did people farm?"
+
+<S001:A> hm3
+"Hm."
+
+<S001:A> ko2cha2 long2 he1 chiaN5 kan4k ko2cha2 to2 ai3 le5 chhan5
+"In earlier times, it was miserable. In earlier times, we had to plow the land."
+
+<S001:A> na7 chit8 tang7 to2 ai3 kah4 le5 khi3lai5 le5 khi2 lai5 ho7 ta1 m1 hoN1
+"If only one time a year, the land has to be plowed and wait until it dries."
+
+<S001:A> chim2ma2 che1 long2 un4 tang4 koah4 khi2 lai5 chim2ma2 ta7 te7it4 ki5
+"Now in the warm year, the rice plant is cut. It is the first period."
+
+<S001:A> to2 si7 le5 khi2 lai5 e5 he1 tio5he1a1chhau5 khah4 cha2 e5 lang5 long2 u5 ia7 he1 he1 toa7 kong2 ho7 cho3 tao7chhai3 m1 hoN1
+"That is, the (? weed) that was plowed. In earlier  times, people sawed so called 'raddish'."
+
+<S001:A> ka1na1 chhai3thau5 le7 hoN1
+"It is like turnip."
+
+<S001:A> a2 u5 ia7 he1 le5 tau7a1 chhiuN7 lan2 hit4 le5 lan2 ho1lin4tau7a1 a2ne1 hoN1 lan2 le7 chiah8 he1 lo5 tau7a1 kian4le5tau7a2
+Sometimes we sow beans like the beans we eat. (?)"
+
+<S001:A> he1 ho7 cho3 hoan4a1tau7 lah3 he1 khoan2 e5 si7 peh4 jin5 chiah8 nia7
+"It is called 'Babarian Beans'. For that kind of beans, we eat only the kernel."
+
+<S001:A> khah4 kau7 bai2 chiah8 lah3
+It is thicker and doesn't taste good."
+
+<S001:A> ia7 hit4 khoan2 lok8 khi3 au2 choe3 chheN1pui5 cho3 liok8pui5 to2 tioh8 lah3 
+"We sow that kind of beans as green manure. That is the case."
+
+<S001:A> hoN1 he1 cho3 liok8pui5 lok8 khi3 phang4 phang4phang4 le7 hoN1
+"That will be used as green manure and the land would be plowed."
+ 
+<S001:A> a2 to2 ai3 cho3 gin2a2 o1 chiaN1 kan4kho2 o1 he1 sit8chai7 cho3 gin2a2 chit4 tang7 koh4 koaN5 le7
+"And it has to...it was toilsome when I was a kid and it was cold at the period."
+
+<S001:A> it4 ki5 e5 chin4 leng2 chin4 koaN5 neh4
+"It is very cold in the first period."
+
+<S001:A> a2 phang4 he1 to2 ai3 khi3 tah8 le7 to2 ai3 sai3 chhan5 chhong4 gu5 a2ne1 hoN1 un5a2 hueN2
+"Plowing requires treading and we plowed land, make the ox work...doing it slowly (?)."
+
+<S001:A> hoN1 he1 chin4 kan4kho2 a1no3
+"Sign. It was toilsome."
+
+<S001:A> a2 chim2ma2 te7ji5 ki5
+"Now the second period..."
+
+<S001:A> chim2ma2 che1 te7it4 ki5 si7 an2ne1che1 le5 kan4kho2 to2 si7 te7it4 ki5 siong4 kan4kho2 to2 si7 cho3 gin2a2 to2 si7 tah8 he1 le5 toa7chhai3
+"Now the first period was like this. It was toilsome...as a kid, the most toilsome was treading on the radish."
+
+<S001:A> a2 si7toa7lang5 ai3 ti7 beh4 cheng2 peng5 e5 si5 chhong4 he1 gu5 a2ne1 le5 hoN1
+"And my parents had to level the land. They plowed the land with the ox."
+
+<S001:A> he1 chit4 kam4lan2 chit4 kam4lan2 hoN1 chim2ma2 he1 kam4lan2kau1 to2 a2ne1 pho5 khi2 lai5 
+"?" 
+
+<S001:A> a2 chhong3 he1 le5 he1 he1 le5 teng3sim4 hia1 khah4 koan5 to2 kah4 chhah4 lok8 khi3 
+"Stick in the hook at the center where is protruding."
+
+<S001:A> he1 he1 le5 to2 peng2 lok8 khi3 he1 le5 lan2 chit8 le5 chhiu2peng2 ho7 cho3 chhiu2peng2
+"Push down the handle. We call it 'handle'."
+
+<S001:A> peN2 lok8 khi3 peN2 lok8 khi3 a2 sak4 sak4 khi3 kah4 he1 le5 khia5 lan2 che1 le5 ka5lan2kau1 hoN1
+"Push down. Push down and push it to the...and the (?) hook."
+
+<S001:A> to2 koa3 phu5 khi2 lai5
+"And the lid will move."
+
+<S001:A> a2 chim2ma2 koh4 koh4 ji7 lok8 khi3iu7 koh4 koan5 na1 to2 koh4 ji7 lok8 khi3
+"Now it gets higher...(?)...then we push it down again."
+
+<S001:A> a2 kam4lan2koa3 to2 koh4 koaN7 goan5 khi2 lai5 hoN1 he1 sai3chhan5 chin4 kan4kho2 na7 sai3chhan5 hit4 chun7a1 chhong3 lang5 le7 sai3 chin1 kan4kho2 lah
+"And hook up the (?) lid again. Ah. It was very toilsome. Plowing the field at that time was very toilsome."
+
+<S001:B> to2 si7 ai3 kah4 chhan5 he1 to2 si7 beh4 kah4 chhan5 seng4 cheng2 peng5 a2 cheng2 peng5 liau2au7 beh4 chhong3 siaN8  
+"So that is to harrow the field. Harrowing the field. What about after harrowing the field?"
+
+<S001:A> a2 cheng2 peng5 liau2au7 to2 ai3 a2 to2 ai3 lok8 khi3 he1 kai3peng5
+"After harrowing up, it is levelling."
+
+<S001:A> kai3peng5 tu2ho2 po3 chhan5 a2 to2 beh4 po3 a2 po3 te7it4 ki5 ah2
+"After levelling, it is sowing. The first period."
+
+<S001:A> o1 a2 te7ji7 ki5 to2 m5 si7 o2
+"But it is different for the second period."
+
+<S001:A> te7ji7 ki5 e5 chim2ma2 to2 ai3 koh4 beh4 koh4 hit4 lo1 to2 ai3 koh4 le5 khui1 o1 ai3 koh4 ho7 cho3 peN5 ka1lam3 o2
+"For the second period, now harrowing has to be done."
+
+<S001:A> ai3 koh4 ui3 khoaN3 li2 beh4 li2 be4h le5 cho3 chit8 ka1lam3 lan2 ma7 nng7 ka1lam3 le5 cho3 chit8 choa7 a3si5 beh4 le5 cho3 nng7 choa7 a3si5 beh4 le5 cho3 saN1 choa7 a2ne1 lah3
+"It depends on whether you want one trench or two trenches. Plowing into one ditch, two, or three ditches."
+
+<S001:A> a1 li2 chiaN5 se3 choa7 chim2ma2 to2 tiong4ng4 hia1 kah4 he7 chit4 choa7
+"It is a small trench. Plowing one trench in the middle."
+
+<S001:A> a2 li2 to2 hia1 e5 tho5 kah4 kut8 khi3 kiN5a1 khi3 
+"Scooping away the soil."
+
+<S001:A> a2 chim2ma2 chiah4 kah4 kap8 oa2 lai5 chit4 piN1 chit8 le5 kap8 oa2 lai5 le5 to3 khi3 koh4 le5 to3 lai5 a2ne1 kah4 kap8 oa2 lai5
+"And now cover it up (?), plowing back and forth."
+
+<S001:A> a2ne1 ho7 cho3 chit8 ka1lam3 lah3
+"It is called on trench."
+
+<S001:A> o1 li2 na7 beh4 le5 le5 chit4 khu1 chhan5 beh4 le5 cho3 chit8 ka1lam3 ma7 e7 iong7 li1tan7si7 he1 lo5 huiN1thau5 oat8 chin4 hng7 lah3
+"It works too if you'd like to have one trench for one paddy field, but it takes a long distance to turn around."
+
+<S001:B> heN1 
+"yes"
+
+<S001:A> he1 le5 kau3 thau5 e5 hia1 to2 ai3 oat8 chiaN5 hng7 ah2
+"When it gets to the end, it needs a lot of space to turn around."
+
+<S001:A> so2i2 u5 e5 bo5 ai3
+"So some people don't want to do it."
+
+<S001:A> to2 ai3 he1 hun7 cho3 nng7 ka1lam3 saN1 ka1lam3 a2ne1
+"They divide it into two or three trenches."
+
+<S001:A> hun7 cho3 nng7hun7chi1it4 saN1hun7chi1it4 a2ne1 to2 tioh8 lah3
+"That is, dividing it into 2 parts or 3 parts."
+
+<S001:A> khia1 he1 le5 i3su3 lah3
+"That is what it means."
+
+<S001:A> a2 he1 le5 to2 ai3 peng5 ka1lam3 hoN1 he1 joah8 
+"For that we had to plow the trench. Oh. It was hot."
+
+<S001:A> siau1 chui2 a2 beh4 thng3 si2 a2 pe5 lok8 khi3 kui1 hin4khu1 koaN7 hoN1 he1 pe5 ka1lam3 chin4 kan4kho3
+"The water was so hot. Ah. plowing the trench was very tilesome."
+
+<S001:A> cho3chhan5 lah3 hit4 chun7a1 cho3 goa2 cho3 gin2a2 chin4 kan4kho3
+"Farming! As a kid, it was tedious."
+
+<S001:B> a2 pe5 ka1lam3 liau2au7 chiah4 chiah4 chha3 he1 tiu7a1 hio2
+"Do you transplant the rice seedlings after you plow the trench?"
+
+<S001:A> pe5 ka1lam3 liau2au7 to2 khng3 le7 chiah4 koh4 taN7 hit4 le5 tiu7le2a1thau5 kah4  hok4 lok8 khi3 m1 hoN1
+"After plowing the trench, (?)"
+
+<S001:A> pe5 ka1lam3 to2 si7 beh4 kah4 hok4 ho7 chit4 ka1lam3 chit4 ka1lam3 he1 tiu7le2a1thau5 beh4 kah4 am4 lok8 khi3 to2 tioh8 lah3
+"(?)"
+
+<S001:A> beh4 kah4 a2ne1 chhong3 ho7 cho3 koah4pe5 a2ne1 kah4 koah4 ho7 noa7 
+"?"
+
+<S001:A> lang5 pe5 khi3li2 tah8 a2 gu5 a2ne1 thoa2
+"People tread on it and the ox pulls."
+
+<S001:A> he1 chap8peh4 khi2 chap8peh4 chap8peh4 khi2 e5 hit4 le5 koah4pe5
+"The (?) with 18 cogs."
+
+<S001:A> he1 le5 u5 chit4 chit4 le5 na7 chit4 boe7 lian5hi5 a2ne1 hoN1 he1 le5 to1a1 piN2piN2 iN5iN5 a2ne1 hoN1
+"The shape looks like a silver carp. The blade is short and round."
+
+<S001:A> a2ne1 a2ne1 kah4 thai3 lok8 khi3 an2ne1
+"Cut it down like this."
+
+<S001:A> chhong4 te7 he1 chha5 to2 tioh8 liam5 te7 he1 chha5 hia1 a2 nng7 piN1 ah2
+"Assemble the blade on the log. On the both sides of the log."
+
+<S001:A> a2 tu2 that4 phang7 that4 phang7 that4 chit4 le5 phang7 that4 hit4 lo5 phang7 a2ne1 hoN1
+"It is  (?)"
+ 
+<S001:A> he1 a2ne1 kah4 koah4 lok8 khi3 to2 tioh8 a2 lang5 pe5 khi3 hit4 tin2 kah4 tah8 le7 a2 i1 he1 to1a1 bak8 to2 ui3 he1 to1 kang3 lok8 khi3 m1
+"Cut it down like that and step on it. The blade will cut into the soil."
+
+<S001:A> a2 kang3 lok8 khi3 gu5 to2 kiaN5 a2 li2 to2 kah4 koah4koah4 ho7 noaN1 a2ne1 to2 tioh8 lah3
+"When the blade cut into the soil, the ox will pull. The soil will be cut the soil loose."
+ 
+<S001:A> a2 he1 koah4 toah4 to2 si7 ai4 koah4 than2tit4 a2 koh4 tah8 than2hoaiN5 to2 koh4 hoaiN5 lio3
+"Cutting is...it has to be cut lengthwisely and crosswisely."
+
+<S001:A> koah4 he1 le5 koah4 he1 le5 chhan5 chhan5to7 chann5tho7 ai3 kah4 koah4 than2tit4
+"Cutting the soil in the field. Cut it vertically."
+
+<S001:A> tah8 than2tit4 e5 chiah4 koh4 tah8 than2hoaiN5 e5 a2ne1
+"Step on it lengthwisely and step on it crosswisely."
+
+<S001:B> a2 che1 cho3 liau2 liau2au7
+"What is it after this is done?"
+
+<S001:A> a2 cho3 liau2 liau2au7 chiah4 to2 kah4 li2 kong2 goa2 thau5tu2a2 kah4 li2 kong2 cheng2peng5 m1
+"After this, as I just told you, it is levelling."
+
+<S001:A> a2 cheng2peng5 liau2au7 a2 chiah4 chhong3 chit4 ki1 hit4 lo7 hit4 le5 chha5 chin4 tao7 kho1 kong2 ho7 cho3 kai3loa7tang7 kah4 kai3 ho7 peng5 
+"After levelling, we use a big log that is called (?) to level the field."
+
+<S001:B> heN1  
+"yes"
+
+<S001:A> kah4 kai3 ho7 peng5 a2 chiah4 beh4 po3 chhan5
+"Level it up and then transplant the rice seedlings."
+
+<S001:A> a2 khah4 cha2 long2 chhong3 chhiu2kang1 po3 e5
+"In ealier times, we did it manually."
+
+<S001:B> heN1a1
+"yes"
+
+<S001:A> chit8 le5 lang5
+"one person"
+
+<S001:A> a2 to2 long2 po3 to2the3 e5 ah2
+"We moved backforwardly while transplanting the rice seedlings."
+
+<S001:A> a2 to2 chit4 kha1 ng5 chun5a1 hoN1 a2 to2 ai3 khau1 ng4a1 khau1 ho7 tu2 chit4 thai1 chit4 thai1 hoN1 a2 mo3 lai5 ng5 chun5a1 te7
+"There was a yellow container (?). We had to uprooted the rice plants and carried them to the yellow container."
+
+<S001:A> a2 sak4 to2the3 a2 lang5 to2 aN3 le7 hoN1 a2 to2 a2ne1 to2the3
+"Moving backward. Squating down by bending at the knees. Moving backward like this."
+
+<S001:A> to2 to2the3 lu7 ah2 chhiuN1 lan2 lang5 long2 ma7 a2ne1 a2ne1 lak8 chang4 to2 chu7 a2ne1 po3 khng3 le5 hoN1 a2ne1 a2ne1 to2the3 lu7 hoN1 a2 a2ne1 po3 ng5 chun5a1 sak4 khi3 a2 ng5a1 theh8 khi2 lai5 a2 koh4 a2ne1 po3 a2ne1
+"Moving forward like this like this, transplanting six of the rice seedlings, like this like this. Pushing the yellow container and transplanting the seedlings like this."
+
+<S001:A> heN1 long2 ma7 to2 ai3 iong7 a2ne1 po3 ah2
+"Yes. It had to transplant like this."
+
+<S001:A> heN1 lah3 hit4 chun7a1 hit4 chun7a po3 chhan5 kan4kho2
+"Yes. At that time transplanting was tedious."
+
+<S001:A> a2 chim2ma2 long2 bo5 ah2 chim2ma2 lan2 long2 che7 le5 che7 le5 bin7teng2 a2 toh4 ng5a1 to2 lu7lu7 le7 a2 cho3 chit4 pai2
+"Now it is not like that. Now people sit on the machine and push the rice seedlings at a time."
+
+<S001:B> po3 chhan5 e1 he1 le5 po3 ng5a1 liau2 le5 po3 ng5a1 liau7 beh4 chhong3 saN8
+"What is it after transplanting the rice seedlings?"
+
+<S001:A> po3 ng5a1 liau2 ma7 si7 to2 ai3 so1chhau2 ah2
+"After transplanting, we still had to do weeding."
+
+<S001:A> ai3 khau1 chhau2 ah2
+"Pulling out weeds was needed."
+
+<S001:A> khau1 chhau2 khah4 cha2 bo5 bo5 bo5 ia7 chit4 le5 ti5chha2 che7 bo5 chit4 le5 ti5chhau2 che7 thang4 a2 ia7
+"In earlier times, for weeding, there was no weed killer. We didn't have weed killer to apply."
+
+<S001:A> long2 ma7 ai3 lang5 lok8 khi3 so1 ah2 he1 chhau2a1 hoat4 khi2 lai5 ai3 chit4 bok8 chit4 bok8 khi3 khhau2 o1 a2 ai3 koh5 kui7 le7 ah2
+"It required man power to weed. The weed grew. Pulling them out one by one. Knees on the ground."
+
+<S001:A> kho3 kha1 kui1 e5 khng3 e5 ah2 a2 u5 e5 kui7 kah4 che1 kha1thau5u1 long2 phoa3kang4 o1
+"(?) Some people got wound on their knees."
+
+<S001:A> o1 he1 chin4 kho2lian5 khah4 cha2 he1 le5 so2 saN1 si3 chap8 kang4 kha1thau5u1 long2 phoa3kang4
+"Oh. It was miserable. In earlier days, we worked on weeding for 30 to 40 days. We got wound on the knees."
+
+<S001:B> a2 so2chhau2 si7 bok8tek4 si7 beh4 chhong3 saN8
+"What is the purpose of weeding?"
+
+<S001:A> ng1 a2 bo5 li2 chhau2 ho7 toa7 chang5 khi3 lai5 tiu7a1 ho7 ham4 khi3 a2
+"If you don't do that the weed will grow tall and the rice plants will (?)."
+
+<S001:A> tiu7a1 ham7 khi3 he1 chap8chhau2 goaN5 he1 he1 pui5 koh4 le7 kah4 i1 siong4cheng4 chiah8 i1 e5 chap8chhau2 khah4 kiang5 ah2
+"The rice plants will (?). The weeds are tall and will take most of the fertilizer. Weeds are stronger."
+
+<S001:B> heN1  
+"yes"
+
+<S001:A> chap8chhau2 he1 he1 le5 ia2seng4 e5 tong4jian5 khah4 kiang5 a2 che1 tiu7a1 to2 khah4 jiok8 ah2
+"Weeds are wild. It is for sure they are stronger and the rice plants are weaker."
+
+<S001:A> khah4 jiok8 li2 to2 ho7 ham4 khi3 to2 bian2 koah4 ah2 to2 ai3 so1 ai3 khau1 chhau2 m1
+"If the rice plants get (?), there is no need to harvest. So we have to do the weeding, pulling out the weeds."
+
+<S001:A> he1 ho7 cho3 ti5 chhau2
+"It is called weeding."
+
+<S001:B> a2 so1chhau2 long2 ai3 so1 kui1 kai2 ah2
+"How many times did it need to for weeding?"
+
+<S001:A> saN1 pai3 a2 heN1 ah2
+"Three times."
+
+<S001:A> heN1 ah2
+"That's right."
+
+<S001:B> saN1 pai3 a1 so1 liau7au2 li2 tan2 liau7au2 koh4 lai5 le7
+"Three times. After weeding and waiting, what is next?"
+
+<S001:B> tan2 tiu7a1 toa7han3
+"Waiting for the rice to grow."
+
+<S001:A> tan2 ia7 pui5 so1 chhau2a1 liau7au2 lan2 koh4 ai3 koh4 ia7 pui5 ia7 pui5 chiah4 tan2 lang5 beh4 siu1koah4 a2ne1 m1
+"Waiting...applying the fertilizer. It is time for fertilizing after weeding. After fertilizing, we waited for harvesting."
+
+<S001:B> "hoN5"
+"Is that so?"
+
+<S001:A> a2 chim2ma2 si7 m5 bian2 chim2ma2 si7 m5 bian2 kong2 so1chhua2 ia7 ti5chhau2che1 heN1 ah2 ko2cha2 ko2cha2 to2 a2ne1 m1
+Now there is no need to for weeding. Now weeding and ferterlizing are not needed. It was like this in early time.
+
+<S001:B> lan2 kong2 ko2 cha2 lah3
+"We talk about earlier days."
+
+<S001:A> heN1 ah2
+"That's right"
+
+<S001:A> ko2cha2 to2 ai3 ia7 pui5
+"In earlier days, we applied fertilizer."
+
+<S001:B> so1 eN1 so1chhau2 liau7 ai3 koh4 ia7 pui5
+"After weeding, it has to be fertilized."
+
+<S001:A> heN1 a2 ia7 pui5 a2 tan1 chim2ma2 to2 tan2hau7 ho2 tan2hau7 beh4 koah4 tui7a1 m1
+"Yes. Fertizing. Now waiting for harvesting."
+
+<S001:A> "heN1"
+"yes"
+
+<S001:B> heN1 a2 chim2ma2 kau3 koah8 tui7a1 e6 si5chun7 le7
+"Right. Now how about the time for weeding and pulling the weeds?"
+
+<S001:A> koah8 tui7a1 si5chun7 to2 khia7 lan2 pang3phoan7 lai5
+"When harvesting, it was usually the case that people helped each other (?)."
+
+<S001:A> hit4 chun7a1 si7
+"At that time it was..."
+
+<S001:B> siaN1mih8 si7 pang3phoan7
+"What is 'pang3phoan7'?"
+
+<S001:A> goa2 chim2ma2 kong2 ho7 li2 thiaN1 tai7ke1 ho7siong7 pang4cho7 pang4cho7 lai5 pang4cho7 khi3 lah3 li2 pang4cho7 goa2 goa2 pang4cho7 li2 hoN1
+"Let me tell you about this. Everybody helps each other. You help me and I help you."
+
+<S001:A> a2 to2 tai7ke1 chio1chio1 le7 chhit4 peh4 e5 ah2 hoN1
+"It was like that we invited 7 or 8 people."
+
+<S001:A> hoN1 a2 lan2 lai5 a2 chim2ma2 na7 pat8 lang5 bo5 kah4 lan2 pang4cho7 e5 lan2 lai5 kah4 i1 koah8 u5 chiN1 thang4 (?) kang4chiN1 thang4 ho2 theh8 a2
+"So we came. Now if other people didn't come to help us, we could go help harvesting. And we would get paid."
+
+<S001:A> to2 chit4 khoaN3 khoaN3 kho2pi2 na4 kong2 go7chap8 to2 go7chap8
+"For a day, say, if it is 50 dollars, then it is 50 dollars."
+
+<S001:A> hoN1 a2 to2 siu1siu1 le7 li2 kin4a2jit8 peh8 e5 kah4 li2 koah8 chit8 jit8
+"Wrapping it up...there were 8 people helping harvesting for a day."
+
+<S001:A> hoN1 chit8 le5 go7chap8 chap8 e5 to2 go7pah4 a2 hoN1 a2 to2 kah4 siu1 kang4chiN1 ah2
+"One person was 50 dollars, so 10 people would be 500 dollars. And we got the wages."
+
+<S001:A> hoN1 a2 na7 lan2 ka1ki7 koah8 to2 li2 ho7 goa2 koah8 kui7 kang4 a2 goa2 ho7 li2 koah8 kui7 kang4 tai7ke1 sio1tu2 a2 m5 bian2 sng3 chiN1 ah2
+"If we harvested ourselves. I helped you for a certain days and you helped me for a certain days. The wages would be cancelled each other. We didn't have to pay each other."
+
+<S001:A> he1 si7 ka2na4 chha1 a2ne1 nia7 lah3
+"That was the only difference."
+
+<S001:B> hoN1 a2 koah8 e5 si5chun7 long2 koah8 tiu7a1 an2na1 koah8
+"How do you harvest when you have to harvest?"
+
+<S001:A> koah8 tui7a1 ma7 si7 to2 to2 koah8 chin3cheng5 e5 to2 khoaN3 beh4 koah8 saN1 chang5 a2 koah8 si3 chang5 a2si7 beh4 koah8 go5 chang5  koah8 lak8 chang5 long2 chai7 lang5 e5 lah3
+"Harvesting could be done beforehand. It depends on whether you'd like to cut it 3, 4, 5 or 6 of them at a time."
+
+<S001:A> iong7 he1 ho7 cho4 liam5to1 a2 he1 chit8 khi2 chit8 khi2 ah2
+"We used so called sickle. Toothed sickle."
+
+<S001:A> he1 le5 he1 le5 he1 le5 he1 le5 lan2 chit4 le5 to1a1 chiaN5 se3 pan2 hoN1 lan2 lan2 chhu3 li2 ma7 u5 lah3
+"That kind of knife has a narrow blade. We have it at home."
+
+<S001:A> chiaN5 se3 khi2 o1o1 hoN1 a2 to2 a2ne1 chit8 pe2 goa2 goa2 o1to2bai2 te7 u5
+"The blade was small and it was dark. There is one in my mortocycle."
+
+<S001:B> o1 m5 bian2 lah3 m5 bian2 lah3 kong2 ho7 goa2 thiaN1 to2 ho2 ah2
+"Oh. No need to show me with it. Just tell me about it."
+
+<S001:A> kong2 ho7 li2 thiaN1 to2 ho2 o1
+"Just telling you about it?"
+
+<S001:B> heN1  
+"yes"
+
+<S001:A> goa2 si7 kong2 na7 bo5 he1 to2 u5 he1le5 liam5to1 hoN1 chit8 khi2 chit8 khi2 hoN1 a2ne1 koah8 le7 i1 to2 sie5 chit8 le5 sie5 chit8 le5 sie5 chit8 le5 a2ne1
+"I am talking about...there is a sickle that is toothed. When cutting, it makes sounds. Like this."
+
+<S001:A> khia1 a2ne1 koah8 tng7 koah8koah8 le7 kong2 beh4 lak8 bok8 chit4 te7 a2 peh4 bok8 chit8 te7 a2ne1 lah3
+"Cutting like this. It depends on whether you want 6 of them or 8 of them in a bag."
+
+<S001:B> se3ji7 o1 se3ji7 o6  
+"Watch out! Watch out."
+
+<S001:A> khoaN3 liam5to1 lah3 heN2
+"It depends on the sickle."
+
+<S001:A> che1 ho7 cho3 liam5to1 lah3 che1 che1 u5 chit8 khi2 chit8 khi2 che1 u5 chit8 khi2 chit8 khi2 ah2
+"This is called sickle. It is toothed."
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:A> che1 a2ne1 liam5to1 hoN1 a2 liam5to1 che1 chit4 khoaN1 e5 kong2 ho7 cho3 liam5lek8a2 lah3
+"This is sickle. This kind is called  'liamlia'."
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:A> a2 chit4 khoaN3 e5 le7 koah8 to2 chit8 tang4 na7 chit8 ki1 chit8 le5 lang5 long2 ai3 koah8 chit8 ki1 lah3
+"Cutting with this kind. It's about one of them per year. One person will use up one every year."
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:A> chit4 ki1 koah8 me5ni5 to2 bo5 iong7 ah2 lah3 au2 tang4 to2 bo5 iong7 a2 to2 ui2 khi3
+"This one would not be useful for next year. It will become blunt."
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:A> tai7ke1 hiam5 tun7 a2 u5 e5 e7 khi2 khi3 a2 u5 e5 e7  poh8 khi3 ah2
+"Everybody will dislike it. Some will be damaged and some will become thin."
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:B> hoN1
+"Is that right?"
+
+<S001:A> u5 e5 e7 poh8 khi3 ah2
+"Some will come thinner."
+
+<S001:B> a2 a2 hoN1 a2 chim2ma2 liN2 na7 long2 koah8 liau2au7 a2 tiu7a1 khng3 te7 tah4
+"I see. Now after the rice plant is harvest. Where do you store the rice grain?"
+
+<S001:A> a2 tui7a1 to2 ai3 khoaN3 li2 beh4 chap8 bo5 a2 ji5chap8 bo5 hoN1
+"About the rice plant, it depends on whether you want 10 of them or 20 of them."
+
+<S001:A> chap8 bo5 a2 ji5chap8 bo5 hoN1 lan2 a2ne1 chap8 bo5 a2 ji5chap8 bo5 choaN1 khng3 cho3 chit8 chit8 te7 m1 hoN1
+"10 or 20 of them. We store 10 or 20 of them in a bag."
+
+<S001:A> a2 he1 ho7 cho3 chit8 se3 lah3
+"That is called one 'se'"
+
+<S001:A> a2 chit8 se3 chiah4 lam2 lai5 ke1khi3 ka2 a2 khah4 cha2 u5 he1 le5 jit8pun2 lang5 u5 siat4 he1 le5 ke1khi3 hoN1
+"We take one 'se' of it to the machine. In earlier days, Japanese had set up machines there."
+ 
+<S001:A> m5 si7 chhiuN1 iN1 chim2ma2 hui1chiu1 e5 koh5 siak8 e5 ah2 lah3
+"It is not like what Africans do--threshing the rice grain."
+
+<S001:A> lan2 chia1 hit4 chun7a1 lan2 lan2 lan2 u5 goa2 cho3 gin2a2 ia2 u5 ia2 u5 he1 le5 siak8thang2
+"At that time...we...when I was a kid, there was still paddy rice threshing machine."
+
+<S001:B> lan2 lan2 lan2
+"we, we, we"
+
+<S001:A> he1 bat4 khi3 ka1 lang5 che7 siak8thang2 li2 li2 na7 khi3 khi3 khioh4 chhek4a1 hoN1
+"I was once to sit on the riche threshing machine. If you go and pick up the rice grains..."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> sit8chai7 si7 to1so3 long2 khi3 ka1 lang5 thau1 theh8 e5 lah3
+"In fact, most of them were there to steal."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> u5 e5 lam2 lai5 hoN1 a2ne1 lam2 lai5 beh4 siak8 hoN1 he1 lam2 be7 lam2 be7 ho2se3 he1 khi3 khioh4 he1 lam7sam2 koah8 e5 lam7sam2 ki2a1 hia1
+"Some people took the rice plants to the machine for threshing, but they didn't hold the plants properly. Some people picked up those fall around the machine. (?)"
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> he1 ho7 cho3 khioh4 chhek4a2  That is called 'picking-up rice grains'.
+That is called 'picking-up rice grains'. 
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> khia1 he1 cho3 gin2a2 kang4 chiah4 u5 khi3 he1 saN2
+"Only working as a child could go like that."
+
+<S001:B> si7 kong1 ko2cha2 si7 iong7 iong7
+"What did you use in earlier days."
+
+<S001:A> koh5 siak8 e5 lah3 siong7 thau5 chit4 e5  koh5 siak8 e5
+"By threshing. By threshing in the beginning."
+
+<S001:B> koh5 siak8 e5
+"By threshing."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> a2 liau2au7 jip8pun7a1 thong2ti7 liau2au7 chiah4 chhong3 he1 le5 jip8pun7a1 e5 ke1khi3 thang2 lai5 ah2
+"Under the Japanese rule, they got the Japanese machine here."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> hoN1 jip8pun7a1 thong2ti7 chiah4 u5 he1 ke1khi3 thang2
+"Under the Japanese rule, we just got the machine."
+
+<S001:B> a2 chim2ma2 a2 he1 ho7 cho3 saN1 he1 ho7 cho3 siaN1mih8
+"Now...what is it called?"
+
+<S001:A> he1 ho7 cho3 ke1khi3 m1 ke1khi3tang2
+"That is called machine, machine barrel."
+
+<S001:B> long2 li2 he1 he1
+"It's all that..."
+
+<S001:B> lan2 chim2ma1 koah8 tiu7a1 m1 a2 koah8 tiu7a1 koh3 lai5 to2 si7 he1 ho7 cho3 saN1 siak8 siak8thang2 hoN1
+"We harvest. After harvesting the rice, it is the rice threshing machine."
+
+<S001:A> siak8 siak8thang2 heN1 he1 ho7 cho3 siak8 thang2
+"Rice threshing machine. That is called rice threshing machine."
+
+<S001:B> siak8thang2 
+"Rice threshing machine."
+
+<S001:B> hoN1
+"Is that so?"
+
+<S001:A> a2 siak8thang2 liau2au7 to2 he1 le5 siak8thang2 e5 thang2put4a1 si7 ai3 chha1put4to1 nng7 tng3 koaN2 o1 beh4 beh4 beh4 chha1put4toh1 beh4 ji5chap8 chhioh4 koaN2 o1 chin4 chin4 koaN2 to2 tioh8 lah3 
+"After the rice threshing machine, the barrel of the machine was about 20 feet tall. Anyway, it was very tall."
+
+<S001:A> he1 tiu7a1 e5 he1 lan2 mo2 khi2 lai5 mo2 khi2 lai5 thau5khak4 teng2 beh4 siak8 lai5 he1 le5 he1 siak8 lok8 khi3 he thang2thui1 hoN1
+"For the rice plants, we rose them to the head and did the threshing...for threshing...the ladder."
+
+<S001:A> thang2tui1 si7 chit8 khi2 chit8 khi2 u5 e5 si7 chhong3 lan2 hit4 lo7 thih4pan2a1 a2 u5 e5 si7 chhong3 chha5 m1 hoN1 chhong3 tek4a1 ah2 hoN1
+"The ladder to the barrel was made of metal or wood."
+
+<S001:A> a2 li2 siak8 lok8 khi3 e5 si5 hoN1 ai3 hiu3hiu3 le7
+"When threshing, it was necessary to shake a little bit."
+
+<S001:A> a2 hiu3 e5 he1 le5 he1 le5 kui1 sek4 kui1 lak8 te7 le7 m1 hoN1
+"After the tapping, the lump was there."
+
+<S001:A> li2 siak8 lok8 khi3 he1 le5 tiu7a1 e7 lut4 khi3 u5 e5 e7 kam5 ti7 kam5 ti7 chit4 le5 lai7te2 m1 hoN1
+"When threshing, some rice grains will drop and some will still stay inside the stalks."
+
+<S001:A> a2 to2 ai3 iaN7 chit4 le5 koh4 piN3 chit8 le5 iaN7 chit8 le5 tiu3 chit8 le5 thang2thui1 iaN1 chit8 le7
+"So we had to fling a little bit in the barrel."
+
+<S001:A> a2 chiah4 koh4 kah4 lak8 ho7 an5 chiah4 koh4 mo3 mo3 khi2 lai5 chiah4 koh4 siak8 lok8 khi3
+"Holding it tightly and threshing the rice again."
+
+<S001:A> to2 ai3 siak8 le7 chhit4 peh4 e7 chiah4 e7 he1 le5 chiah4 e7 chheng4khi3 lah3
+"Only after threshing about 7 or 8 times, all the rice grains would drop."
+
+<S001:B> hoN1 a2 chiah1 chong2 chong2 iong7
+"I see. And all these..."
+
+<S001:A> a2 chiah4 chiah4 choaN2 phiaN1 hak8kak8 khi3 m1 phiaN1 hak8kak8 chiah4 chaN1 chhau2 m1
+"And we threw away the rest. After throwing away, we (?)."
+
+<S001:B> a2 long2 iong7 liau2 liau2au7 le7
+"What did you do after all these?"
+
+<S001:A> iong7 liau2 ai3 ai3 chaN1 ah2
+"After that, we (?)."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> a2 chaN1 khi2 lai5 chiah4 koh4 khai1si7 to2 koh4 a2ne1 le5 m1
+"After (?), we started tilling the land."
+
+<S001:B> li2 si7 kong2 ka1 he1 pak8 khi2 lai5 o6  
+"Are you saying you tie it up?"
+
+<S001:A> bo5 lah3 he1 m5 bian2 koh5 pak8 e5 lah3 to2 chhong3 chhiu2 lak8 khng3 nia7 lah3
+"No. It didn't have to be tied up. We just held it up manually."
+
+<S001:A> kah4 khng3 le7 a2ne1 teN7 khng3 le7 a2 siak8siak8siak8 le7 a2 to2 koh4 chit4 le5 teN7 lok8 khi3 chit4 le5 chhiu2 to2 koh4 kah4 tian2 khui1 peng2 khui2
+"Put it there like this, hold it tight, thresh, and spread it by hand."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> peng2 khui1 koh4 lai5 tiong7 koh4 lak8 khi2 lai5 koh4 tiong7 koh4 siak8
+"Turn it over, hold it up, and thresh the rice grains."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> khng3 le7 siak8thang2 to2 koh4 a2ne1 koh4 siak8 a2ne1 to2 tioh8 lah3
+"In the barrel, it had to be threshed again."
+
+<S001:A> he1 siak8 ho7 chheng4khi3 to2 tioh8 lah3 ai1 to2 ai3 nng7 saN1 pian3 chiah4 e7 chheng4khi3
+"Threshing the rice grains thoroughly. All the grains dropped after 2 or 3 times of threshing."
+
+<S001:B> chia1 chong2 cho3 liau2 liau2au7 le7
+"How about after all these?"
+
+<S001:A> a2 chia1 cho3 liau2 liau2au7 to2 kah4 li2 kong2 to2 tiu7a1 koah7 liau2au7 to2 khai1si2  to2 ai3 le5 chhan5
+"After these were done, as I told you, we started tilling the land."
+
+<S001:A> to2 ai3 koh4 peng2 au7 tang4
+"?"
+
+<S001:B> a2 li2 m5 si7 ai3 koh4 phak8 goa2 e7 ki3li1 ko1cha2
+"Didn't you have to dry the rice by leaving it under the sun? I remember in earlier days..."
+
+<S001:A> hoN1 a2 he1 phak8 chhek4a1 he1 si7 li2 to2 che1 to2 si7 ai3 taN3 tng2 lai5 ah2
+"Oh. As for drying the harvested rice, you have to carry it back."
+
+<S001:B> "heN1"
+"yes"
+
+<S001:A> he1 si1 ai3 chhut4 thang2 e5 si5 hoN1
+"When taking it out from the barrel..."
+
+<S001:A> u5 e5 to2 khi3 koah8 ah2 m1 a2 to2 ai3 he1 beh4 chhit4 he1 thang2 tiN7 pho5 bo5 hoat5 e5 to2 ai3 peng4 khi2 lai5
+"Some went for harvesting. When the barrel was full and there was no way to pull it, it was time to turn it over."
+
+<S001:A> he1 thang2tiu1 giah8 au2 khi2 lai5 a2 to2 chhong3 chhia1ki2 lok8 khi3 put4
+"Folding up the ladder and shoveling with a (?)."
+
+<S001:A> put4 che1 chhek4a1 put4 ho7 tiN7 put4 ho7 lok8 khi3 bi2loa5 hia2
+Shoveling the harvested rice into the (?) until it was full."
+
+<S001:A> beh4 khah4cha2 a2 u5 lang5 khah4 u5 chiN15 e5 to2 chhong3 le5a1kak8 kah4 hit4 lo5 put4 ho7 kui1 pau1 ah2 hoN1 le7 thoa1 lah3
+"Richer people in earlier days made use of (?) to carry the rice."
+
+<S001:A> a2 na7 bo5 to1so3 na7 pang3phoan7 si7 long2 koh5 taN3 lah3
+"Otherwise, people recruited helpers and carried it home."
+
+<S001:A> to2 kin4a1 liN2 nng7 e5 ti7 chia1 siak8 chim2ma2 tioh8 li2 taN3 au7 hoe5 chim2ma2 na7 bi2ka2 to2 oaN7 iN1 iN1 nng7 e5 taN3 a2 iN1 nng7 e5 chim2ma2 na7 a2 tit4tit4 that4 lok8 khi3 tit4tit4 that4 lok8 khi3 to2 tioh8 lah3
+"Today you two threshed here. And it was your turn to carry the rice. Next time...(?)..., it was their turn. Everybody took turns. That's it."
+
+<S001:A> ai3 taN3 tng2 lai5 koh5 taN3 tng2 lai5 chhu3 e2
+"It had to be carried back...carried home."
+
+<S001:A> o1 khah4 cha2 taN3 chin4 hng7 a2 khah4 cha2 long2 taN3 long2 kui2a2 pah4 bi2 hng7 ah2
+"In earlier days, it was a long distance to carry the rice back. It was about hundreds meters away."
+
+<S001:A> goa2 to2 bat4 ti7 he1 ti7 he1 chun3thau5 hit4 piN2
+"I was once was at 'Chun Thau' there..."
+
+<S001:B> he1 le5 siak8 liau7 e5 he1
+"Those that were threshed..."
+
+<S001:A> siak8 liau7 e5 chhek4a1 ai3 taN3 tng7 lai5 koh5 taN3 tng7 lai5 to2 to2 ti7 mng5 khau2 teng5 phak8 a2ne1 he1 ah2
+"The threshing the rice, we carried the rice back to the yard of the house."
+
+<S001:B> goa2 e7 goa2 e7 ki3li2 goa2 se3han3 khoaN3 lang5 nng7
+"I remember I saw people doing that when I was a kid."
+
+<S001:A> u5 lah3 a2 he1 to2 chhek4a1 long2 seN1seng5 long2 ai3 taN3 tng7 lai5 chhu3 e2 phak8 li2 le7 beh4 he2
+"Yes. There was. It was a sure thing that the rice was carried home and dried out."
+
+<S001:B> chhek4a1
+"dry rice"
+
+<S001:A> m5 si7 chhiuN1 chim2ma2 chim2ma2 lan2 ?? taN3taN3 khi3 kah4 he1 siaN1mih8 liong5si7kiok8 thong2ti7 e5 lo3 hoN1
+"It was not like what it is now. Now we...carried the rice to...what is it called?...governed by Grain Bureau."
+
+<S001:A> a2 to2 long2 khi3 ai3 khi3 hia1 kau1 ah2 khi3 hia1 m5 bian2 phak8 m5 bian2 to2 khah4 u5 chui2hun7 a2 che1 i2chian5 bo5 ah2
+"We had to go there and handed in the rice. There was no need to dry the rice grains if we handed it over there. We didn't have this before."
+
+<S001:B> hoN1 a2 chim2ma2 li2 na7 phak8 liau2 phak8 ta1 liau2au7 a2 koh4 lai5 beh4 chhong3 siaN1"
+"I see. Now after your dried the rice, what's next?"  <gloss = "Filler">
+
+<S001:A> hm1 a2 phak8 ta1 li2 to2 cho3 chhan5 phak8 ta1 to2 kah4 li2 kong2 ai3 hoan4 koe2 te7ji5 tang4 m1
+"After drying the rice grains, as I told you, it was time for the second period."
+
+<S001:B> m5 si7 ah2 goa2 kong2 hia1 e5 chhek4a1 a2 hia1 e5 chhek4a1
+"No. I mean the rice grains."
+
+<S001:A> a2 chhek4a1 ai3 ko2 ah2
+"Then it's rice milling."
+
+<S001:A> na7 khah4 cha2 lan2 ka1ki7 phak8 a2 to2 ai3 ko2 to2 chhong3 he1  hong4ko2
+"In earlier days, if we dried the rice ourselves, we had to use the rice milling machine."
+
+<S001:A> na7 phak8 ta1 to2 ai3 ko2 hoN1 hit4 chun7a1 he1 le5 koah8 chhek4a1 chin4 kho2lian5
+"After drying the rice, we did the rice milling. Oh. It was miserable to do the milling."
+
+<S001:B> heN1  
+"yes"
+
+<S001:A> kah4 liN1 he1 le5 he1 chim2ma2 he1 tng3 khi3 he1 le5 pek4kong4a1 he1 le5 ah2
+"And now your uncle who just passed away..."
+
+<S001:B> hm1
+"yes"
+
+<S001:A> he1 kah4 he1 le5 a2pek8 he1 le5  hit4 chun7a1 o2
+"With the uncle, at that time, oh."
+
+<S001:A> i1 he1 hoN1 cho3 gin2a2 i1 chiah4 ke1 goa2 saN1 hoe3 m1
+"He...as a kid, he was only three years older than me."
+
+<S001:A> a2 hit4 chun7a1 peng5tong4 hit4 le5 lah3 kah4 hit4 le5 ke3 tam5a1khi5 hit4 le5 a2ko1 ah2
+"At that time, the one in Peng Dong, the aunt who married and moved to tamakhi."
+
+<S001:A> a2 hit4 chun7a1 i1 to2 khah4 se3han3 lan2 si7 chhan5 cho3 che7 goaN2 hit4 chun7a1 hap8 khng4 e5 hoN1 toa7 ke1hoe4lang5 chhan5 cho3 chiaN5 che7
+"At that time, she was younger. We did a lot of farming. At that time, we were a big family and we did a lot of farming."
+
+<S001:A> a2 he1 niau1a1 a2 e7 siau3 ah2
+"The cat was in heat."
+
+<S001:A> he1 niau1bu2 le7 siau3 a2ne1 ai1oa1oa1 a2ne1 ai1ai1 kiau3 a2ne1 iauN1iauN1iauN1 kiau3
+"The female cat was in heat and screaming all the time."
+
+<S001:A> a2 khah4 cha2 lang5 a2 long2 tiam2 he1 chhiu2kia1 am3mi5moN1 le7 
+"In earlier days, people just lighted up a kerosene lamp and it was very dark."
+ 
+<S001:A> a2 to2 kah4 lang5 io5 gin2a2 le7 a2 si7 lau7bu2a1 lau7pe7a1 long2 ai3 ko2 chhek4a1 ai3 pe7 chhek4a
+"We had to take care of the younger kids. My parents had to do the rice milling and harrowing the rice."
+
+<S001:B> heN1
+"yes"
+
+<S001:A> a2 lan2 gin2a2 be7hiau3 le7 to2 ai3 toe7 hia1 io5 gin2a2 ah2 a2 am3si5a1 khah4 cha2 tiam5 he1 chhiu2kia1a1 hoN1 tiam5 hit4 lo5 hit4 lo5 hoan4a1iu5
+"We, as kids, were not capable of doing that. So we had to take care of the younger kids. In earlier days, we lighted up the kerosene lamp, the kerosene."
+
+<S001:A> oa1 he1 chiaN5 am3 ah2 a2 hit4 lo5 taN1 chim2ma2 to2 bo5 he1 le5 nng7 chek4 e5 he1 le5 am3mi5moN1 a2 beh4 kiaN1 si3
+"ah. It was very dark. Now there was no bulb. It was so dark and we were scared to death."
+
+<S001:B> heN1
+"yes"
+
+<S001:A> he1 niau1a1 chit8 le5 siau3 lok8 a2 beh4 kiaN1 si3
+"When the cat was in heat, we got scared."
+
+<S001:A> chia1 hit4 loe5 he1 le5 io5na5 chit8 le5 io5 lok8 khi3 hoN1 a2 lu2 giu2 chhong3 he1 aiN7kin4 pak8 le7 a2 lang5 bi2 to2 bin5chhng5 teng2 hoN1 chhong3 he1 a2ne1 lu2 giu2 lu2 oa2 lai5"
+"It was that...when we rocked the cradle...the more we pulled...tied with a cloth. We hid on the bed and the more we pulled, the closer it was."
+
+<S001:A> a2 o1 a2 sit8chai7 u5 kau3 kho2lian5
+"Ah. It was really miserable."
+
+<S001:A> tan2 to2 oaN7 li2 lok8 khi3 i1 lik8 khi3 he1 niau1a1 to2 a2 iauN1iauN1 kio3 ah2 oaN1 beh4 kiaN1 si3 e5
+"Waiting for your turn to get down. The cat was screaming and it was so scary."
+
+<S001:A> he1 khah4 cha2 he1 chhu3 u5 he1 ku7 chhu3 he1 o1 li2 kong2 li2 ai3 u5 lang5 he1 au7piah4 keng4 he1 ah2 am3mi5moN2
+"In earlier days, the old house, that one. The room at the back...it was dark."
+
+<S001:A> a2 bo5 chit8 le5 hit4 le5 he1 loe5 khah4 cha2 long2 tiam5 hoan4a1iu5 tiam5 he1 le5 iu5 a2ne1 chhong3 chit8 le5  
+"Without anything like...in earlier days, we used kerosene to light the room."
+
+<S001:B> hoan4a1iu5 o1
+"Kerosene?"
+
+<S001:A> hio2a1 chio8iu5 lah3 chio8iu5 chio8iu5 he1 le5 si he1 le5 siong7 bai2 e5 m5 si7 chhiuN1 chim2ma2 chit4 le5 khi3iu5 kong2
+"Yes. Kerosene. The worst kind. It was not like the gasoline now."
+
+<S001:B> che1 khah4 cha2 kong2 hoan4a1iu5
+"It was called kerosene in earlier times."
+
+<S001:A> heN1 lah3 khoaN3 ho7 cho3 hoan4a1iu5 lah3 he1 ho7 cho3 hoan4a1iu5 lah3
+"Yes. It was called kerosene. It was called kerosene."
+
+<S001:B> heN1
+"yes"
+
+<S001:A> a2 to2 kah4 li2 kong2 to2 ai3 ko2 m1 a2 ko2ko2 le7 a2 chit8 le5 to2 ai3 toa7 hia1 pe5
+"As I told you, rice milling had to be done. Afer milling, one person had to do the harrowing."
+
+<S001:B> heN1
+"yes"
+
+<S001:A> chit8 a2 chit8 le5 toe7 hit4 piN1 po3 che1 khia2 he1 le5 be4h ko2 e5 to2 ai3 phaN5 khi2 lai5 ti7 bin2 tin2 koe3 he1 le5 lau5 ko3 lai5
+"The other at that side. Those that had not been milled had to be moved to the top and (?)."
+
+<S001:A> a2 chit4 piN1 to2 ai3 pe5 pe5 ho7 kui2 tuN1 a thiN1kng4chai1a1 chiah4 kio3 lang5 khoaN3 tan2 beh4 li2 beh4 ho7 ho7 ta2 chit8 keng4 e5 bi2ka2 phah4
+"At this side, we piled it up. The next morning...it depended on which rice polishing mill you'd like it to clean your rice."
+
+<S001:B> hoN1
+"Is that so?"
+
+<S001:A> a2 chiah4 ko1chiaN5 i1 lai5 phah4 m1
+"Then we persuaded him to come."
+
+<S001:B> heN1
+"yes"
+
+<S001:A> hit4 chun7a1 kha4 cha2 to2 ai3 khi3 kah4 lang5 ko1chiaN5 kong2 a2 goa2 goa2 hia1 thio3 li2 lah3 goa2 hia1 be7 li2 lah3
+"In the earlier days, we had to persuaded the mill to buy our rice."
+
+<S001:A> he1 long2 ma7 a2ne1 a2 chiah4 u5 hoat4to7 ah2
+"It was all like that so there was a way."
+
+<S001:A> m5 si7 kong2 chhiuN1 chim2ma2 oa1 a2 chim2ma2 long2 it4teng2 e5 chi2teng2 chi2teng2 hit4 lo2 e7tang3 hit4 lo2 a2 khah4 cha2 a5 bo5 ah2
+"It was not like what it is now. Now it is always assigned."
+
+<S001:B> heN1
+"yes"
+
+<S001:A> khah4 cha2 bi2ka2 long2 a2ne1 hia1 chit8 keng4 khoaN3 li2 beh4 ho7 ta1 phah4 ho7 liong5bak8cheng2 phah4 a2si7 beh4 ho7 hit4 lo5 tao7to2 phah4
+"In earlier days, it depended on whether you'd like to which rice mill to mill the rice for you."
+
+<S001:A> long2 e7sai3 li2 he1 chu7iu5 chu7iu5 be7 e5 lah3 heN1 lah3 si7 a2ne1 lah3
+"It could be done in any way. It was free trade."

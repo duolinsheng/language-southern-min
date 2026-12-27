@@ -1,0 +1,15 @@
+# Files over 50 MB, stored in Git LFS
+/A-speech-corpora/A1-read-speech/taiwan-tongues-hokkien-sample/train/train-000000.tar filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A1-read-speech/taiwan-tongues-hokkien-sample/train/train-000001.tar filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A1-read-speech/taiwan-tongues-hokkien-sample/train/train-000002.tar filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A2-conversational/taiwanese-southern-min-corpus/TSM_Corpus_D.rar filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A2-conversational/taiwanese-southern-min-corpus/version-D-audio-and-textgrids/S001/S001_04212010.wav filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A3-real-world-media/minnanspeech-100h/metadata/segments.jsonl filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A3-real-world-media/minspeech-annotations/resource/label/data/train_text filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A3-real-world-media/minspeech-annotations/resource/label/data/train_wav.scp filter=lfs diff=lfs merge=lfs -text
+/B-dictionaries/B1-general/moe-taigi-dictionary/leku-mp3.zip filter=lfs diff=lfs merge=lfs -text
+/B-dictionaries/B1-general/moe-taigi-dictionary/sutiau-mp3.zip filter=lfs diff=lfs merge=lfs -text
+/B-dictionaries/B1-general/wiktionary-kaikki/kaikki.org-dictionary-Chinese.jsonl filter=lfs diff=lfs merge=lfs -text
+/B-dictionaries/B1-general/wiktionary-kaikki/southern-min-subset.jsonl filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A1-read-speech/suisiann-0.2.1/SuiSiann-0.2.1.tar.part1 filter=lfs diff=lfs merge=lfs -text
+/A-speech-corpora/A1-read-speech/suisiann-0.2.1/SuiSiann-0.2.1.tar.part2 filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,102 @@
+
+<S007:A> [It's starting]<gloss = "It's starting">
+   "It's starting."
+
+<S007:B> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> li2<gloss = "you:2nd Pronoun SG"> e5<gloss = "Attributive marker">7 siaN1<gloss = "sound:Noun">
+   "That is your voice."
+
+<S007:A> o1<gloss = "Filler"> chin4<gloss = "real:Stative verb"> e5 <gloss = "Attributive marker"> a2<gloss = "then:Clause connector"> na7<gloss = "how:Question word"> e7<gloss = "can possibly Auxiliary">  chau2  <gloss = "run:Verb"> chiah4<gloss = "so:Intensifier"> hng7<gloss = "far:Stative verb">
+   "Oh? Really? How come it runs so far?"
+
+<S007:B> he1<gloss = "that:Demonstrative"> bo5<gloss = "Negation"> iau3kin2<gloss = "matter:Stative verb"> li2<gloss = "you:2nd Pronoun SG"> 7 to2<gloss = "then:Clause connector"> ho7<gloss = "give:Verb"> i1 <gloss="he/she/it:3rd Pronoun SG"> khi3<gloss = "go:Verb"> chau2<gloss = "run:Verb">
+   It's okay Just leave it alone."
+
+<S007:A> ho2<gloss = "good:stative verb"> lah3<gloss = "Sentence final particle">
+   "Okay."
+
+<S007:A> [jiu3er4yi1]<gloss = "[921 earthquake]"> hit4<gloss = "that:Specifier"> kang3<gloss = "day:Time word"> iN2am3<gloss = "night:Noun"> gao2<gloss = "I:1st Pronoun SG"> lang5<gloss = "person:Noun"> ti7<gloss = "Preposition"> tai5tiong4<gloss = "Tiachung:Place name">
+   "I was in Taichung on the day of 921 Earthquake."
+
+<S007:A> a2<gloss = "then:Clause connector"> poaN3me7a1<gloss = "midnight:Noun"> hiong5hiong5<gloss = "suddenly:Predicate modifier"> beh4<gloss = "want, wish:Verb"> beh4<gloss = "want, wish:Verb"> beh4<gloss = "want, wish:Verb"> beh4<gloss = "want, wish:Verb"> he1<gloss = "that:Demonstrative"> [di4zheng4]<gloss = "[earthquake]"> chin3ceng5<gloss = "before:Predicate modifier"> choaiN2<gloss = "Clause connector"> chheN2<gloss = "wake:Verb"> khi2 <gloss="rise:Verb"> lai5 <gloss="come:Verb">
+   "In the middle of the night, before the earthquake struck, I suddenly woke up."
+
+<S007:A> a2<gloss = "then:Clause connector"> chha1put4to1<gloss = "approximately:Predicate modifier"> chap8<gloss = "ten:Number"> kui1<gloss = "number:Noun"> bio2<gloss = "second:Noun"> liau2au7<gloss = "after:Clause connector"> to2<gloss = "then:Clause connector">  to2<gloss = "then:Clause connector">  to2<gloss = "then:Clause connector"> khai1si7<gloss = "start:Verb"> [di4zheng4]<gloss = "[earthquake]"> ah4<gloss = "Sentence final particle">
+   "It's about after 10 seconds The earthquake began."
+
+<S007:A> a2<gloss = "then:Clause connector">  hit4chun7a1<gloss = "then:Time word"> goa2<gloss = "I:1st Pronoun SG"> koh4<gloss = "furthermore:Predicate modifier"> m5<gloss = "Negation"> chai1iaN2<gloss = "know:Verb">  chiok4<gloss = "very:Intensifier"> giam5tiong7<gloss = "serious:Stative verb"> e5 <gloss = "Attributive marker">
+   "At that time, I didn't know it was very serious."
+
+<S007:A> goa2<gloss = "I:1st Pronoun SG">choaiN2<gloss = "Clause connector"> koh4<gloss="furthermore:Predicate modifier"> chau2<gloss = "run:Verb"> tng7<gloss = "back:Verb"> khi3<gloss = "go:Verb"> khun3<gloss = "sleep:Verb">
+   "I went back to sleep."
+
+<S007:A> a2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> goaN2 <gloss="we:1st Pronoun PL exclusive"> sio2be7a1<gloss = "younger sister:Noun"> lai5<gloss = "come:Verb"> goa2<gloss = "I:1st Pronoun SG"> pang5keng4<gloss = "room:Noun"> kho3<gloss = "knock:Verb"> goa2<gloss = "I:1st Pronoun SG"> e5 <gloss = "Attributive marker"> mng5<gloss = "door:Noun"> kong2<gloss = "say,tell, talk:Verb"> eh5<gloss = "Filler"> lan2 <gloss=""we:1st Pronoun PL inclusive"> si7<gloss = "is:Copula">  m5<gloss = "Negation">   si7<gloss = "is:Copula">  ai3<gloss = "need to:Verb"> chhut4<gloss = "exit:Verb"> khi3<gloss = "go:Verb"> haN1<gloss = "Filler">
+   "It's was my younger sister coming to my room, knocking on the door, and asking me whether we should go out."
+
+<S007:A> lang5<gloss = "people:Noun"> tian7hoe2<gloss = "light:Noun"> long2 <gloss="all:Predicate modifier"> hoa1<gloss = "failure:Stative verb"> khi3<gloss = "go:Verb"> long2 <gloss="all:Predicate modifier"> bo5<gloss = "Negation"> lang5<gloss = "people:Noun"> ti7<gloss = "Preposition"> hia1<gloss = "there:Place word">
+   "All the eletricity was out No one was there."
+
+<S007:A> kiat4ko2<gloss = "as a result:Predicate modifier"> goa2<gloss = "I:1st Pronoun SG"> chiah4<gloss = "only:Predicate modifier"> chiah4<gloss = "only:Predicate modifier"> chhut4<gloss = "exit:Verb"> khi3<gloss = "go:Verb">
+   "Then I went out."
+
+<S007:A> goa2<gloss = "I:1st Pronoun SG"> choaiN1<gloss = "Clause connector"> chah4<gloss = "bring:Verb"> theh8<gloss = "take:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> [sui2shen1ting1]<gloss = "[walkman]"> siuN1<gloss = "think:Verb"> kong2<gloss = "say,tell, talk:Verb"> khi3<gloss = "go:Verb"> goa7khau2<gloss = "outside:Place word"> tan2<gloss = "wait:Verb"> kho2leng5<gloss = "possibly:Predicate modifier"> e7<gloss = "can possibly:Auxiliary"> chiok4<gloss = "very:Intensifier"> bo5liau5<gloss = "boring:Stative verb"> so2i2<gloss = "therefore:Clause connector"> chah4<gloss = "bring:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> [sui2shen1ting1]<gloss = "[walkman]"> chah4<gloss = "bring:Verb"> le7<gloss = "Progressive marker">
+   "I took a walkman with me, thinking that it would be boring waiting outside So I took a walkman with me."
+
+<S007:A> kiat5ko2<gloss = "as a result:Predicate modifier"> khi3<gloss = "go:Verb"> kah4<gloss = "reach:Verb"> thiaN1<gloss = "living room:Noun"> kong2<gloss = "say,tell, talk:Verb"> kah4<gloss = "only:Predicate modifier"> chai1iaN1<gloss = "know:Verb"> kong2<gloss = "say,tell, talk:Verb"> na7<gloss = "if:Clause connector"> chun7<gloss = "?"> sio2khoa2<gloss = "slightly:Predicate modifier"> u5<gloss = "have:Verb"> giam5tiong7<gloss = "serious:Stative verb">
+   "As a result, when I got to the living room, I just realized that it seemed to be serious."
+
+<S007:A> goa2<gloss = "I:1st Pronoun SG"> beh4<gloss = "want, wish:Verb"> kha3<gloss = "call:Verb"> tian7oe2<gloss = "telephone:Noun"> tng2<gloss = "back:Verb"> khi3<gloss = "go:Verb"> chhu3li3<gloss = "home:Noun"> kiat5ko2<gloss = "as a result:Predicate modifier"> chhu3li3<gloss = "home:Noun"> e5 <gloss = "Attributive marker"> tian7oe2<gloss = "telephone:Noun"> ma7 <gloss="also, too:Predicate modifier"> hai3<gloss = "broken:Stative verb"> khi3<gloss = "go:Verb"> ah4<gloss = "Senetnce final particle">
+   "I wanted to make a phone call back home, but the phoneline was broken too."
+
+<S007:A> a2<gloss = "then:Clause connector"> choaiN2<gloss = "Clause connector"> ti7<gloss = "Preposition"> he1<gloss = "that:Demonstrative"> [shou1yin1ji1]<gloss = "[radio]"> hia1<gloss = "there:Place word"> kah4<gloss = "reach:Verb"> thiaN1<gloss = "hear:Verb"> tioh8<gloss = "Perfective marker"> kong2<gloss = "say,tell, talk:Verb"> eN1 <gloss = "Filler"> eN1 <gloss = "Filler"> siong4 <gloss = "most:Intensifier"> giam5<gloss = "serioius:Stative verb"> siong4<gloss = "most:Intensifier"> eN1<gloss = "Filler"> [di4zheng4]<gloss = "[earthquake]"> siong4<gloss = "most:Intensifier"> giam5tiong7<gloss = "serious:Stative verb"> e5 <gloss = "Attributive marker"> ti7<gloss = "Preposition"> po2li2<gloss = "Place name"> hia1<gloss = "there:Place word">
+   "Listening to the radio, I just realized that the earthquake struck Poli, where it was damaged the most."
+
+<S007:A> a2<gloss = "then:Clause connector"> choaiN2<gloss = "Clause connector"> hit4<gloss = "that:Specifier"> kang2<gloss = "day:Noun"> goaN2 "we:1st Pronoun PL inclusive"> long2 <gloss="all:Predicate modifier"> to2<gloss = "collapse:Verb"> choaiN1<gloss = "Clause connector"> tai7ke1<gloss = "everyone:Pronoun"> be7tang3<gloss = "can't:Auxiliary"> jip8 <gloss = enter:Verb"> khi3<gloss = go:Verb"> he1<gloss = "that:Demonstrative"> [shi4ne4]<gloss = "[downtown]"> kong2<gloss = "say,tell, talk:Verb"> siuN1<gloss = "too:Intensifier"> hui5hiam2<gloss = "dangerous:Stative verb"> ah4<gloss = "Sentence final particle">
+   "And then that day no one could get into the downtown It was said that it was too dangerous."
+
+<S007:A> a2<gloss = "then:Clause connector"> to2<gloss = "then:Clause connector"> ti7<gloss = "Preposition"> goa7khua2<gloss = "outside:Place word"> tan2<gloss = "wait:Verb"> tan2<gloss = "wait:Verb"> tan2<gloss = "wait:Verb"> tan2<gloss = "wait:Verb"> tan2<gloss = "wait:Verb"> kah4<gloss = "reach:Verb"> chai2khi2<gloss = "morning:Noun">
+   "We waited and waited outside until it was morning."
+
+<S007:A> thiN1kng4<gloss = "dawn:Noun"> hia1<gloss = "there:Place word"> kah4<gloss = "reach:Verb"> chiah4<gloss = "only:Predicate modifier"> kha3<gloss = "call:Verb"> tian7oe2<gloss = "telephone:Noun"> ho7<gloss = "give:Verb"> goaN2<gloss = "we:1st Pronoun PL exclusive"> sio2ti7a1<gloss = "younger brother:Noun"> kong2<gloss = "say,tell, talk:Verb"> khoaN3<gloss = "see, watch, look:Verb"> i1 <gloss="he/she/it:3rd Pronoun SG"> u5<gloss = "have:Verb"> an2choaN1<gloss = "how:Question word"> bo5<gloss = "Negation"> in4ui7<gloss = "because:Clause connector"> i1 <gloss="he/she/it:3rd Pronoun SG"> hit4chun7a1<gloss = "then:Time word"> lang5<gloss = "person:Noun"> ti7<gloss = "Preposition"> sin4tek8<gloss = "Place name">
+   "When it was dawn, I phoned my younger brother to see whether he was fine He was in Xinzhu at that time."
+
+<S007:A> a2<gloss = "then:Clause connector"> i1 <gloss="he/she/it:3rd Pronoun SG"> choaiN2<gloss = "Clause connector"> khia5<gloss = "ride:Verb"> o1to2bai2a1<gloss = "autobike:Noun"> ui3<gloss = "Preposition"> sin4tek8<gloss = "Place name"> beh4<gloss = "want, wish:Verb"> beh4<gloss = "want, wish:Verb"> tng2 <gloss = "back:Verb"> khi3<gloss = "go:Verb"> po2li2<gloss = "Place name"> khoaN3<gloss = "see, watch, look:Verb"> goaN2<gloss = "we:1st Pronoun PL exclusive"> chhu3<gloss = "home:Noun"> e5 <gloss = "Attributive marker"> lang5<gloss = "people:Noun">
+   "He rode his motorcycle from Xinzhu to Poli, wanting to see the memebers in our family."
+
+<S007:A> goa2<gloss = "I:1st Pronoun SG"> to2<gloss = "then:Clause connector"> kio3<gloss = "ask:Verb"> i1 <gloss="he/she/it:3rd Pronoun SG"> lai5<gloss = "come:Verb"> tai5tiong4<gloss = "Taichung:Place name"> kah4<gloss = "accompany, go along with:Verb"> goa2<gloss = "I:1st Pronoun SG"> chai3<gloss = "carry:Verb">
+   "I asked him to come to Taichung and give me a ride."
+
+<S007:A> a2<gloss = "then:Clause connector"> kah4 <gloss="accompany, go along with:Verb"> cho3<gloss = "make, do:Verb"> i1<gloss = "he/she/it:3rd Pronoun SG"> kah4<gloss = "accompany, go along with:Verb"> kah4 <gloss="accompany, go along with:Verb"> i1 <gloss="he/she/it:3rd Pronoun SG"> cho3hoe2<gloss = "together:Predicate modifier"> tng2 <gloss = "back:Verb"> khi3<gloss = "go:Verb"> a2ne1 <gloss="in this manner:Predicate modifier">
+   "I went back home with him, like this."
+
+<S007:A> a2<gloss = "then:Clause connector">  tng2 <gloss = "back:Verb"> khi3<gloss = "go:Verb"> chiah4<gloss = "only:Predicate modifier"> khoaN3<gloss = "see, watch, look:Verb"> tioh8<gloss = "Perfective marker">  o1<gloss = "Filler"> chit8<gloss = "one:Number"> lo7<gloss = "Classifier"> teng4<gloss = "top"> khoaN3<gloss = "see, watch, look:Verb"> tioh8<gloss = "Perfective marker"> he1<gloss = "that:Demonstrative"> chiok4<gloss = "very:Intensifier"> che7<gloss = "this:Demonstrative"> chhu3<gloss = "home:Noun"> to3<gloss = "collapse:Verb"> khi3<gloss = "go:Verb">
+   "When we were on the way  back, we saw many collapsing houses."
+
+<S007:A> a2<gloss = "then:Clause connector">  he1<gloss = "that:Demonstrative">  kio5<gloss = "bridge:Noun"> ma7 <gloss="also, too:Predicate modifier"> kio5<gloss = "bridge:Noun"> ma7 <gloss="also, too:Predicate modifier"> long2 <gloss= "all:Predicate modifier"> lo7<gloss = "road:Noun"> lo7<gloss = "road:Noun">  long2 <gloss="all:Predicate modifier">phaiN2<gloss = "broken:Stative verb"> khi3<gloss = "go:Verb"> a2ne1 <gloss="in this manner:Predicate modifier"> a1<gloss = "Sentence final particle">
+   "The bridges, the roads, all of them were all damaged."
+
+<S007:A> a2<gloss = "then:Clause connector"> ki5sit8<gloss = "in fact:Predicate modifier"> lian7<gloss = "include:Verb"> o1to2bai2<gloss = "autobike:Noun"> be7tang3<gloss = "can't:Auxiliary"> koe3<gloss = "cross:Verb">
+   "In fact, it was not accessable even for a motorcycle."
+
+<S007:A> a1m7ku2<gloss = "however:Clause connector"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> hoan5lo2<gloss = "worry:Verb"> chhu3li2<gloss = "home:Noun"> e5 <gloss = "Attributive marker"> lang5<gloss = "people:Noun">
+   "We were worried about the family."
+
+<S007:A> a2<gloss = "then:Clause connector"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> kin2<gloss = "hurry:Stative"> le7<gloss = "Progressive marker"> tng2 <gloss = "back:Verb"> khi3<gloss = "go:Verb"> khoaN3<gloss = "see, watch, look:Verb"> mai2iaN2<gloss = "?"> e1<gloss = "Filler">
+   "We were in a hurry  of going home."
+
+<S007:A> a2<gloss = "then:Clause connector">   khoaN3<gloss = "see, watch, look:Verb">  tioh8<gloss = "Perfective marker">  kong2<gloss = "say,tell, talk:Verb"> goaN2<gloss = "we:1st Pronoun PL exclusive"> chhu3<gloss = "home:Noun"> to2<gloss = "then:Clause connector"> chha1put4to1<gloss = "approximately:Predicate modifier"> i2keng4<gloss = "already:Predicate modifier"> to2<gloss = "then:Clause connector"> to3<gloss = "collapse:Verb"> to3<gloss = "collapse:Verb"> kah4<gloss = "reach:Verb"> chha1put4to1<gloss = "approximately:Predicate modifier"> a1<gloss = "Sentence final particle">
+   "We saw that our house was about to collapse."
+
+<S007:A> to2<gloss = "then:Clause connector"> a1m7ku2<gloss = "however:Clasue connector"> chhu3<gloss = "home:Noun"> e5<gloss = "Attributive marker"> lang5<gloss = "people:Noun"> long2 <gloss = "all:Predicate modifier"> chiaN5<gloss = "very:Intensifier">  an4choan5<gloss = "safe:Stative verv">
+   "However, the family members were all safe."
+
+<S007:A> so2i2<gloss = "therefore:Clauce connector"> heN1<gloss = "that:Demonstrative"> a2<gloss = "then:Clause connector"> to2<gloss = "then:Clause connector"> khoaN3<gloss = "see, watch, look:Verb"> chhu3<gloss = "home:NOun"> e5 <gloss = "Attributive marker"> lang5<gloss = "people:Noun"> peng5an4<gloss = "safe:Stative verb"> a2ne1<gloss = "in this manner:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> ho2<gloss = "good:Stative verb"> a1<gloss = "Sentence final particle">
+   "Therefore, it was good enough as long as the family memebers were safe."
+
+<S007:A> a1m7ku2<gloss = "however:Clause connector"> khoaN3<gloss = "see, watch, look:Verb"> khi2 <gloss="rise:Verb"> lai5 <gloss="come:Verb"> sio2khoa2<gloss = "slightly:Predicate modifier"> kiong2po3<gloss = "horrible:Stative verb">
+   "However, it looked like a little bit scary."
+
+<S007:A> [yin1wei4 ?le5] <gloss="?"> he1<gloss = "that:Demonstrative"> lo2<gloss = "road:Noun"> a1<gloss = "Filler"> chhu3<gloss = "home:Noun"> chit8<gloss = "one:Number"> lo2<gloss = "road:Noun"> teng4<gloss = "?"> chiok4<gloss = "very:Intensifier">  che2<gloss = "much:Stative verb"> he1<gloss = "that:Demonstrative"> to3<gloss = "collapse:Verb"> khi3<gloss = "go:Verb"> e5<gloss = "Attributive marker"> chhu3<gloss = "home:Noun"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "On the way, (we saw that) all the roads and houses were damaged."
+
+<S007:A> ho2<gloss = "good:Stative verb"> a1<gloss = "Sentence final particle"> chha1put4to1<gloss = "approximately:Predicate modifier"> a1<gloss = "Sentence final particle">
+   "Okay That's about it."

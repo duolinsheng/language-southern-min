@@ -1,0 +1,25 @@
+{
+    "userId": "p012",
+    "profile": {
+        "age": "77",
+        "gender": "先生",
+        "education": "專科/大學",
+        "hometown": "基隆市",
+        "nativeLanguage": "台語",
+        "nativeLanguageOther": "",
+        "fluency_台語": "5",
+        "speechHealth": ""
+    },
+    "deviceInfo": {
+        "userAgent": "Mozilla/5.0 (iPad; CPU OS 26_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/144.0.7559.95 Mobile/15E148 Safari/604.1",
+        "deviceType": "Tablet",
+        "label": "N/A",
+        "sampleRate": "N/A",
+        "channelCount": "N/A",
+        "mimeType": "N/A",
+        "autoGainControl": "N/A",
+        "noiseSuppression": "N/A",
+        "echoCancellation": "N/A"
+    },
+    "submissionTimestamp": "2026-02-13T07:02:31.703Z"
+}

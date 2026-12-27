@@ -1,0 +1,432 @@
+
+<S004:A> che1 a2ne1 he2 le7 a2ne1 iN2kai1 to2 lok8 e5 tioh8 a1
+"Like this, it should be able to do the recording."
+
+<S004:B> be7 lah3 li2 siuN1 hng7 siuN1 hng7 be7sai3
+"It won't. You are too far away. Being too far away won't work."
+
+<S004:A> a2ne1 khe3 le7 chiok4 ki5koai3 e5 neh4 
+"Locating like this feels very strange."
+
+<S004:B> be7 lah3 a2 bo5 li2 to7 che1 khah4 kin3
+"No, it won't. Why don't you sit closer?"
+
+<S004:A> a2 [fa1xian4] chim2ma2 si7 a2ne1 neh42 
+"I found out that it is like this now."
+
+<S004:A> tai5oan5 e5 lu2xiN3 [zhen1de1] a2 beh4 [cheng1qi3yi2pian4tian] hoN1
+"Females in Taiwan really want to shoulder the world."
+
+<S004:B> be7 iau4kin3 li2 na7 u5 [zhong1tai2yu3]
+"It is okay if you mix Mandarin and Taiwanese."
+
+<S004:A> [zhong1tai2yu3]
+"Mandarin and Taiwanese."
+
+<S004:A> e7 hoN1
+"Yes."
+
+<S004:A> goa2 ti7 le7 kong4si1 khoaN1 tioh8 to7 si7 a2ne1 ah4
+"What I have seen in the company is like this."
+
+<S004:A> che1 le7 lan2 kong2 ko3 ang4 ko3 kiaN2 ko3lang5oan3 nah3
+"It is said that taking care of your husband and taking care of your children, you are resented.
+
+<S004:A> chin4 e5 ah4
+"It is true."
+
+<S004:A> so2i2 goa2 m5 chiah7 kong2 [wo3] goa2 ma7 m5 si7 kong2 [jiao4ni3men1yi2ding4]choaN2 ma7 mai3 [jie2hun1] ho2 ah4 ma7 m5 si7 ma7 be7sai2 a2ne1 kong2
+"That's why I said...I am not suggesting that you guys definitely shouldn't get married. It shouldn't be said like this."
+
+<S004:A> a2 iN1ui7 [wo3 de1 hun1yin1] si7 chiok4 [me3man3] e5
+"It is because my marriage is perfect."
+
+<S004:B> gao2 chai1
+"I know."
+
+<S004:A> li2 chai1 khoaN1 e5 chuai5 hoN1
+"You know. You can tell, right?"
+
+<S004:A> so2i2 na7 kio3 lang5 [bu4 jie2hun2] a2ne1 kan2na2 kong2 lan2 ka1ki1 ho2 to2 ho2 ah4
+"Thus, if I advise people not to get married, it seems that it is fine as long as I myself am fine."
+
+<S004:B> li2 ai3 koh4 khah4 kin3 le7 goa2 kam4kak4 khah4 ho2 neh4
+"You should get closer. I think it will be better."
+
+<S004:A> hoN1 si7 a2ne1 o1 a2ne1 bo5 kau3 hio3 a2ne1 bo5 kau3 hio3
+"Is that so? Is it not enough like this? Isn't it enough?"
+
+<S004:B> li2 khoaN1 lan2 siaN1 piN1piN1 to2 chai1 siuN1 se3 siaN1
+"Look, you will notice it is not loud enough if you look at the sound wave, which is flat."
+
+<S004:A> hoN1
+"Is that so?"
+
+<S004:A> a2 to2 ai3 siaN1 chiok4 toa7 siaN1 a2ne1 o1
+"It should be very loud. Like this?"
+
+<S004:A> a2ne1 u5 kau4 toa7siaN1 bo5
+"Is it louder like this?"
+
+<S004:B> u5 bo5
+"Is it?"
+
+<S004:A> hoN1 a2ne1 u5
+"Yes. It is like this."
+
+<S004:B> goa2 to2 kah4 li2 kong2
+"As I told you."
+
+<S004:A> chin4 neh4 goa2 to2 kong2 li5khui1 li5khui1 [sha1lu4] i2au7 gao2 khi3 kah4 tai3tiong7 chhi7
+"It is true. After I left Shalu, I went to Taichung City."
+
+<S004:A> iN1ui7 gao2 khah4cha2 khoaN1 tioh8 long2 si7 po2sip8pang4 lan2 chia1 e5 ka1tiuN3
+"Because what I met before were parents in the cram school here."
+
+<S004:A> a2 chia1 e5 ka1tiuN3 lan2 khoaN1 tioh8 to2 si7 chin4chiaN1 to2 si7 iN2 che1 [ji1ben3de5] [zhi2ye4fu4nv3] ah4 a2 si7 chit8 koa2 [jia1ting2zhu3fu4] ah4
+"And the parents we see here are really career women or some housewives."
+
+<S004:A> a2 [ta1men1 de1 guan1nian4 li3mian4] to2 si7 iong7 goa2 tioh5 iau1kiu5 gin2a2 kong4ko3 ho2 to2 ho2 ah4
+"And from their point of view, I have to ask my child to study hard. That is the only thing my child has to do."
+
+<S004:A> tioh8 tioh8 tioh8 goa2 chhoa5 gin2a2 lai5 chia1 po7sip4 goa2 ma7 si7 cheng4kiN1 u5 he1 ka1tiuN3 chhoa5 lai5 kah4 li2 kong2 a2 to2 goa2 bo5 siaN1mih8 iau3kiu5 lah3 chit8pah4 hun7 to2 ho2
+"Right. I send my child to this cram school. I indeed met parents who took their childern here and told me that they didn't have any other demand. 100 points will be good."
+
+<S004:A> gao2 kah4 i1 kong2 phaiN2sek3 li2 che1 le5 iau3kiu5 goa2 cho3 be7 kau3
+"I told him that I am sorry but I couldn't fulfill your request."
+
+<S004:A> tioh8 goa2 kam4oan3 boai3 than3 ah4 gao2 ho5pit4 to2 kah4 than3 chit4 tiau5 chiN1 iN1ui7 goa2 cho3 be7 kau3 ah4 
+"That's right. I'd rather not to make money out of this. Why do I want to make money out of you? Because I couldn't make it."
+
+<S004:A> tioh8 bo5
+"Isn't it right?"
+
+<S004:A> a2 lim7 lim7 tioh8 bo5 lim7 tioh8 che1 siaN1 bo5
+"Do you recognize who this is?"
+
+<S004:C> [you3la1]
+"Yes."
+
+<S004:C> [you3la]
+"Yes."
+
+<S004:C> [wo3 kan4 de5 chu1lai2 lah4]
+"I can recognize."
+
+<S004:B> iN1ui7 goa2 le7 lim7chin4 theng4 i1 lok4im4 so2i2 goa2 bo5 chhap4 li2
+"Because I was focusing on her recording, I didn't notice you."
+
+<S004:B> kin3 neh4 ke3siok4
+"Hurry. Go on."
+
+<S004:A> bo5 iau1kin3 goaN2 long2 ma7 si7 long2 kong2 [tai2yu3 ban3] e5 ah4
+"It's okay. We all speak in Taiwanese."
+
+<S004:B> [mei2you3] goaN2 beh4 [yi2ge1 yi2ge1] ah4
+"No. We want to do it one by one."
+
+<S004:A> [liao2tian1] e5 [fang1shi4] to2 e7sai1 ah4
+"It works by chatting."
+
+<S004:B> heN1 ah4 heN1 ah4 heN1 ah4 heN
+"Yes."
+
+<S004:A> a2 i1 goa2 le7 i1 le7
+"And I...he..."
+
+<S004:A> i1 le7 [jia1na2da4] boau3kin3 lah3 goaN2 si7 le7 [liao2tian1] i1 che1 si7 [liao2tian1] e5 nia7
+"She is in Canada. It's okay. We are chatting. This is done just by chatting."
+
+<S004:B> heN1 a1
+"Yes."
+
+<S004:A> che1 [zhu3] bo5 [zhu3ti2] ma7 bo5 bo iau3kin4 ma7 i1 kan2na2 beh4 tai5gi2 a2ne1 [shou1yin1] niah1
+"There's is not a certain topic. She just wants to record some Taiwanese."
+
+<S004:B> heN1
+"Yes."
+
+<S004:B> heN1
+"Yes."
+
+<S004:A> beh4 ai3 kong2 tai5gi2 e5
+"She wants us to talk in Taiwanese."
+
+<S004:B> heN1 ah4 a2 liam5miN1 oaN1 li2 o1
+"Yes. It will be your turn later."
+
+<S004:B> liam5miN1 kong2 chit8 le5 a1 ko3su7 ho7 goaN2 theng4 le7 heh3
+"Later, tell us a story."
+
+<S004:A> gao2 chim2ma2 le7 phoe1pheng5 tai5oan5 e5 lam5siN1 neh4 
+"I am critisizing the males in Taiwan."
+
+<S004:A> heN1 a2ne1 goaN2 ang4 lai5 ah4
+"Yes. Like this, my husband has come."
+
+<S004:A> goaN2 ang4 lai5 ah4 goa2 si7 beh4 an2na1 kong2 e5 lok8 khi3
+"My husband has come here. How could I continue the topic?"
+
+<S004:B> li2 to2 kong2 lok8 khi3 i1 i1 m5 si7 lah3
+"You keep talking. He is not."
+
+<S004:A> i1 m5 si7 lah3 i1 chin4chiaN1 si7 goa2 khoaN1 koe3 chin4chiaN1 si7 [yi4lei4] lah3
+"He is not. He is really a heterogeneous one I have ever seen."
+
+<S004:B> heN1
+"Yes."
+
+<S004:B> i1 m5 si7 lah3 heN1 ah4
+"He is not. Yes."
+
+<S004:A> tioh8 a1
+"Yes."
+
+<S004:B> a2 li2 a2 li2 li2 sin4 khi3 piN1a1 lah3
+"You go away for now."
+
+<S004:B> [da4ge1] liam5mi7 chiah4 lai5
+"Older brother, you come later."
+
+<S004:A> khah4 be7
+"It wouldn't be..."
+
+<S004:A> khah4 be7 lok8im4 lok8 be7 be7 a2ne1 ah4
+"It wouldn't be like this."
+
+<S004:C> tai5gi2 e5 po7hun7 li2 lok8 be7
+"For the part of Taiwanese language, it wouldn't be able to record...(unfinished utterance)"
+
+<S004:A> i1 beh4 pha3 chut4liao2 ah4
+"She wants to type as data."
+
+<S004:B> gao2 beh4 cho3 [zi1liao4ku4]
+"I'd like to establish a database."
+
+<S004:A> i1 beh4 cho3 [zi1liao4ku4] a2 goaN2 che1 siaN1im4 kau3 si5chuN1 e5 ti7 he1 [guo2ji4ban3] e5 neh4 [kai1wan2xiao4]
+"She wants to establish a database. My voice will be in a global version. No kidding."
+
+<S004:B> [quan2shi4jie4kai1fang4shi3yong4]
+"It is open to the whole world."
+
+<S004:B> liam5e1 chia3 chhoe7 li2 o1 li2 liam5e1 ai4 tng2ai5 o1
+"I will find you later. You have to come back later."
+
+<S004:A> hoN1 ah4 liam5e1 beh4 an2na1 kio3 li2 li2 to2 kong2 li2 e5 [xin1ku3 tan2] a2ne1 lah3
+"Later on she will ask you...you talk about your history of struggling."
+
+<S004:C> kong2 khah4 piau1chun2 tai5gi2 a1si7 beh4 kong2 u5 kiuN1 e5
+"Do you want me to speak more standard Taiwanese or with more accent?"
+
+<S004:C> lok8kang2 kiuN1 a1si7 beh4 hai1khau2 kiuN1
+"Lok-kang accent or Hai-kau accent?"
+
+<S004:B> long2 kong2
+"Speak both."
+
+<S004:C> heN1
+"Yes."
+
+<S004:A> i1 beh4 ai3 e5 to2 si7 chong4 u5 e5 long2 u5 e5 long2 u5 e5 kiuN2 goa2 che1 sng3 nan5po7 kiuN1 lah3
+"She wants all of the accents. Mine is a southern accent."
+
+<S004:B> heN1
+"Yes."
+
+<S004:A> a2 so2i2 goa2 m5 chiah4 kong2 hoN1 ki5sit4 goa2 li5khui1 po2sip4pan4 khi3 kau4 goa7khau2 si7 goa2 chit8 le5 [zui4da4] e5 [cheng2zhang3] e5 [ji1hui4]
+"That's why I said that leaving the cram school and going out was the biggest chance for me to grow."
+
+<S004:A> i1 ti7 chit4 piN1 khoaN1 tioh8 ka1tiong2 chin4chiaN1 e5 goa2 goa2 chit8 le [lau3shi1] [tao3lun4] koe3 nia7
+"The parents who he meets here...really, I just have discussed about this with a teacher here."
+
+<S004:A> lan2 i2chin5 se3han3 si5chun7 lan2 e5 ka1tiong2 ho7 lan2 e5 long2 bo5 hit4 chiong3 [da4ge2ju2] 
+"Since we were kids, what our parents has given us has not been something in a grand scope."
+
+<S004:A> kam2kak4 gin2a2 koai7 to2 ho2 koai7koai7 thak8chhe1 to2 ho2 goa2 kong2 goaN2 [nian2jia1] goaN2 [po2jia1] e5 gin2a2 ta7ke1 to2 u5 kau3 koai7
+"They feel that it is enough that kids behave with discipline. It is enough that they study only. I would say that kids in my own family...husband's family all behave with discipline."
+
+<S004:A> tan7si7 le7 khi3 kau3 goa7khua2 u5 [jing4zheng1li4] bo5 goa2 kah4 li2 kong2 pit4giap8 ma7 si7 khai1si2 le7 hoan5lo2 ah4
+"However, are they competative once they go out? Let me tell you, they still start worrying once they graduate."
+
+<S004:A> li2 bo5 [jing4zheng1li4] ma1
+"You are not competative!"
+
+<S004:A> lan2 ti7 chit4 piN1 khoan4 tioh8 e5 ka1tiong2 in1 beh4 ai3 e5 gin2a2 to2 si7 kan2na2 koai7koai7
+"The parents we meet here. The kinds of kids they want are those behave with discipline."
+
+<S004:A> thak8chhe1 thak8chhe1 to2 ho2 a1 [ke3shi4] lan2 e5 ka1tiong2 long2 bo5 siuN7 tioh8 ka1ti1
+"Studying is enough. But the parents do not think about themselves."
+
+<S004:B> thak8chhe1 to2 ho2 a1
+"Studying is enough."
+
+<S004:A> gao2 ka1ti1 u5 [duo1shao3 neng2nai4] goa2 be7 iau3kiu5 gao2 e5 gin2a1 saN1mih8 mih8kiaN7
+"How capable am I? What could I demand my kids?"
+
+<S004:A> tioh8 bo5
+"Isn't it right?"
+
+<S004:A> a2 so2i1 goa2 li5khui1 chia1 kau3 chhi3 lai2 khi3 e5 si5chun7 goa2 hoat4hian4 oan5choan5 bo5 kang7khoan2 e5 mih8kiaN7 ah4
+"Thus, when I left here and went to the city, I found something that was completely different."
+
+<S004:A> so2i2 goa2 chim2ma2 khai1si1 tui3 gin2a2 boe7 iau3kiu5 seng5chek4
+"Thus, from now on, I don't just ask my kids to do well on their studying."
+
+<S004:A> ki5sit4 cho3 po2sip4pan4 che1si7 [bu2fu4ze2ren4] e5
+"In fact, as (the ownder of) a cram school, it is irresponsible (to do so)."
+
+<S004:A> tan7si7 goa2 tui3 goa2 ka1ti7 e5 gin2a2 goa2 e7tang3 chhiuN1 kong2 goa2 [tang1][yong3gan3 de5 ma1ma1]
+"However, for my own kids, as you said, I could be a brave mother."
+
+<S004:B> tioh8
+"Right."
+
+<S004:B> li2 e7tang3 [dang1]
+"You could be a brave mother."
+
+<S004:A> chin4 e5 ah4 goa2 chim2ma2 cho3 [yong3gan3de5 ma1ma1]
+"It is true. Now I want to be a brave mother."
+
+<S004:A> i1cha3 kam2kak4 khoan4 tioh8 gin2na2 [xue2xiao4 ke4cheng2] e5 seng5chek4
+"In the past,I feel that I looked at how the kids were doing in school."
+
+<S004:A> nai3 kho2 a1ne1 lan2 to2 e7 sim4 lai2 to2 [bu4shu1fu2]
+"What did you do on the test? We felt uncomfortable in mind."
+
+<S004:A> a2 li2 li2 li2 si7 an2na2 li2 cha1mi5 si7 bo5 thak8chhe1 hio3
+"What's wrong with you? Didn't you study last night?"
+
+<S004:A> tan7si7 goa2 chim2ma2 m5 si7 neh4
+"However, I am not like this now."
+
+<S004:A> iN1ui7 goa2 chim2ma2 khi3 kau4 gao7khau2 e5 si5 goa2 [fa1xian4] kong2 [nu3li4] hoN1 lan2 chiok4 phah1piaN3 [ke3shi4] tit4tioh8 e5 seng5chek4 m5 si7 [jue2dui4de]
+"Because now I go outside, I realize that it is not absolute that we could do well on test even if we work very hard."
+
+<S004:A> phi3ju7 kong2 goa2 khoan3 chiok4 che7 lang5 chiok4 phah1piaN3 tan7si7 i1 than4 e5 chiN1 m5 si7 sioN1 che7
+"For example, I have seen many people working very hard; however, they do not make the most money."
+
+<S004:A> a2 iN1ui7 lan2 chim2ma2 e5 chiok4 chiok4 [xian4shi2] e5 ma3 a2 to2 si7 khoan3 li2 e5 [shou1ru4]
+"Now we are very practicle. We look into your income."
+
+<S004:A> li2 e5 [nu3li4 cheng2du4 gen1 shou1ru4]
+"How much you work hard and your income."
+
+<S004:A> kiat4ko2 goa2 khoan3 tioh8 e5 gin2a2 ma7 si7 a2ne1 ah4
+"As a result, the kids I have seen are also like this."
+
+<S004:A> kiat4ko2 chim2ma2 khoaN3 tioh8 goaN2 kiaN2 khi3 [xue2xiao4] tng2 lai5 e5 si5chun7 [kao3bu4hao3] goa2 kah4 kong2 [er2zi mei2guan1xi1]
+"As a result, now I see that my son doesn't do well on tests in school. I say to him that 'it is okay, son.'"
+
+<S004:A> o1 goa2 chai1iaN2 li2 i2keng4 chiok4 [nu3li4] e5 ki5sit4 chhiouN1 ma1ma1 kin4a2 chiok4 phah4piaN3 goa2 ma7 [bu2jian4de2] kin4a2 si7 u5 [shou1ru4] e5
+"I know you have worked hard. In fact, like me, I worked very hard today, but it was not necessarily that I had income today."
+
+<S004:A> [wo3 bai4fang3 le1 hen3duo1 wo3 zhao3le1] chiok4 che7 peng5iu2 ah4 ta7ke1 cho3 [feng1xiang3] tan7si7 bo5 i3teng4 u5 [shou1ru4]
+"I visited many...I visited many friends and shared with everybody; however, it was not necessarily that I had income."
+
+<S004:A> lan2 goa2 kin4a2 bo5 khi3 chhoe7 lan2 eh1
+"Today I didn't visit anybody, but..."
+
+<S004:A> [gao3bu4hao3] to2 si7 chiok4 che7 lang5 iN1ui7 in1 khoaN3 tioh8 pat4 lang5 e1 a2 koh4 si7 goa2 e5 peng5iu2 khai1si7 in1 beh4 iong7 san2phiN2 e5 si5chun7
+"Probably it was that many people saw that the others (using the products), who were also my friends. When they wanted to start using the products..."
+
+<S004:A> tui3 goa2 u5 [zhi2jie1 shou1ru4] [ke3shi4] goa2 ma7 kam3kak4 [wo3shi4zai4bang1zhu4ta1men1]
+"I had direct income, but I also felt that I was helping them."
+
+<S004:A> iN1ui7 kiaN7khong4 [jian4kang1wu2jia4] tioh8 m5 tioh5
+"Because health, health is priceless, right?"
+
+<S004:A> goa2 chim2ma2 koh4 kong2 kong2 thoh4tng3 lai5 to2 goa2 khi3 kau3 he1 le5 tai3tiong4 chhi7 e5 si5chun7
+"Now I am back to the topic that when I went to the Taichung City."
+
+<S004:A> chiap4chhiok4 tioh8 [ge4hang2ge4ye4]
+"I had contact with people from different fields."
+
+<S004:A> goa2 i1cha4 tui3 [chuan2xiao1] si7 chiok4 [fan3dui4] [wo3 zhen1de1 shi4 hen3 fan3dui4]
+"I used to oppose to direct selling. I was really against (direct selling)."
+
+<S004:A> goa2 bo5 chan3seng5 iN1ui7 lan2 bo5 khi3 [shen1ru4 liao3jie3]
+"I didn't not agree, because we didn't try to understand (what direct selling was)."
+
+<S004:A> to2 chhiuN1 lan2 kong2 e5 kong2 li2 bo5 liau2kai3 che1le5 mih8kiaN7 li2 kah4 kong2 [wo3 bu4 xi3huan1] neh4
+"It was like what we said...you don't understand this stuff. You told me that you don't like it."
+
+<S004:A> kit5si4 he1 si7 [cuo4wu4]
+"In fact, it was wrong."
+
+<S004:B> heN1 a2 lan2 long2 u5 [cheng2jian4] ah4
+"Right. We stereotype things."
+
+<S004:A> long2 u5 [cheng2jian4]
+"We stereotype things."
+
+<S004:A> kiat4 khi3 kah4 hia1 e5 si5chun7 goa2 chi2si7 khoaN1 tioh8 chiok4 choe7 [obasang] chin4chiaN1 si7 khoaN3 khi2 lai5 to2 si7 kong2 tai5 kong2 kok4gi2 be7 lian2tng2
+"As a result, when I went there, I simply saw so many middle-aged women, who, looked like, really couldn't even speak Mandarin fluently."
+
+<S004:A> tioh8 bo5 [shang4tai2] theh8 [maiku] [maiku] e7 chhoah4
+"Right? They trembled when they had a microphone on the stage."
+
+<S004:A> e1 goa2 kah4 li2 kong2 che1 iN1ui7 goa2 chhoa7 koe7 nng7 e5 phok4 phok4su7
+"I am telling you about this because I once guided two people with Phd degrees."
+
+<S004:B> m1
+"Yes."
+
+<S004:A> goa2 le7 cho3 che1 le5 [zu3zhi1] e5 si5chun7 goa2 chhoa7 koe7 nng7 e5 phok4su7
+"While I was working for this organization, I once guided two people with Phd degree."
+
+<S004:A> ki5sit4 phok4su7 m5 si7 bo5 ho2 ki5sit4 si7 in1 ka1ki7 [nao3jin1 de5 wen4ti2]
+"In fact, I am not saying that it is not good having Phd degree. In fact, it is the problem inside their heads."
+
+<S004:A> so2i2 lin2 chham4 lan5 bo5 kang7khoan2 li2 e5 [nao3jin1] chham4 lan5 bo5 kang7khoan2
+"Thus, you are different. Your brains are different from the others."
+
+<S004:A> iN1ui7 phi3ju7 kong2 goa2 chhoa7 chit8 le5 [bo2shi4] i1 kam2kak4 kong2 oa2 chit8 keng4 kong4si1 chiok4 ho2 than3 e5 tan2 goa2 gao2 tng2 lai5 gian7kiu2 i1 e5 che3to7 chit8 le7
+"For example, I guided a guy with a Phd degree. He felt that this company was really making profits. Wait for me. I will go back and study its system."
+
+<S004:A> chit8 le7 gian7kiu2 nng7 saN1 ko3 goeh8 long2 le7 sia2 chhe1 ho7 goa2 nia7
+"Once he started studying (the company), he just wrote up books for me in the couples of the months."
+
+<S004:A> chit8 nng7 saN1 ko3 goeh8 e5 si5kan4 i1 long2 bo5 le7 cho3 giap8chek4
+"In the two or three months, he was not doing any business."
+
+<S004:B> hm
+"Yes."
+
+<S004:A> bo5 le7 kah4 lang5 [nu3li4 fen1xiang3] i1 long2 le7 sia2 chhe1 ho7 goa2
+"He was not working hard on sharing. He was just writing up books for me."
+
+<S004:B> hm
+"Yes."
+
+<S004:A> kah4 goa2 kong2 ai3 an2noa2 cho3 an2noa2 cho3
+"He told me how to do (this) and how to do (that)."
+
+<S004:A> kiat4ko2 li2 kah4 siuN1 kong4si1 e7 [cai3na4] be7 
+"As a result, do you think the company would adopt (the way he did)?"
+
+<S004:A> li2 oan5chhoan5 bo5 giap8che4 e5 lang5 li2 beh7 kah4 hit4 chiong2 he1 [yue4shou1ru4 bai3wan4] e5 lang5 an2noa2 than3 chiN1
+"You don't build up any credit from doing business. And you want to teach people who make millions a month how to make money?lang5"
+
+<S004:A> kam4 u5 kho2leng5 ah4
+"Is it possible?"
+ 
+<S004:A> bo5 [shi2zhan4 jing1yan4]
+"Without practical experience."
+
+<S004:B> bo5 [shi2zhan4 jing1yan4]
+"Practical experience."
+
+<S004:A> a1m7ku2 i1 to2 kam2kak4 kong2 oa1 chit4 keng4 kong4si1 thai3 ho2 than3 goa2 it8teng7 ai3 ho2ho2a1 gian7kiu2
+"However, he felt that he had to study well this company since this company made a lot of profits."
+
+<S004:B> hm
+"Yes."
+
+<S004:A> so2i2 lan2 chim2ma2
+"Thus, now we..."
+
+<S004:B> ho7 goa2 [cun2dang3] chit8 le7
+"Let me save the file."
+
+<S004:A> ho2 li2 [cun2dang3]
+"Okay. You save the file."

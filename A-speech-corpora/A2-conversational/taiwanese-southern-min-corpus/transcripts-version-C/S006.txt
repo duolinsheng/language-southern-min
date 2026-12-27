@@ -1,0 +1,114 @@
+
+<S006:A> eN5<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> kin4a2jit8<gloss = "today:Time word"> lai5<gloss = "come:Verb"> kah4<gloss = "accompany, go along with:Verb"> tai7ke1<gloss = "everyone:Pronoun"> kai3siau7<gloss = "introduce:Verb"> kong2<gloss = "say,tell, talk:Verb"> beh4<gloss = "want, wish:Verb"> an2na1<gloss = "how:Question word"> iong7<gloss = "use:Verb"> chui2cheng4<gloss = "crystal:Noun"> chui2cheng4<gloss = "crystal:Noun"> chu1a1<gloss = "bead:Noun"> lai5<gloss = "come:Verb"> chheng4<gloss = "string:Verb"> chit8<gloss = "one:Number"> chiah4<gloss = "Classifier"> [tai4di2 xiong2]<gloss = "[teddy bear]">
+   "Today we'd like to introduce to you abou how to make a teddy bear with beads."
+
+<S006:A> eN5<gloss = "Filler"> thau5khi2<gloss = "in the beginning:Predicate modifier"> hoN1<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> chit8<gloss = "one:Number"> chiah4<gloss = "Classifier"> [tai4di2 xiong2]<gloss = "[teddy bear]"> tai7khai3<gloss = "approximately:Predicate modifier"> ai3<gloss = "need to:Verb"> iong7<gloss = "use:Verb"> kah4<gloss = "reach:Verb"> si3<gloss = "four:Number"> pah4<gloss = "hundred:Noun"> liap8<gloss = "Classifier"> e5<gloss = "Attributive marker"> chui2cheng4<gloss = "crystal:Noun">
+   "In the beginning, we need about 400 crystal beads for making the teddy bear."
+
+<S006:A> so2i2<gloss = "therefore:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive"> tioh8<gloss = "Clause connector"> ai3<gloss = "need:Verb"> eN5<gloss = "Filler"> soan2tek<gloss = "select:Verb"> li2<gloss = "you:2nd Pronoun SG"> kah4i3<gloss = "like:Verb"> e5<gloss = "Attributive marker"> e5<gloss = "Attributive marker"> sek4chhai2<gloss = "color:Noun"> a2<gloss = "Filler"> lai5<gloss = "come:Verb"> lai5<gloss = "come:Verb"> boe2<gloss = "buy:Verb">
+   "Therefore, we have to select and buy the color you like."
+
+<S006:A> a2<gloss = "Filler">  to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> lan2<gloss = "we:1st Pronoun PL inclusive:> bak8chiu1<gloss = "eye:Noun"> e5<gloss = "Attributive marker"> po5hun7<gloss = "part:Noun"> i1<gloss = "he/she/it:3rd Pronoun > SG" e5<gloss = "Attributive marker"> sek4chhai2<gloss = "color:Noun"> khah4<gloss = "more:Comparative marker"> bo5<gloss = "Negation"> kang4<gloss = "same:Stative verb">
+   "In addition, it needs a different color for the part of eyes."
+
+<S006:A> a2<gloss = "Filler"> tao7soe2<gloss = "size:Noun"> ma7<gloss = "also, too:Predicate modifier"> khah4<gloss = "more:Comparative marker"> bo5<gloss = "Negation"> kang4<gloss = "same:Stative verb">
+   "The size is also different."
+
+<S006:A> li2<gloss = "you:2nd Pronoun SG">  to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> khi3<gloss = "go:Verb"> be2<gloss = "buy:Verb"> nng7<gloss = "two:Number"> liap8<gloss = "Classifier"> o1<gloss = "black:Noun"> sek4<gloss = "color:Noun"> e5<gloss = "Attributive marker">
+   "You need to buy two black (beads)."
+
+<S006:A> boe2<gloss = "buy:Verb"> nng7<gloss = "two:Number"> liap8<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> poeh4<gloss = "eight:Number"> poeh4<gloss = "eight:Number"> kak4<gloss = "Classifier"> heng5<gloss = "shape:Noun"> e5<gloss = "Attributive marker"> che1<gloss = "this:Demonstrative"> che1<gloss = "this:Demonstrative"> chhui2cheng4<gloss = "crystal:Noun"> [chuan4]<gloss = "[string]"> chhui2cheng4<gloss = "crystal:Noun">
+   "Buy two octangle crystal beads."
+
+<S006:A> a2<gloss = "Filler"> che1<gloss = "this:Deomstrative"> kah4<gloss = "accompany, go along with:Verb"> it8poaN1<gloss = "general:Stative verb"> khah4<gloss = "more:Comparative marker"> bo5<gloss = "Negation"> kang4<gloss = "same:Stative verb">
+   "It is different then general (kinds)."
+
+<S006:A> a2<gloss = "Filler"> leng4goa2<gloss = "in addition:Predicate modifier"> to2<gloss = "then:clause connector"> si7<gloss = "is:Copula"> lan2<gloss = "we:1st Pronoun PL inclusive> phiN1a1<gloss = "nose:Noun"> kah4<gloss = "and:Connector"> khah4<gloss = "foot:Noun"> chhui3<gloss = "mouth:Noun"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> po7hun7<gloss = "part:Noun"> ma7<gloss = "also, too:Predicate modifier"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> tek8piat8<gloss = "particularly:Predicate modifier"> keng2<gloss = "select:Verb"> nng7<gloss = "two:Number"> liap8<gloss = "Classifier"> bo5<gloss = "Negation"> kang4<gloss = "same:Stative verb"> e5<gloss = "Attributive marker"> khah4<gloss = "more:Comparative marker"> toa1<gloss = "big:Stative verb"> liap8<gloss = "Classifier"> e5<gloss = "Attributive marker"> choe3<gloss = "make, do:Verb"> i1<gloss = "he/she/it:3rd Pronoun > SG" e5<gloss = "Attributive marker"> chhui3<gloss = "mouth:Noun"> kah4<gloss = "and:Connector"> phiN1<gloss = "nose:Noun">
+   "In addition, for the eyes and the nose, we need to particulary select two bigger ones to make its eyes and nose."
+
+<S006:A> a2ne1<gloss = "in this manner:Predicate modifier"> chiah4<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> hoat4to5<gloss = "method:Noun"> kah4<gloss = "accompany, go along with:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive> seng4khu1<gloss = "body:Noun"> hia1<gloss = "those:Demonstrative"> chhui2cheng4<gloss = "crystal:Noun"> lai5<gloss = "come:Verb"> khu1piat8<gloss = "distinguish:Verb">
+   "In this way, it can be distinguished from the crystal beads that are used for its body."
+
+<S006:A> a2<gloss = "Filler"> koh4<gloss = "furthermore:Predicate modifier"> lai5<gloss = "come:Verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> khai1si7<gloss = "start:Verb">  chiau3<gloss = "follow:Verb"> tioh8<gloss = "?"> po7chiu7<gloss = "step:Noun"> ui3<gloss = "start:Verb"> thau5<gloss = "head:Noun"> thau5khak4<gloss = "skull:Noun"> seng4<gloss = "first:Predicate modifier"> chhng4<gloss = "string:Verb"> khi2<gloss = "start:Verb">
+   "Moreover, we follow the steps. Start from the head."
+
+<S006:A> thau5khak4<gloss = "skull:Noun"> e5<gloss = "Attributive marker"> po7hun7<gloss = "part:Noun"> eN5<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive:> chiau3<gloss = "follow:Verb"> po7<gloss = "step:Noun"> eN5<gloss = "Filler"> chiau3<gloss = "follow:Verb"> soat4beng5su1<gloss = "manual:Noun"> hoN1<gloss = "Filler"> chit8<gloss = "one:Number"> po7<gloss = "Classifier"> chit8<gloss = "one:Number"> po7<gloss = "Classifier"> chhng4<gloss = "string:Verb">
+   "For the part of head, we follow the manual and string the beads step by step."
+
+<S006:A> chhng4<gloss = "string:Verb"> ho2<gloss = "good:Stative verb"> i2au7<gloss = "after:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> lai5<gloss = "come:Verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> chhng4<gloss = "string:Verb"> seng4khu1<gloss = "body:Noun">
+   "When finishing stringing, we need to string for its body."
+
+<S006:A> a2<gloss = "Filler"> seng4khu1<gloss = "body:Noun"> liau2<gloss = "finish up:Post verb modifier"> i2au7<gloss = "after:Clause connector"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> lan2<gloss = "we:1st Pronoun PL inclusive:> e5<gloss = "Attributive marker"> chit4<gloss = "this:Specifier"> chiah4<gloss = "Classifier"> [tai4di2 xiong2]<gloss = "[teddy bear]"> i1<gloss = "he/she/it:3rd Pronoun > SG" e5<gloss = "Attributive marker"> kha1<gloss = "foot:Noun"> kah4<gloss = "and:Connector"> chhiu2<gloss = "hand:Noun">
+   "After the body, it will be the feet and the hands of the teddy bear."
+
+<S006:A> a2<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> kha1<gloss = "foot:Noun"> kah4<gloss = "and:Connector"> chhiu2<gloss = "hand:Noun"> chit4<gloss = "this:Specifier"> po7hun7<gloss = "part:Noun">
+   "For the feet and the hands..."
+
+<S006:A> ai3<gloss = "need to:Verb"> khah4<gloss = "more:Comparative marker"> tek8piat8<gloss = "particulary:Predicate modifier"> chu3i3<gloss = "notice:Verb"> e5<gloss = "Attributive marker"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> i1<gloss = "he/she/it:3rd Pronoun > SG" i1<gloss = "he/she/it:3rd Pronoun > SG" he1<gloss = "that:Demonstrative"> li2<gloss = "you:2nd Pronoun SG"> li2<gloss = "you:2nd Pronoun SG"> he1<gloss = "that:Demonstrative"> po7chiu7<gloss = "part:Noun"> [bu4zou4]<gloss = "[step]"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> chu3i3<gloss = "notice:Verb">
+   "We need to pay special attention. You need to pay attention to the steps."
+
+<S006:A> a2<gloss = "Filler"> na4<gloss = "if:Clause connector"> bo5<gloss = "Negation"> hoN1<gloss = "Filler"> ka1na1<gloss = "only:Predicate modifier"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> so7chai3<gloss = "place:Noun"> chheng4<gloss = "string:Verb"> m5<gloss = "Negtion"> tioh8<gloss = "correct:Stative verb"> hoN1<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive> kha1<gloss = "foot:Noun"> kah4<gloss = "and:Connector"> chhiu2<gloss = "hand:Noun"> to2<gloss = "then:Clause connector"> bo5<gloss = "Negation"> peng5<gloss = "equal:Stative verb"> tng5<gloss = "long:Stative verb">
+   "Otherwise, if you make a mistake, the feet and the hands would not be equally long."
+
+<S006:A> a2<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive> choe3<gloss = "make, do:Verb"> khi2 <gloss="rise:Verb"> lai5 <gloss="come:Verb"> chit4<gloss = "this:Specifier"> chiah4<gloss = "Classifier"> [tai4di2 xiong2]<gloss = "[teddy bear]"> to2<gloss = "then:Clasue connector"> e7<gloss = "can possibly:Auxiliary"> bai2<gloss = "ugly:Stative verb">
+   "The teddy bear we make will be ugly."
+
+<S006:A> so2i2<gloss = "therefore:Clause connector"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> thiah4<gloss = "tear:Verb"> tiau7<gloss = "drop:Verb"> teng5<gloss = "again:Stative verb"> choe3<gloss = "make, do:Verb">
+   "Therefore, you will have to tear it apart and do it again."
+
+<S006:A> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> po7hun7<gloss = "part:Noun"> si7<gloss = "is:Copula"> chin4<gloss = "very:Intensifier"> eN5<gloss = "Filler"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> po7hun7<gloss = "part:Noun"> si7<gloss = "is:Copula"> chin4<gloss = "very:Intensifier"> iong5i1<gloss = "easy:Stative verb"> hoat4seng4<gloss = "happen:Verb"> e5<gloss = "Attributive marker"> so2i2<gloss = "therefore:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive> ai3<gloss = "need to:Verb"> tek8piat8<gloss = "particularly:Predicate modifier"> chu3i3<gloss = "notice:Verb">
+   "It is very easy to happen something like this for this part. Thus we need to particularly pay attention to it."
+
+<S006:A> in4ui7<gloss = "because:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive> che1<gloss = "this:Demonstrative"> kha1<gloss = "foot:Noun"> kah4<gloss = "and:Connector"> chhiu2<gloss = "hand:Noun"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> po7hun7<gloss = "part:Noun"> hoN1<gloss = "Filler"> i1<gloss = "he/she/it:3rd Pronoun SG"> chin4<gloss = "very:Intensifier"> te2<gloss = "short:Stative verb">
+   "Because the parts for the feet and the hands are very short."
+
+<S006:A> a2<gloss = "Filler"> so2i2<gloss = "therefore:Clause connector"> li2<gloss = "you:2nd Pronoun SG"> na4<gloss = "if:Clause connector"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> so2chai1<gloss = "place:Noun"> bo5<gloss = "Negation"> sit8<gloss = "lose:Verb"> kak4chat8<gloss = "?"> khi3<gloss = "go:Verb"> nia7<gloss = "only:Post clause modifier">
+   "Therefore, if you make a mistake in one part..."
+
+<S006:A> to2<gloss = "then:Clause connector"> e7<gloss = "can possibily:Auxiliary"> to2<gloss = "then:Clause connector"> e7<gloss = "can possibly:Auxiliary"> cho7seng5<gloss = "cause:Verb"> tu2chiah4<gloss = "just now:Time word"> lan2<gloss = "we:1st Pronoun PL inclusive:> kong2<gloss = "say,tell, talk:Verb"> e5<gloss = "Attributive marker"> kha1<gloss = "foot:Noun"> chhiu2<gloss = "hand:Noun"> bo5<gloss = "Negation"> peng5<gloss = "equal:Stative verb"> tng5<gloss = "long:Stative verb"> e5<gloss = "Attributive marker"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> cheng5khong1<gloss = "situation:Noun">
+   "It will cause the situation, as we just mentioned, that the feet and the hands are not equally long."
+
+<S006:A> so2i2<gloss = "therefore:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive> koh4<gloss = "furthermore:Predicate modifier"> chit8<gloss = "one:Number"> kai3<gloss = "Classifier"> kiong5tiau1<gloss = "emphasize:Verb"> chit4<gloss = "this:Specifier"> le5<gloss = "Classifier"> po7hun7<gloss = "part:Noun"> ai3<gloss = "need to:Verb"> tek8piat8<gloss = "paticularly:Predicate modifier"> chu3i3<gloss = "notice:Verb">
+   "Therefore, we emphasize again that we need to pay special attention to this part."
+
+<S006:A> iong7<gloss = "use:Verb"> sim4<gloss = "heart:Noun"> heN1<gloss = "Filler">
+   "Pay attention."
+
+<S006:A> a2<gloss = "Filler"> leng4goa2<gloss = "in addition:Predicate modifier"> in4ui7<gloss = "because:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive"> chit4<gloss = "this:Specifier"> chiah4<gloss = "Classifier"> [tai4di2 xiong2]<gloss = "[teddy bear]"> i1<gloss = "he/she/it:3rd Pronoun SG"> chong2kong2<gloss = "total:Noun"> u5<gloss = "have:Verb"> si3<gloss = "four:Number"> pah4<gloss = "hundred:Noun"> liap8<gloss = "Classifier">
+   "In addition, this teddy bear needs 400 beads in total."
+
+<S006:A> so2i2<gloss = "therefore:Clause connector"> li2<gloss = "you:2nd Pronoun SG"> le7<gloss = "Progressive marker"> choe3<gloss = "make, do:Verb"> si5chun4<gloss = "time:Time word"> chin4<gloss = "very:Intensifier"> iong7i1<gloss = "easy:Stative verb"> hoat4seng4<gloss = "happen:Verb"> kong2<gloss = "say,tell, talk:Verb"> eN5<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> khoaN1<gloss = "watch:Verb"> ku2<gloss = "long:Stative verb"> bak8chiu1<gloss = "eye:Noun"> e7<gloss = "can possibly:Auxiliary"> sng4<gloss = "tired:Stative verb"> e7<gloss = "can possibly:Auxiliary"> siap4<gloss = "dry:Stative verb">
+   "Therefore, it is likely that your get sore and dry eyes after you look at (the bead) for a long time."
+
+<S006:A> lan2<gloss = "we:1st Pronoun PL inclusive"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> chu3i3<gloss = "notice:Verb"> na4<gloss = "if:Clause connector"> ko3teng7<gloss = "fixed:stative verb"> si5kan4<gloss = "time:Noun"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> hoN1<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> ai3<gloss = "need to:Verb"> hioh4khun3<gloss = "take a rest:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifer"> a1<gloss = "Sentence final particle">
+   "We need to pay attention and take a rest once for a while."
+
+<S006:A> a2ne1<gloss = "in this manner:Predicate modifier"> lan2<gloss = "we:1st Pronoun PL inclusive> khah4<gloss = "more:Comparative marker"> boe7<gloss = "Negation"> bak8chiu1<gloss = "eye:Noun"> e7<gloss = "can possibly:Auxiliary"> siuN1<gloss = "too:Intensifier"> koe3<gloss = "over:Verb"> phi5lo5<gloss = "tired:Stative verb"> hoN1<gloss = "Filler">
+   "In this way, our eyes wouldn't get too tired."
+
+<S006:A> a2ne1<gloss = "in this manner:Predicate modifier"> lan2<gloss = "we:1st Pronoun PL inclusive> bak8chiu1<gloss = "eye:Noun"> ma7<gloss = "also, too:Predicate modifier"> si7<gloss = "is:Copula"> e7<gloss = "can possibly:Auxiliary"> siong4hai7<gloss = "damage:Verb"> tioh8<gloss = "Perfective marker"> a2ne1<gloss = "in this manner:Predicate modifier"> ma7<gloss = "also, too:Predicate modifier"> si7<gloss = "is:Copula"> m5<gloss = "Negation"> ho2<gloss = "good:Stative">
+   "In this way, we would damage our eyes. It is not good."
+
+<S006:A> a2<gloss = "Filler"> koh4<gloss = "furthermore:> Predicate modifier lai5<gloss = "come:Verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> lan2<gloss = "we:1st Pronoun PL inclusive> kiu1<gloss = "whole:Determiner"> chiah4<gloss = "Classifier"> [tai3di2 xiong2]<gloss = "[teddy bear]"> choe3<gloss = "make, do:Verb"> ho2<gloss = "good:Stative verb"> i1au7<gloss = "after:Clause connector"> hoN1<gloss = "Filler">
+   "Moreover, after we finish the whole teddy bear..."
+
+<S006:A> eN5 <gloss = "Filler"> it4poaN1<gloss = "in general:Predicate modifier"> lan2<gloss = "we:1st Pronoun PL inclusive"> e7sai3 <gloss = "can:Auxiliary"> choe3<gloss = "make, do:Verb"> nng7<gloss = "two:Number"> chiah4<gloss = "Classifier">
+   "In general, we can make two."
+
+<S006:A> a2ne1 <gloss = "in this manner:Predicate modifier"> khah4<gloss = "more:Comparative marker"> u5<gloss = "have:Verb"> chit8<gloss = "one:Number"> tiu3<gloss = "Classifier"> hoN1<gloss = "Filler">
+   "In this way, we have a pari."
+
+<S006:A> a2 <gloss = "Filler"> chiah4koh4<gloss = "furthermore:Predicate modifier"> khi3<gloss = "go:Verb"> <gloss = ><gloss = "buy:Verb"> boe3 chit8<gloss = "one:Number"> le5<gloss = "Classifier"> lan2<gloss = "we:1st Pronoun PL inclusive"> goa7khau2<gloss = "outside:Place word">  chhin2chhai3<gloss = "easily:Predicate modifier"> to2<gloss = "then:Clause connector"> boe3<gloss = "buy:Verb">  tioh8<gloss = "Perfective marker"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> [zhan3shi4he2]<gloss = "[display container]"> lai5<gloss = "come:Verb"> kah4 <gloss = ><gloss = "accompany, go along with:Verb"> toe3 <gloss = "store:Verb"> khi2 <gloss="rise:Verb"> lai5 <gloss="come:Verb">
+   "And then we buy a display container, where you can get it anywhere, and put it inside."
+
+<S006:A> a2 <gloss = "Filler"> khng<gloss = "put:Verb"> le7<gloss = "Progressive marker"> chhu3<gloss = "home:Noun">  e7 <gloss = "?"> a2ne1<gloss = "in this manner:Predicate modifier"> a2si7<gloss = "or:Clause connector"> kong2<gloss = "say,tell, talk:Verb"> beh4<gloss = "want, wish:Verb"> sang3 <gloss =send, give:Verb > peng5iu2 <gloss = "friend:Noun">
+   "Put it at home or give it to friends."
+
+<S006:A> che1 <gloss = "this:Demonstrative"> long2<gloss = "all:Predicate modifier"> si7<gloss = "is:Copula"> chit8<gloss = "one:Number"> le5 <gloss = "Classifier"> chin4<gloss = "very:Intensifier"> ho2<gloss = "good:Stative verb"> e5 <gloss = "Attributive marker"> le2but8 <gloss = "present:Noun">
+   "It is a very good present."
+
+<S006:A> a1si7 <gloss = "or:Clause connector"> kong2<gloss = "say,tell, talk:Verb"> chit8<gloss = "one:Number"> eN5 <gloss="Filler"> [zhuang1shi4 pin3]<gloss = "[adornment]">
+   "Or it is an adornment."
+
+<S006:A> a2 <gloss = "Filler"> i1siong7 <gloss = "above:Predcate Modifier"> to2 <gloss = "then:Clause Connector"> si7 <gloss = "is:Copula"> lan2 <gloss = "we:1st Pronoun PL inclusive"> [tai4di2 xiong2] <gloss = "[teddy bear]">  e5 <gloss = "Attributive marker"> e5 <gloss = "Attributive marker"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> kai3siau7<gloss = "introduction:Noun">
+   "What I just talked about was an introduction of teddy bear."

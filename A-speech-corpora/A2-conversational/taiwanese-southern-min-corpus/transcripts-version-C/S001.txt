@@ -1,0 +1,966 @@
+
+<S001:B> a2<gloss = "Filler"> bo5<gloss = "Negation"> li2<gloss = "you:2nd Pronoun SG"> kah4<gloss = "accompany, go along with:Verb"> goaN2<gloss = "we:1st Pronoun PL, exclusive"> kong8<gloss = "say,tell, talk:Verb"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> beh4<gloss = "want, wish:Verb"> an2na1<gloss = "how:Quesetion word"> cho3<gloss = "make, do:Verb">
+   "Why don't you tell us how to till the land (for rice field)?"
+
+<S001:A> o1<gloss = "Filler"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> to2<gloss = "then:Clause connector"> goa2<gloss = "I:1st Pronoun SG"> kong2<gloss = "tell, say, talk:Verb"> ho7<gloss = "give:Verb"> li2<gloss = "you:2nd Pronoun SG"> tihaN1<gloss = "listen, hear:Verb"> lah3<gloss = "sentence terminal"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> chia1<gloss = "here:Place word"> lan2<gloss = "We:1st Pronoun PL, inclusive"> chia1<gloss = "here:place word"> si7<gloss = "is:copula"> long2<gloss = "all:post noun modifier"> to1so3<gloss = "majority:Noun"> long2<gloss = "all:post noun modifier"> nng2<gloss = "two:cardinal number"> tang4<gloss = "year:Noun"> m1<gloss = "Filler"> bo5<gloss = "Negation"> hoN1<gloss = "Filler">
+   "Ah. Tilling the land. Let me tell you (about it). Here we usually grow the rice twice a year."
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> cha2<gloss = "early:Stative verb"> tang7a1<gloss = "year:Noun">
+   "That is, early in the year."
+
+<S001:A> chim2ma2<gloss = "now:Time word"> lan2<gloss = "we:1st Pronoun PL, inclusive"> tai5oan5<gloss = "Taiwan:Noun"> m1<gloss = "Filler"> tai5ke1<gloss = "everyone:Pronoun"> long2<gloss = "all:post noun modifier"> chiat4seng2<gloss = "save:Verb"> hit4<gloss = "that:Specifier"> le5<gloss = "Classifier"> kang4chu2<gloss = "technique:Noun"> hoN1<gloss = "Filler">
+   "Now in Taiwan we'd like to save in expenditure on wages."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> long2<gloss = "all:Post noun modifier"> cha2<gloss = "early:Stative verb"> tang4<gloss = "year:Noun"> po3<gloss = "transplant rice:Verb"> po3<gloss = "transplant rice:Verb"> chit8<gloss = "one:Number"> tang4<gloss = "year:Noun"> nia7<gloss = "only:Post clause modifier">  lah3<gloss = "sentence terminal">
+   "we transplanted rice only one time early in the year."
+
+<S001:A> po3<gloss = "transplant rice:Verb"> chit8<gloss = "one:Number"> tang4<gloss = "yeaer:Noun"> nia7<gloss = "only:Post clause modifier"> lah3<gloss = "Sentence terminal"> a2<gloss = "Filler"> chit8<gloss = "one:Number"> tang4<gloss = "year:Noun"> to2<gloss = "then:Clause connector"> chu2<gloss = "?"> a2ne1<gloss = "in this manner:Predicate modifier"> lau5<gloss = "detain, keep, retain:Verb"> thau5<gloss = "head:Noun">
+   "(we) grow (the rice)one time a year. The other time we just leave the head (of the rice plant)."
+
+<S001:B> siaN1mih8<gloss = "what:Noun modifier"> "ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb">
+   "What is it?"
+
+<S001:A> chai1siang4<gloss = "ratooning:Noun"> tiu7<gloss = "rice:Noun"> lah3<gloss = "Setence terminal"> lan2<gloss = "we:1st Pronoun PL inclusive">
+   "Ratooning rice."
+
+<S001:A> lan2<gloss = "We:1st Pronoun PL, inclusive"> nng7<gloss = "two:Number"> ki5<gloss = "period:Noun"> m1<gloss = "Question tag"> a2<gloss = "Filler"> te7it4<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun"> kah4<gloss = "accompany, go along with:Verb"> te7ji5<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun"> e5<gloss = "Attributive marker"> hun4piat8<gloss = "difference:Noun"><gloss = "m1"<gloss = "Question tag">
+   "We (have) two periods. That is the difference bettwen Period 1 and Period 2."
+
+<S001:A> a2<gloss = "Filler"> te7ji5<gloss = "second:Ordinal number"> te7it4<gloss = "first:Ordinal number"> ki5<gloss = "period:Noun"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> u5<gloss = "have:Verb"> po3<gloss = "transplant rice:Verb"> u5<gloss = "have:Verb"> po3<gloss = "transplant rice:Verb"> chhn5<gloss = "rice paddy:Noun"> khah4<gloss = "Comparative marker"> sit8chai7<gloss = "true:Stative verb">
+   "So in Period (we have to) indeed grow the rice plant."
+
+<S001:A> u5<gloss = "have:Verb"> cheng2chhan5ho2<gloss = "farming machine:Noun"> 
+   "There is a farming machine."
+
+<S001:A> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> chiah4<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> chhong3<gloss = "do:Verb"> po4chhan5ki1<gloss = "sowing machine:Noun"> po3<gloss = "transplant rice:Verb"> chhan5<gloss = "rice paddy:Noun"> m1<gloss = "Qustion tag"> hoN1<gloss = "Filler">
+   "And (we) sow the field with a rice sowing machine."
+
+<S001:A> a2<gloss = "Filler"> te7ji5<gloss = "second:Ordianl number"> ki5<gloss = "period:Noun"> to2<gloss = "then:Clause connector"> bo5<gloss = "Negation"> a2<gloss = "Filler"> lah3<gloss = "Sentence terminal"> te7ji5<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun"> e5<gloss = "Attributive marker"> choaN1<gloss = "?"> a2ne1<gloss = "in this manner:Predicate modifier"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> chai3seng4<gloss = "ratooning:Noun"> tiu7<gloss = "rice:Noun"> chu7<gloss = "?"> a2ne1<gloss = "in this manner:Predicate modifier"> koah4<gloss = "cut:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">
+   "We don't do it like that for Period 2. In period 2, it is called ratooning rice. We just cut it."
+
+<S001:A> koh3<gloss = "furthermore:Predicate modifier"> ho7<gloss = "give:Verb"> hoat4<gloss = "grow:Verb"> hoat4<gloss = "grow:Verb"> iN2<gloss = "bud:Noun"> seng5tiong2<gloss = "grow:Verb"> ah2<gloss = "Sentence final particle">
+   "Again we just let it germinate. Growing on its own."
+
+<S001:A> hoat4<gloss = "grow:Verb"> iN2<gloss = "bud:Noun"> e5<gloss = "Attributive marker"> m5<gloss = "Negation"> bian2<gloss = "unnecessary:Verb"> po3<gloss = "transplant rice:Verb"> lah3<gloss = "Sentence terminal"> a2<gloss = "Filler"> bo5<gloss = "Negation"> koh4<gloss = "in this manner:Predicate modifier"> phang3<gloss = "plough:Verb">  lah3<gloss = "Sentence terminal"> 
+   "Just germinating. There's no need to plough."
+ 
+<S001:A> chu7<gloss = "?"> he1<gloss = "that:Demonstrative"> chhan5<gloss = "rice paddy:Noun"> li2<gloss = "you:2nd Pronoun SG"> a2ne1<gloss = "in this manner:Predicate modifier"> koh3<gloss = "furthermore:Predicate modifier"> ia7<gloss = "want:Verb"> pui5<gloss = "fertilizer:Noun"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> a2<gloss = "Filler"> chu7<gloss = "?"> he1<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> koh4<gloss = "furthermore:Predicate modifier"> ho7<gloss = "give:Verb"> hoat<gloss = "germinate:Verb"> iN1<gloss = "bud:Noun"> hoat4<gloss = "germinate:Verb"> iN1<gloss = "bud:Noun">
+   "Just applying fertilizer to the land. Let it gernimate."
+
+<S001:A> a2ne1<gloss = "in this manner:Predicate modifier"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> chai3seng4<gloss = "ratooning:Noun"> tiu7<gloss = "rice:Noun"> lah3<gloss = "Sentence terminal">
+   "This is called ratooning rice.
+
+<S001:A> a2<gloss = "Filler"> chai3seng4<gloss = "ratooning:Noun"> tiu7<gloss = "rice:Noun"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> khah4<gloss = "Comparative marker"> kang4hu1<gloss = "considerate:Stative verb"> e5<gloss = "Attributive marker"> si7<gloss = "is:Copula"> u5<gloss = "have:Verb"> koe3<gloss = "Pre-verb particle"> phut4<gloss = "cut:Verb"> lah3<gloss = "Sentence terminal">
+   "Some people work harder on the ratooning rice. They trim the rice plant."
+
+<S001:A> koe3<gloss = "Pre-verb particle"> phut4<gloss = "cut:Verb"> au7jit8a1<gloss = "a future day:Time noun"> khah4<gloss = "Comparative marker"> che5chaN2<gloss = "neat:Stative verb"> a2ne1<gloss = "in this manner:Predicate modifier"> li2<gloss = "you:2nd Pronoun SG"> thiaN1u5<gloss = "hear, listen:Verb"> u<gloss = "have:Verb">  bo5<gloss = "Negation"> 
+   "If the rice stalk is trimmed,it will be tidy later on."
+ 
+<S001:A> a2<gloss = "Filler"> na7<gloss = "if:Clause connector"> bo5<gloss = "Negation">  phut4<gloss = "cut:Verb">  
+   "If it is not trimmed."
+
+<S001:A> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> au7jit8<gloss = "a future day:Time noun"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> le7<gloss = "Progressive marker"> chhut4<gloss = "grow:Verb"> e5<gloss = "Attributive marker"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> tao7<gloss = "big:Stative verb"> bat4to7<gloss = "belly:Noun"> e5<gloss = "Attributive marker"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> hit4<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> e5<gloss = "Classifier"> chin4<gloss = "very:Intensifier"> hok8<gloss = "complicated:Stative verb (unfinished utterance)"> si7<gloss = "si:Copula"> khia1<gloss = "stand:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> che5<gloss = "even:Stative verb"> lah3<gloss = "Sentence terminal">
+   Later on, some will be uneven and some will be larg. It would be untidy."
+
+<S001:A> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> che5<gloss = "even:Stative verb"> au7jit8a1<gloss = "a future day:Time noun"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> phin2chit4<gloss = "quality:Noun"> tiu7a1<gloss = "rice:Noun"> e5<gloss = "Attributive marker"> phin2chit4<gloss = "quality"> hoN1<gloss = "Filler"> tai5seng4<gloss = "first:Predicate modifier"> chhut4<gloss = "grow:Verb"> e5<gloss = "Attributive marker"> m5<gloss = "Question tag"> to2<gloss = "then:Clause connector"> khng3<gloss = "put:Verb"> hia1<gloss = "there:Place word"> le7<gloss = "Progressive marker"> ng5<gloss = "yellow:Noun"> ah2<gloss = "Sentence final particle"> le7<gloss = "Progressive marker">
+   "If it is not trimmed, later on, the quality of the rice...those that grew first will be yellowing."
+
+<S001:A> a2<gloss = "Filler"> u5<gloss = "have:Verb"> e5<gloss = "can, be able to:Auxiliary"> khng3<gloss = "put:Verb"> e7<gloss = "Progressive marker"> a2<gloss = "Filler"> chim2ma<gloss = "now:Time word"> lan2<gloss = "we:1st Pronoun PL inclusive"> he1<gloss = "that:Demonstrative"> lo7boe2<gloss = "end point:Noun"> lo7boe2<gloss = "end point:Noun"> e5<gloss = "Attributive marker"> lang5<gloss = "person:Noun"> hoN1<gloss = "Filler"> lo7boe2<gloss = "end point:Noun"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> hoN1<gloss = "Filler"> koh4<gloss = "furthermore:Predicate modifier"> chhut4<gloss = "grow:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">
+   "Some are put away. Now people...those grow later on."
+
+<S001:A> i1<gloss = "it:3rd Pronoun SG"> to2<gloss = "then:Clause connector"> khia1<gloss = "stand:Verb"> lo7boe2<gloss = "end point:Noun"> chhut4<gloss = "grow:Verb"> e5<gloss = "Attributive marker"> khah4<gloss = "Comapartive marker"> ban7<gloss = "slow:Stative verb"> a2<gloss = "Filler"> khah4<gloss = "Comparative marker"> koaN1<gloss = "tall:Stative verb"> neh4<gloss = "Sentence terminal">
+   "It was like...Those grow later will be slower and taller."
+
+<S001:A> a2<gloss = "Filler"> tai5seng4<gloss = "first:Predicate modifier"> chhut4<gloss = "grow:Verb"> e5<gloss = "Attributive marker"> khan4<gloss = "Comparative marker"> e2<gloss = "short:Stative verb"> e5<gloss = "Attributive marker">
+   "Those grow earlier...shorter."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comparative marker"> kau3<gloss = "thick:Stative verb"> bo5<gloss = "Negation"> kau3<gloss = "enough:Stative verb"> iaN5iong7<gloss = "nutrition:Noun"> hun7<gloss = "portion:Noun"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comparative marker"> e2<gloss = "short:Stative verb"> ti7<gloss = "Preposition"> e5te2<gloss = "bottom part:Noun"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "There is not enough nutrition. So it's shorter and grow at the lower part."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> au7jit8<gloss = "a future day:Time noun"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> bi2<gloss = "rice grain:Noun"> to2<gloss = "then:Clause connector"> toe3<gloss = "Preposition"> hia1<gloss = "there:Place word"> ni5ku2goeh8chhim4<gloss = "as time goes by (year-lasting-month-deep)"> to2<gloss = "then:Clause connector"> e7<gloss = "can possibly, will:Verb"> ak4ho7<gloss = "be drenched with rain:VO"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> e7<gloss = "can possibly, will:Verb"> kau3<gloss = "rotten:Stative verb"> khi3<gloss = "go:Verb"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "Later on the rice grains get damp from the rain and the grains will become (?)."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> bi2<gloss = "rice:Noun"> chit4<gloss = "quality:Noun"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comparative marker"> bai2<gloss = "bad:Stative verb"> khah4<gloss = "Comparative marker"> o1<gloss = "dark:Stative verb"> lah3<gloss = "Sentence terminal">
+   "The quality of the rice will be worse and the rice will be darker."
+
+<S001:A> a2ne1<gloss = "in this manner:Predicate modifier"> he1<gloss = "that:Demonstrative"> chai3seng4<gloss = "ratooning:Noun"> tiu7<gloss = "rice:Noun"> e5<gloss = "Attributive marker"> phin2chit4<gloss = "quality:Noun"> si7<gloss = "si:Copula"> khah4<gloss = "Comparative marker"> bo5<gloss = "Negation"> ho2<gloss = "good:Stative verb"> lah3<gloss = "Sentence terminal">
+   "In that way, the quality of the ratooning rice is worse."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> na7<gloss = "if:Clause connector"> u5<gloss = "have:Verb"> koe3<gloss = "Pre-verb particle"> phut4<gloss = "cut:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> chim2ma2<gloss = "now:Time word">  tiu7a1<gloss = "rice:Noun"> ho7<gloss = "give:Verb"> tiu7iN1<gloss = "rice bud:Noun"> ho7<gloss = "give:Verb"> he1<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> u5<gloss = "have:Verb"> hoat4<gloss = "germinate:Verb"> ho7<gloss = "give:Verb"> che5chaN2<gloss = "tidy:Stative verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> hoN1<gloss = "Filler">
+   "So if it is trimmed, the rice sprout will grow tidily. "
+
+<S001:A> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> chhong3<gloss = "do:Verb"> he1<gloss = "that:Demonstrative"> lo7<gloss = "Classifier"> phut4chhao2 ki1<gloss = "weeder:Noun"> hoN1<gloss = "Filler"> koh3<gloss = "furthermore:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> chian2<gloss = "trim:Verb"> chit8<gloss = "one:Number"> pai2<gloss = "Classifier"> hoN1<gloss = "Filler">
+   "And trimming the rice again with a rice cutter."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> hoN1<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> ho2<gloss = "give:Verb"> hoat4<gloss = "grow:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">
+   "And let it grow."
+
+<S001:A> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comparative marker">
+   "In this way, it is more."
+
+<S001:A> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> tiu7a1<gloss = "rice:Noun"> au7jit8<gloss = "a future day:Time noun"> to2<gloss = "then:Clause connector"> long2<gloss = "all:Predicate modifier"> khah4<gloss = "Comparative marker"> che5chaN2<gloss = "tidy:Stative verb"> tang5che5<gloss = "together:Predicate modifier"> koh4<gloss = "furthermore:Predicate modifier"> chai3<gloss = "again:Predicate modifier"> hoat4<gloss = "grow:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "Later one the rice plant will be tidier because they grow at the same time."
+
+<S001:A> khia7<gloss = "stand:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> khah4<gloss = "Comparative marker"> che5<gloss = "tidy:Stative verb"> che5chaN2<gloss = "tidy:Stative verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "corect:Stative verb"> lah3<gloss = "Sentence terminal"> kah4<gloss = "accompany, go along with:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> po3<gloss = "transplant rice:Verb"> chhan5<gloss = "rice paddy:Noun"> e5<gloss = Attributive marker > kang7<gloss = "same:Stative verb"> khoan2<gloss = "pattern:Noun"> lah3<gloss = "Sentence terminal">
+   "This way, it will be tidier and will be the same with those that are sown."
+
+<S001:A> to2<gloss = "then:Clause connector"> bo5<gloss = "Negation"> chha1<gloss = "different:Stative verb"> lah3<gloss = "Sentence terminal"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> phin2chit4<gloss = "quality:Noun"> to2<gloss = "then:Clause connector"> au7jit8a1<gloss = "a future day:Time noun"> koah4<gloss = "cut:Verb"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> tiu7a1<gloss = "rice:Noun"> phin2chit4<gloss = "quality:Noun"> to2<gloss = "then:Clause connector"> be7<gloss = "cannot possibly, will not:Auxiliary"> bai3<gloss = "bad:Stative verb"> chiah8<gloss = "eat:Verb"> to2<gloss = "then:Clause connector"> bo5<gloss = "Negation"> chha1<gloss = "different:Stative verb"> a2<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "There will be no difference. Later on the quality of the rice when harvested...it will be tasty."
+
+<S001:B> goa2<gloss = "I:1st Pronoun SG"> goa2<gloss = "I:1st Pronoun SG"> goa2<gloss = "I:1st Pronoun SG"> e5<gloss = "Possessive marker"> i3su3<gloss = "meaning:Noun"> si7<gloss = "is:Copula"> goa2<gloss = "I:1st Pronoun SG"> bun7<gloss = "ask:Verb"> goa2<gloss = "I:1st Pronoun SG"> koh4<gloss = "Furthermore:Predicate modifier"> bun7<gloss = "ask:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> bun7te5<gloss = "question:Noun"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> kong2<gloss = "say, tell, talk:Verb">
+   "What I meant was...I have a question again."
+
+<S001:B> liN2<gloss = "you:2nd Pronoun PL"> he1<gloss = "that:Demonstrative"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> e5<gloss = "Attributive marker"> si5chun7<gloss = "time, season:Time noun"> lan2<gloss = "we:1st Pronoun PL"> e5<gloss = "Attributive marker"> kho2pi8<gloss = "for example:Clause connector"> kong2<gloss = "say, tell, talk:Verb"> goa2<gloss = "I:1st Pronoun SG"> chim2ma8<gloss = "now:Time word"> beh4<gloss = "want, wish:Verb"> po3<gloss = "translpant rice:Verb"> liN2<gloss = "you:2nd Pronoun PL"> m5<gloss = "Negation"> si7<gloss = "is:copula"> long2<gloss = "all:Predicate modifier"> e7<gloss = "can possibly, will:Auxiliary"> siaN2mih8<gloss = "what:Noun modifier"> po3<gloss = "transplant rice:Verb"> ng4a8<gloss = "small rice plant:Noun"> saN8<gloss = "what:Noun modifier"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> koe3seng5<gloss = "procedure:Noun">
+   "When you farm, for example,I'd like to farm...don't you have some procedures?"
+
+<S001:B> he1<gloss = "that:Demonstrative"> chit4khai1si8<gloss = "at the beginning"> kho2pi8<gloss = "for example:Clause connector"> goa2<gloss = "I:1st Pronoun SG"> chim2ma8<gloss = "now:Time word"> na7 beh4<gloss = "want, wish:Verb"> oh8<gloss = "learn:Verb"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> goa2<gloss = "I:1st Pronoun SG"> ai3<gloss = "need to:Verb"> an2na1<gloss = "how:Quesetion word"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> [bu4zou4]<gloss = "[procedure]"> si7<gloss = "is:Copula"> beh4<gloss = "want, wish:Verb"> an2na1<gloss = "how:Quesetion word"> beh4<gloss = "want, wish:Verb"> an2na1<gloss = "how:Question word"> cho3<gloss = "make, do:Verb">
+   "At the beginning, say, I'd like to learn how to farm. What are the steps?"
+
+<S001:A> po3<gloss = "transplant rice:"> chaN3<gloss = "rice paddy:Noun"> chim2ma2<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> chin4<gloss = "very:Intensifier"> kan2tan4<gloss = "easy:Stative verb"> a1<gloss = "Sentence terminal">
+   "Farming is easy now."
+
+<S001:A> chim2ma2<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> sai2<gloss = "drive:Verb"><gloss = "rice paddy:Noun"> chhan5<gloss = "rice paddy:Noun"> le7<gloss = "in:Postposition"> lai5<gloss = "come:Verb"> long2<gloss = "all:Predicate modifier"> it4chhiu2<gloss = "all:Noun"> long2<gloss = "all:Predicate modifier"> ho7<gloss = "ho7-give:Verb"> lang5<gloss = person:Noun"> paupan7<gloss = "manage by contract:Verb"> nah4<gloss = "Sentence terminal">
+   "Now the farming is outsourced. "
+
+<S001:A> lan2<gloss = "we:1st Pronoun PL inclusive"> long2<gloss = "all:Predicate modifier"> lai5<gloss = "come:Verb"> le7<gloss = "Progressive marker"> bauh8<gloss = "contract to do construction/businessShe"> a1<gloss = "Sentence terminal"> 
+   "People will come and provide the service."
+
+<S001:A> a2<gloss = "Filler"> li1<gloss = "you:2nd Pronoun SG"> he1<gloss = "that:Demonstrative"> na7<gloss = "if:Clause connector"> na7<gloss = "if:Clause connector"> u5<gloss = "have:Verb"> siaN2<gloss = "what:noun modifier"> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> lo5<gloss = "classifier"> bo5<gloss = "Negation">
+   "Is there anything...? No..."
+
+<S001:A> lan2<gloss = "we:1st Pronoun PL inclusive"> ma7<gloss = "also:Predicate modifier"> bo5<gloss = "Negation"> siaN2<gloss = "what:Noun Modifier"> le7<gloss = "Progressive marker">
+   "We don't need to..."
+
+<S001:A> na7<gloss = "if:Clause connector"> u5<gloss = "have:Verb"> na7<gloss = "if:Clause connector"> u5<gloss = "have:Verb"> u5<gloss = "have:Verb"> si5<gloss = "is:Copula"> iong7<gloss = "use:Verb"> siaN2<gloss = "what:Noun modifier"> he1<gloss = "that:Demonstrative"> long2<gloss = "all:Predicate modifier"> m5<gloss = "Negation"> he1<gloss = "that:Demonstrative"> long2<gloss = "all:Predicate modifier"><gloss = "Noun"> m7bian2<gloss = "unnecessary to:Auxiliary"> lah3<gloss = "Sentence terminal"> kan4na1<gloss = "only:Predicate modifier"> chhan5<gloss = "rice paddy:Noun"> kong2<gloss = "say, tell, talk:Verb"> chit4<gloss = "this:Specifier"> khu1<gloss = "area:Noun"> to2<gloss = "then:Clause connector"> goa2<gloss = "I:1st Pronoun SG"> e5<gloss = "Possessive marker">
+   "Nothing needs to be done. You just tell them that this paddy field belongs me."
+
+<S001:A> li2<gloss = "you:2nd Pronoun SG"> na7<gloss = "if:Clause connector"> li2<gloss = "you:2nd Pronoun SG"> na7<gloss = "if:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> sai2<gloss = "drive:Verb"> i1<gloss = "he:3rd Pronoun SG"> to2<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> phang2<gloss = "plow:Verb"> m1<gloss = "Filler"> hoN1<gloss = "Filler">
+   "You come and farm for me. And he will come to plow the land.  "
+
+<S001:A> a2<gloss = "Filler"> phang2<gloss = "plow:Verb"> khoaN3<gloss = "see, watch, look:Verb"> li2<gloss = "you:2nd Pronoun SG"> u5<gloss = "have:Verb"> beh4<gloss = "want, wish:Verb"> he1<gloss = "that:Demonstrative"> chu5te7<gloss = "base:Noun"> pui5<gloss = "fertilizer:Noun"> bo5<gloss = "Negation">
+   "When plowing, it depends on whether you'd like to fertilize."
+
+<S001:A> li2<gloss = "you:2nd Pronoun SG"> na7<gloss = "if:Clause connector"> beh4<gloss = "want, wish:Verb"> he1<gloss = "that:Demonstrative"> chu5te7<gloss = "base:Noun"> si7<gloss = "is:Copula"> ia2be7<gloss = "not yet:Auxiliary"> po3<gloss = "transplant rice:Verb"> tiu7a1<gloss = "dry rice:Noun"> chin3cheng5<gloss = "tidy:Stative verb"> to2<gloss = "then:Clause connector"> ia7<gloss = "sow:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> chhan5<gloss = "rice paddy:Noun"> e7<gloss = "Progressive marker"> 
+   "If you'd like to fertilize, before you plant the rice, you apply the fertilizier to the field."
+
+<S001:A> a2<gloss = "Filler"> ho7<gloss = "give:Verb"> chhong3<gloss = "do:Verb"> phang4chhan5ki1<gloss = "cultivators:Noun"> hoN1<gloss = "Filler"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> phang4<gloss = "plow:Verb"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "And the land will be sown with the cultivators."
+
+<S001:A> a2ne1<gloss = "in this manner:Predicate modifier"> na7<gloss = "if:Clause connector"> a2ne1<gloss = "in this manner:Predicate modifier"> khi3<gloss = "go:Verb"> ho7	<gloss = "give:Verb"> phang4<gloss = "plow:Verb "> na7<gloss = "if:Clause connector"> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> e<gloss =Attributive marker >  he1<gloss = "that:Demonstrative"> ho7<gloss = "give name to:Verb"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> chu5te7<gloss = "base:Noun"> lah3<gloss = "Sentence terminal">
+   Like this, the land is tilled. It is applying fertilizer to the subsoil."
+
+<S001:A> he1<gloss = "that:Demonstrative"> ki1chho2<gloss = "base:Noun"> pui5<gloss = "fertilizer:Noun"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "That is applying the base fertilizer."
+
+<S001:A> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> ki1chho2<gloss = "base:Noun"> e5<gloss = "Possesive marker"> ki1chho2<gloss = "base:Noun"> pui5<gloss = "fertilizer:Noun"> e7te2<gloss = "under:Place word"> pui5<gloss = "fertilizer:Noun"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "The base fertilizer. That is the fertilizer for the subsoil."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> chim2ma2<gloss = "now:Time word"> na7<gloss = "if:Clause connector"> si7<gloss = "is:Copula"> po3<gloss = "transplant rice:Verb"> ho7<gloss = "give:Verb"> ho2<gloss = "good:Stative verb"> bo5<gloss = "Negation"> ai3<gloss = "need to:Verb"> 
+   "Now if it is farmed but we don't want it."
+
+<S001:A> po3<gloss = "translplant rice:Verb"> ho2<gloss = "good:Stative verb"> siaN2mih8<gloss = "what:Noun modifier"> saN1<gloss = "three:Number"> kang4<gloss = "day:Noun"> a2<gloss = "Filler"> go7<gloss = "five:Number"> kang4<gloss = "day:Noun">
+   "Three to five days after farming."
+
+<S001:A> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative "> chiah4<gloss = "then:Connector"> kah4<gloss = "accompany, go along with:Verb"> ia7<gloss = "sow:Verb"> cho3<gloss = "make, do:Verb"> kho2pi2<gloss = "for example:Clause connector"> nng7<gloss = "two:Number"> pian3<gloss = "Classifier"> saN1<gloss = "three:Number"> pian3<gloss = "Classifier"> ia7<gloss = "sow:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> hoN1<gloss = "Filler">
+   "Applying (the fertilier) twice or three times."
+
+<S001:A> chiah4<gloss = "then:Connector"> kah4<gloss = "accompany, go along with:Verb"> ia7<gloss = "sow:Verb"> lok8 khi3<gloss = "lok8:Verb   khi3-go:Verb"> ho7<gloss = "give:Verb"> chiah8<gloss = "eat:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> a2<gloss = "Filler"> e7sai3<gloss = "it is permissible to:Auxiliary"> li2<gloss = "?"> lah3<gloss = "Sentence terminal">
+   "It works too applying the fertilizer to the land."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> beh4<gloss = "want, wish:Verb"> he7<gloss = "apply:Verb"> chut5te7<gloss = "base:Noun"> a2<gloss = "Filler"> e7sai3<gloss = "it is permissible to:Auxiliary"> le7<gloss = "Progressive marker">
+   "It works to if you'd like to apply the base fertilizer."
+
+<S001:A> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say, tell, talk:Verb"> li2<gloss = "you:2nd Pronoun SG"> hoN1<gloss = "Filler"> m5<gloss = "Negation"> bat4<gloss = "have experience:Verb"> cho3<gloss = "make, do:Verb"> thau5<gloss = "first (head):Space word"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> be4h<gloss = "want:Verb"> cho3<gloss = "make, do:Verb"> hoN1<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> to2<gloss = "then:Clause connector"> pin5toaN7<gloss = "lazy:Stative verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> u5<gloss = "have:Verb"> e5<gloss = "Possessive marker"> chim2ma2<gloss = "now:Time word"> si7<gloss = "is:Copula"> kong2<gloss = "say, tell, talk:Verb"> long2<gloss = "all:Predicate modifier"> long2<gloss = "all:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> ta1ta1<gloss = "dry (dry-dry):Stative verb"> khah4<gloss = "Comparative marker"> ho2<gloss = "good:Stative verb"> kiaN5<gloss = "walk:Verb"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "You said that you have never farmed. This is the first time and you are lazy to do it yourself. Now...it is easy for walking when it is dry."
+
+<S001:A> a2<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> kah4<gloss = "accompay, go along with:Verb"> he7<gloss = "apply:Verb"> chu5te7<gloss = "base:Noun"> lok8<gloss = "fall:Verb"> khi3<gloss = "go:Verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> chu5te7<gloss = "base:Noun"> pui5<gloss = "fertilizer:Noun"> ki1chho2<gloss = "base:Noun"> pui5<gloss = "fertilizer:Noun"> lah3<gloss = "Sentence terminal">
+   "Like this, just apply the base fertilizer. It is called base fertilizer."
+
+<S001:B> a2<gloss = "Filler"> goa2<gloss = "I:1st Pronoun SG"> si7<gloss = "is:Copula"> kong2<gloss = "say, tell, talk:Verb"> chim2ma8<gloss = "now:Time word"> lan2<gloss = "we:1st Pronoun PL inclusive"> na7<gloss = "if:Clause connector"> kho2pi8<gloss = "for example:Connector"> lan2<gloss = "we:1st Pronoun PL inclusive"> ti7<gloss = "Preposition"> lan2<gloss = "we:1st Pronoun PL inclusive"> ti7<gloss = "Preposition"> ko2cha8<gloss = "ancient times:Time noun"> u5<gloss = "have:Verb"> bo5<gloss = "Negation"> ko2cha8<gloss = "ancient times:Time noun"> e5<gloss = "Attributive marker"> si5chun7<gloss = "time:Time noun"> bo5<gloss = "Negation"> hiah4<gloss = "those:Demonstrative"> e5<gloss:Attributive marker"> ki1hai5<gloss = "machine:Noun"> ah2<gloss = "Sentence final particle"> a2<gloss = "Filler"> ko2cha8  "ancient times:Time noun" long2<gloss = "all:Predicate modifier"> an2na1<gloss = "how:Question word"> a2na1<gloss = "how:Question word"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun">
+   "Now what I am saying is that...for instance, in earlier times, there were no machines. In earlier times, how did people farm?"
+
+<S001:A> hm3<gloss = "Filler">
+   "Hm."
+
+<S001:A> ko2cha2<gloss = "ancient times:Time noun"> long2<gloss = "all:Predicate modifier"> he1<gloss = "that:Demonstrative"> chiaN5<gloss = "very:Intensifier"> kan4kho2<gloss = "miserable:Stative verb"> ko2cha2<gloss = "ancient times:Timenoun">  to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> le5<gloss = "plow:Verb"> chhan5<gloss = "rice paddy:Noun">
+   "In earlier times, it was miserable. In earlier times, we had to plow the land."
+
+<S001:A> na7<gloss = "if:Clause connector"> chit8<gloss = "one:Number"> tang7<gloss = "year:Noun"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> le5<gloss = "plow:Verb"> khi3-lai5<gloss = "come up:Verb"> le5<gloss = "plow:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> ho7<gloss = "give:Verb"> ta1<gloss = "dry:Stative verb"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "If only one time a year, the land has to be plowed and wait until it dries."
+
+<S001:A> chim2ma2<gloss = "now:Time word"> che1<gloss = "this:Demonstrative"> long2<gloss = "all:Predicate modififer"> un4<gloss = "warm:Stative verb"> tang4<gloss = "year:Noun"> koah4<gloss = "cut:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> chim2ma2<gloss = "now:Time word"> ta7<gloss = "pile up:Verb"> te7it4<gloss = "first:Ordinal number"> "ki5"<gloss = "period:Noun">
+   "Now in the warm year, the rice plant is cut. It is the first period."
+
+<S001:A> to2<gloss = "then:Clause connector"> si7<gloss = "is:copula"> le5<gloss = "plow:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> tio5he1a1chhau5<gloss = "(some kind of) weed:Noun"> khah4<gloss = "Comparative marker"> cha2<gloss = "earlier:Stative verb"> lang5<gloss = "person:Noun"> long2<gloss = "all:Predicate marker"> u5<gloss = "have:Verb"> ia7<gloss = "sow:Verb"> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> toa7<gloss = "big:Stative verb"> toa7<gloss = "big:Stative verb"> kong2<gloss = "say, tell, talk:Verb"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> toa7chhai3<gloss = "raddish:Noun"> m1<gloss = "Question Tag"> hoN1<gloss = "Filler"> 
+   "That is, the (? weed) that was plowed. In earlier  times, people sawed so called 'raddish'."
+
+<S001:A> ka1na1<gloss = "it is like"> chhai3thau5<gloss = "turnip:Noun"> le7<gloss = "Progressive marker"> hoN1<gloss = "Filler">
+   "It is like turnip."
+
+<S001:A> a2<gloss = "Filler"> u5<gloss = "have:Verb"> ia7<gloss = "sow:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> tau7a1<gloss = "bean:Noun"> chhiuN7<gloss = "be like:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> hit4<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> lan2<gloss = "we:1st Pronoun PL inclusive"> ho1lian4tau7a1<gloss = "garden pea:Noun"> a2ne1<gloss = "in this manner:Predicate modifier"> hoN1<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> le7<gloss = "Progressive marker"> chaih8<gloss = "eat:Verb"> he1<gloss = "that:Demonstrative"> lo5<gloss = "Classfier"> tau7a1<gloss = "pea:Noun"> kian4le5tau7a2<gloss = "(?) pea:Noun">
+   Sometimes we sow beans like the beans we eat. (?)"
+
+<S001:A> he1<gloss = "that:Demonstrative"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> hoan4a1tau7<gloss = "garden pea:Noun"> lah3<gloss = "Sentence terminal"> he1<gloss = "that:Demonstrative"> khoan2<gloss = "sort:Noun"> e5<gloss = "Attributive marker"> si7<gloss = "is:Copula"> peh4<gloss = "break open:Verb"> jin5<gloss = "kernel"> chiah8<gloss = "eat:Verb"> nia7<gloss = "only:Post clause modifier">
+   "It is called 'Babarian Beans'. For that kind of beans, we eat only the kernel."
+
+<S001:A> khah4<gloss = "Comparative marker"> kau7<gloss = "thick:Stative verb"> bai2<gloss = "bad:Stative verb"> chiah8<gloss = "eat:Verb"> lah3<gloss = "Sentence terminal"> ia7<gloss = "sow:Verb">
+   It is thicker and doesn't taste good."
+
+<S001:A> ia7<gloss= "Filler"> hit4<gloss = "that:Demonstrative"> khoan2<gloss = "sort:Noun"> lok8 khi3<gloss = "lok8:Verb  khi3-go:Verb"> au2<gloss = "rot:Verb"> cho3<gloss = "make, do:Verb"> chheN1-pui5<gloss = "green manure:Noun"> cho3<gloss = "make, do:Verb"> liok8-pui5<gloss = "green manure:Noun"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Setence terminal">
+   "We sow that kind of beans as green manure. That is the case."
+
+<S001:A> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> cho3<gloss = "make, do:Verb"> liok8-pui5<gloss = "green manure:Noun"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> phang4<gloss = "plow:Verb"> phang4phang4<gloss = "plow:Verb"> le7<gloss = "Progressive marker"> "hoN1"<gloss = "Filler">
+   "That will be used as green manure and the land would be plowed."
+ 
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> cho3<gloss = "make, do:Verb"> gin2a2<gloss = "child:Noun"> o1<gloss = "Filler"> chiaN1<gloss = "very:Intensifier"> kan4kho2<gloss = "miserable:Stative verb"> o1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> sit8chai7<gloss = "really:Predicate modifier"> cho3<gloss = "make, do:Verb"> gin2a2<gloss = "child:Noun"> chit4<gloss = "this:Specifier"> tang7<gloss = "year:Noun"> koh4<gloss = "furthermore:Predicate modifier"> koaN5<gloss = "cold:Stative verb"> le7<gloss = "Progressive marker">
+   "And it has to...it was toilsome when I was a kid and it was cold at the period."
+
+<S001:A> it4<gloss = "one:Number"> ki5<gloss = "period:Noun"> e5<gloss = "Attributive marker"> chin4<gloss = "very:Intensifier"> leng2<gloss = "cold:Stative verb"> chin4<gloss = "very:Intensifier"> koaN5<gloss = "cold:Stative verb"> neh4<gloss = "Sentence terminal"> 
+   "It is very cold in the first period."
+
+<S001:A> a2<gloss = "Filler"> phang4<gloss = "plow:Verb"> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> khi3<gloss = "go:Verb"> tah8<gloss = "tread:Verb"> le7<gloss = "Progressive marker"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> sai3<gloss = "drive:Verb"> chhan5<gloss = "rice paddy:Noun"> chhong4<gloss = "do:Verb"> gu5<gloss = "ox:Noun"> a2ne1<gloss = "in this manner:Predicate modifier"> hoN1<gloss = "Filler"> un5a2<gloss = "slowly:Adv"> hueN2<gloss = "push (?):Verb">
+   "Plowing requires treading and we plowed land, make the ox work...doing it slowly (?)."
+
+<S001:A> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> chin4<gloss = "very:Intensifier"> kan3kho2<gloss = "miserable:Stative verb"> a1no3<gloss = "Filler">
+   "Sign. It was toilsome."
+
+<S001:A> a2<gloss = "Filler"> chim2ma2<gloss = "now:Time word"> te7-ji5<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun">
+   "Now the second period..."
+
+<S001:A> chim2ma2<gloss = "now:Time word"> che1<gloss = "this:Demonstrative"> te7it4<gloss = "first:Ordinal number"> ki5<gloss = "period:Noun"> si7<gloss = "is:Copula"> a2ne1<gloss = "in this manner:Predicate modifier"> che1<gloss = "this:Demonstrative"> le5<gloss = "Classifier"> kan4kho2<gloss = "miserable:Stative verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> te7it4<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun"> siong4<gloss = "Intensifier"> kan4kho2<gloss = "miserable:Stative verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> cho3<gloss = "make, do:Verb"> gin2a2<gloss = "child:Noun"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> tah8<gloss = "tread:Verb"> he1<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> toa7chhai3<gloss = "radish:Noun">
+   "Now the first period was like this. It was toilsome...as a kid, the most toilsome was treading on the radish."
+
+<S001:A> a2<gloss = "Filler"> si7toa7lang5<gloss = "parent:Noun"> ai3<gloss = "need to:Verb"> ti7<gloss = "?"> beh4<gloss = "want, wish:Verb"> cheng2<gloss = "mend:Verb"> peng5<gloss = "flat:Stative verb/ Noun"> e5<gloss = "Attributive marker"> si5<gloss = "time:Time word"> chhong4<gloss = "do:Verb"> he1<gloss = "that:Demonstrative"> gu5<gloss = "ox:Noun"> a2ne1<gloss = "in this manner:Predicate modifier"> le7<gloss = "Progrossive marker"> "hoN1"<gloss = "Filler"> 
+   "And my parents had to level the land. They plowed the land with the ox."
+
+<S001:A> he1<gloss = "that:Demonstrative"> chit8<gloss = "one:Number"> kam4lan2<gloss = "?"> chit8<gloss = "one:Number"> kam4lan2<gloss = "?"> hoN1<gloss = "Filler"> a2<gloss = "Filer"> chim2ma2<gloss = "now:Time word"> he1<gloss = "that:Demonstrative"> kam4lan2<gloss = "?"> kau1<gloss = "trench:Noun"> to2<gloss = "then:Clause connector"> a2ne1<gloss = "in this manner:Predicate modifier"> pho5<gloss = "lift:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">
+   "?" 
+
+<S001:A> a2<gloss = "Filler"> chhong3<gloss = "do:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> teng3sim4<gloss = "center:Noun"> hia1<gloss = "there:Place word"> khah4<gloss = "Comparative marker"> koan5<gloss = "high:Stative verb"> to2<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> chhah4<gloss = "insert:Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb">
+   "Stick in the hook at the center where is protruding."
+
+<S001:A> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> to2<gloss = "then:Clause connector"> peng2<gloss = "handle:Noun"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> lan2<gloss = "we:1st Pronoun PL inclusive"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> chhiu2peng2<gloss = "handle:Noun"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> chhiu2peng2<gloss = "handle:Noun">
+   "Push down the handle. We call it 'handle'."
+
+<S001:A> peN2<gloss = "push (?):Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> peng2<gloss = "push (?):Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> a2<gloss = "Filler"> sak4<gloss = "push:Verb"> sak4<gloss = "push:Verb"> khi3<gloss = "go:Verb"> kah4<gloss = "accompany, go along with:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> khia5<gloss = "stand:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> che1<gloss = "this:Demonstrative"> le5<gloss = "Classifier"> ka5lan2kau1<gloss = "(?) hook:Verb"> hoN1<gloss = "Filler">
+   "Push down. Push down and push it to the...and the (?) hook."
+
+<S001:A> to2<gloss = "then:Clause connector"> koa3<gloss = "lid:Noun"> phu5<gloss = "float:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">
+   "And the lid will move."
+
+<S001:A> a2<gloss = "Filler"> chim2ma2<gloss = "now:Time word"> koh4<gloss = "furthermore:Predicate modifier"> koh4<gloss = "furthermore:Predicate modifier"> ji7<gloss = "push:Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> lok8 khi3<gloss = > iu7<gloss = "also, again:Predicate modifier"> koh4<gloss = "furthermore:Predicate modifier"> koh4<gloss = "furthermore:Predicate modifier"> koan5<gloss = "high:Stative verb"> na1<gloss = "Filler"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> ji7<gloss = "push:Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb">
+   "Now it gets higher...(?)...then we push it down again."
+
+<S001:A> a2<gloss = "Filler"> kam4lan2koa3<gloss = "(?) hook:Noun"> goa2<gloss = "I:1st Pronoun SG"> to2<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier" koaN7<gloss = "carry:Verb"> goan5<gloss = "high:Stative verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> sai3chhan5<gloss = "farm:Verb"> chin4<gloss = "very:Intensifier"> kan4kho2<gloss = "miserable:Stative verb"> na7<gloss = "if:Clause connector"> sai3chhan5<gloss = "farm:Verb"> hit4<gloss = "that:Demonstrative"> chun7a1<gloss = "time:Time word"> chhong3<gloss = "do:Verb"> lang5<gloss = "person:Noun"> le7<gloss = "Progressive marker"> sai3<gloss = "drive:Verb"> chin4<gloss = "very:Intensifier"> kan4kho2<gloss = "miserable:Stative verb"> lah3<gloss="Sentence terminal">
+   "And hook up the (?) lid again. Ah. It was very toilsome. Plowing the field at that time was very toilsome."
+
+<S001:B> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> ai3<gloss = "want to:Verb"> kah4<gloss = "accompany, go along with:Verb"> chhan5<gloss = "rice paddy:Noun"> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> beh4<gloss = "want, wish:Verb"> kah4<gloss = "accompany, go along with:Verb"> chhan5<gloss = "rice paddy:Noun"> seng4<gloss = "first:Predicate modifier"> cheng8<gloss = "mend:Verb"> peng5<gloss = "flat:Stative verb"> a2<gloss = "Fille"> cheng8<gloss = "mend:Verb"> peng5<gloss = "flat:Stative verb"> liau2au7<gloss = "after:Sentence connector"> beh4<gloss = "want, wish:Verb"> chhong3<gloss = "do:Verb"> siaN8<gloss = "what:Noun modifier"">
+   "So that is to harrow the field. Harrowing the field. What about after harrowing the field?"
+
+<S001:A> a2<gloss = "Filler"> cheng2<gloss = "mend:Verb"> peng5<gloss = "flat:Stative verb"> liau2au7<gloss = "after:Sentence connector"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> he1<gloss = "that:Demonstrative"> kai3peng5<gloss = "?">
+   "After harrowing up, it is levelling."
+
+<S001:A> kai3peng5<gloss = "?"> tu2-ho2<gloss = "just right:Stative verb"> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> po3<gloss = "transplant rice:Verb"> chhan5<gloss = "rice paddy:Noun"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> beh4<gloss = "want, wish:Verb"> po3<gloss = "transplant rice:Verb"> po3<gloss = "transplant rice:Verb"> a2<gloss = "Filler"> po3<gloss = "transplant rice:Verb"> te7it4<gloss = "first:Ordinal number"> ki5<gloss = "period:Noun"> ah2<gloss = "Sentence final particle">
+   "After levelling, it is sowing. The first period."
+
+<S001:A> o1<gloss = "Filler"> a2<gloss = "Filler"> te7ji7<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun"> to2<gloss = "then:Clause connector"> m1<gloss = "Negation"> si7<gloss = "is:Copula"> o1<gloss = "Sentence final particle">
+   "But it is different for the second period."
+
+<S001:A> te7ji7<gloss = "second:Ordinal number"> ki5<gloss = "period:Noun"> e5<gloss = "Attributive marker"> chim2ma2<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> koh4<gloss = "furthermore:Predicate modifier"> beh4<gloss = "want, wish:Verb"> koh4<gloss = "furthermore:Predicate modifier"> hit4<gloss = "that:Demonstrative"> lo1<gloss = "Classifier"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> koh4<gloss = "furthermore:Predicate modifier"> le5<gloss = "plow:Verb"> khui1<gloss = "open:Stative verb"> o1<gloss = "Filler"> ai3<gloss = "need to:Verb"> koh4<gloss = "furthermore:Predicate modifier"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> peN5<gloss = "plow:Verb"> ka1lam3<gloss = "trench:Noun"> o1<gloss = "Filler">
+   "For the second period, now harrowing has to be done."
+
+<S001:A> ai3<gloss = "need to:Verb"> koh4<gloss = "furthermore:Predicate modifier"> ui3<gloss = "from:Preposition"> khoaN3<gloss = "see, watch, look:Verb"> li2<gloss = "you:2nd Pronoun SG"> beh4<gloss = "want, wish:Verb"> li2<gloss = "you:2nd Pronoun SG"> beh4<gloss = "want, wish:Verb"> le5<gloss = "plow:Verb"> cho3<gloss = "make, do:Verb"> chit8<gloss = "one:Number"> ka1lam3<gloss = "trench:Noun"> a2<gloss = "Filler"> nng7<gloss = "two:Number"> ka1lam3<gloss = "?"> le5<gloss = "plow:Verb"> cho3<gloss = "make, do:Verb"> chit8<gloss = "one:Number"> choa7<gloss = "Classifier"> a3si5<gloss = "or:Connector"> beh4<gloss = "want, wish:Verb"> le5<gloss = "plow:Verb"> cho3<gloss = "make, do:Verb"> nng7<gloss = "two:Number"> choa7<gloss = "do:Verb"> a3si5<gloss = "or:Connector"> beh4<gloss = "want, wish:Verb"> le5<gloss = "plow:Verb"> cho3<gloss = "make, do:Verb"> saN1<gloss = "three:Number"> choa7<gloss = "Classifier"> a2ne1<gloss = "in this manner:Predicate modifier"> lah3<gloss = "Sentence terminal">
+   "It depends on whether you want one trench or two trenches. Plowing into one ditch, two, or three ditches."
+
+<S001:A> a2<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> chiaN5<gloss = "very:Intensifier"> se3<gloss = "small:Stative verb"> choa7<gloss = "Classifier"> chim2ma2<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> tiong4ng4<gloss = "center:Noun"> hia1<gloss = "there:Place word"> kah4<gloss = "accompany, go along with:Verb"> he1<gloss = "that:Demonstrative"> chit8<gloss = "one:Number"> choa7<gloss = "Classifier">
+   "It is a small trench. Plowing one trench in the middle."
+
+<S001:A> a2<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> to2<gloss = "then:Clause connector"> hia1<gloss = "there:Place word">  tho5<gloss = "soil:Noun"> kah4<gloss = "accompany, go along with:Verb"> kut8<gloss = "dig:Verb"> khi3<gloss = "go:Verb"> kiN5a1<gloss = "edge:Noun"> khi3<gloss = "go:Verb">
+   "Scooping away the soil."
+
+<S001:A> a2<gloss = "Filler"> chim2ma<gloss = "now:Time word"> chiah4<gloss = "Clause connector"> kah4<gloss = "accompany, go along with:Verb"> kap8<gloss = "join:Verb"> oa2<gloss = "close to:Stative verb"> lai5<gloss = "come:Verb"> chit4<gloss = "Space word"> piN1<gloss = "side:Noun"> chit8<gloss = "one"> le5<gloss = "one:Number"> kap8<gloss = "Classifier"> oa2<gloss = "close to:Stative verb"> lai5<gloss = "come:Verb"> le5<gloss = "plow:Verb"> to3<gloss = "?"> khi3<gloss = "go:Verb"> koh4<gloss = "furthermore:Predicate modifier"> le5<gloss = "plow:Verb"> to3<gloss = "?"> lai5<gloss = "come:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> kah4<gloss = "accompany, go along with:Verb"> kap8<gloss = "join:Verb"> oa2<gloss = "close to:Stative verb"> lai5<gloss = "come:Verb">
+   "And now cover it up (?), plowing back and forth."
+
+<S001:A> a2ne1<gloss = "in this manner:Predicate modifier"> ho7<gloss = "give name to:Verb"> cho3<gloss = "make, do:Verb"> chit8<gloss = "one:Number"> la1lam3<gloss = "trench:Noun"> lah3<gloss = "Sentence terminal">
+   "It is called on trench."
+
+<S001:A> o1<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> na7<gloss = "if:Clause connector"> beh4<gloss = "want, wish:Verb"> le5<gloss = "plow:Verb"> le5<gloss = "plow:Verb"> chit4<gloss = "this:Space word"> khu1<gloss = "area:Noun"> chhan5<gloss = "rice paddy:Noun"> beh4<gloss = "want, wish:Verb"> le5<gloss = "plow:Verb"> cho3<gloss = "do:"> chit8<gloss = "one"> ka1lam3<gloss = "trench:Noun"> ma7<gloss = "also:Predicate modifier"> e7<gloss = "will:Auxiliary"> iong7<gloss = "use:Verb"> tan7si7<gloss = "but:Clause connector"> he1<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> lo5<gloss = "Classifier"> huiN1-thau5<gloss = "turn around:Verb"> oat8<gloss = "turn:Verb"> chin4<gloss = "very:Intensifier"> hng7<gloss = "far:Stative verb"> lah3<gloss = "Sentence termial">
+   "It works too if you'd like to have one trench for one paddy field, but it takes a long distance to turn around."
+
+<S001:B> heN1<gloss="Filler">
+   "yes"
+
+<S001:A> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> kau3<gloss = "reach:Verb"> thau5<gloss = "head:Noun"> e5<gloss = "Attributive marker"> hia1<gloss = "there:Space word"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> oat8<gloss = "turn:Verb"> chiaN5<gloss = "very:Intensifier"> hng7<gloss = "far:Stative verb"> ah2<gloss = "Sentence final particle"> a2<gloss = "Filler">
+   "When it gets to the end, it needs a lot of space to turn around."
+
+<S001:A> so2i2<gloss = "therefore:Clause connector"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> bo5<gloss = "Negation"> ai3<gloss = "want; Verb">
+   "So some people don't want to do it."
+
+<S001:A> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> he1<gloss = "that:Demonstrative"> hun7<gloss = "divide:Verb"> cho3<gloss = "make, do:Verb"> nng7<gloss = "two:Number"> ka1lam3<gloss = "trench:Noun"> saN1<gloss = "three:Number"> ka1lam3<gloss = "trench:Noun"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "They divide it into two or three trenches."
+
+<S001:A> hun7<gloss = "divide:Verb"> cho3<gloss = "make, do:Verb"> nng7hun7chi1it4<gloss = "one half"> saN1hun7chi1it4<gloss = "one third"> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "That is, dividing it into 2 parts or 3 parts."
+
+<S001:A> khia1<gloss = "stand:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> i3su3<gloss = "meaning:Noun"> lah3<gloss = "Sentence terminal">
+   "That is what it means."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> peng5<gloss = "plow:Verb"> ka1lam3<gloss = "trench:Noun"> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> joah8<gloss = "hot:Stative verb">
+   "For that we had to plow the trench. Oh. It was hot."
+
+<S001:A> siau1<gloss = "hot:Stative verb"> chui2<gloss = "water:Noun"> a2<gloss = "Filler"> beh4<gloss = "want, wish:Verb"> thng3<gloss = "scald:Verb"> si2<gloss = "die:Verb"> a2<gloss = "Filler"> pe5<gloss = "plow:Verb"> lok8-khi3<gloss = "ok-fall:Verb   khi3-go:Verb"> kui1<gloss = "complete, whle:Determiner"> hin4khu1<gloss = "body:Noun"> kui1<gloss = "complete, whle:Determiner"> sin4khu1<gloss = "body:Noun"> koaN7<gloss = "sweat:Noun"> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> pe5<gloss = "plow:Verb"> ka1lam3<gloss = "trench:Noun"> chin4<gloss = "very:Intensifier"> kan4kho3<gloss = "miserable:Stative verb">
+   "The water was so hot. Ah. plowing the trench was very tilesome."
+
+<S001:A> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> lah3<gloss = "Sentence terminal"> hit4<gloss = "that:Demonstrative"> chun7a1<gloss = "time:Time word"> cho3<gloss = "make, do:Verb"> goa2<gloss = "I:1st Pronoun SG"> goa2<gloss = "I:1st Pronoun SG"> cho3<gloss = "make, do:Verb"> gin2a2<gloss = "child:Noun"> chin4<gloss = "very:Intensifier"> kan4kho3<gloss = "miserable:Stative verb">
+   "Farming! As a kid, it was tedious."
+
+<S001:B> a2<gloss = "Filler"> pe5<gloss = "plow:Verb"> ka1lam3<gloss = "trench:Noun"> liau2au7<gloss = "after:Clause connector"> chiah4<gloss = "then:Clause connector"> chiah4<gloss = "then:Clause connector"> he1<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> chha3<gloss = "transplant:Verb"> he1<gloss = "that:Demonstrative"> tiu7a8<gloss = "rice seedlings:Noun"> hio8<gloss = "Filler">
+   "Do you transplant the rice seedlings after you plow the trench?"
+
+<S001:A> pe5<gloss = "plow:Verb"> ka1lam3<gloss = "trench:Noun"> liau2au7<gloss = "after:Clause connector"> to2<gloss = "then:Clause connector"> khng3<gloss = "put:Verb"> le7<gloss = "Progressive marker"> chiah4<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> taN7<gloss = "carry:Verb"> hit4<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> tiu7le2a1thau5<gloss = "(?) head:Noun"> kah4<gloss = "accompany, go along with:Verb"> hok4<gloss = "?"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> m1<gloss = "Question tag"> hoN1<gloss = "Filler">
+   "After plowing the trench, (?)"
+
+<S001:A> pe5<gloss = "plow:Verb"> ka1lam3<gloss = "trench:Noun"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> beh4<gloss = "want, wish:Verb"> kah4<gloss = "accompany, go along with:Verb"> hok4<gloss = "?"> ho7<gloss = "give:Verb"> chit8<gloss = "one:Number"> ka1lam3<gloss = "trench:Noun"> chit8<gloss = "one:Number"> ka1lam3<gloss = "trench:Noun"> he1<gloss = "that:Demonstrative"> tiu7le2a1thau5<gloss = "(?)head:Noun"> beh4<gloss = "want, wish:Verb"> kah4<gloss = "accompany, go along with:Verb"> am4<gloss = "cover (sth) completely:Verb"> ok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal"> 
+   "(?)"
+
+<S001:A> beh4<gloss = "want, wish:Verb"> kah4<gloss = "lok8:Verb   khi3-go:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> chhong3<gloss = "do:Verb"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> koah4pe5<gloss = "?"> a2ne1<gloss = "in this manner:Predicate modifier"> kah4<gloss = "accompany, go along with:Verb" koah4<gloss = "cut:Verb"> ho7<gloss = "give:Verb"> noa7<gloss = "soft:Stative verb">
+   "?"
+
+<S001:A> lang5<gloss = "person:Noun"> pe5<gloss = "climb:Verb"> khi3li2<gloss = "go up:Verb"> tah8<gloss = "tread:Verb"> a2<gloss = "Filler"> gu5<gloss = "ox:Noun"> a2ne1<gloss = "in this manner:Predicate modifier"> thoa1<gloss = "pull:Verb">
+   "People tread on it and the ox pulls."
+
+<S001:A> he1<gloss = "that:Demonstrative"> chap8peh4<gloss = "eighteen:Number"> khi2<gloss = "cog:Noun"> chap8peh4<gloss = "eighteen:Number"> chap8peh4<gloss = "eighteen:Number"> khi2<gloss = "cog:Noun"> e5<gloss = "Attributive marker"> hit4<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> koah6pe5<gloss = "?">
+   "The (?) with 18 cogs."
+
+<S001:A> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> u5<gloss = "have:Verb"> chit8<gloss = "one:Number"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> na7<gloss = "it looks like:Sentence modifier"> chit8<gloss = "one:Number"> boe7<gloss = "Classifier"> lian5hi5<gloss = "silver carp:Noun"> a2ne1<gloss = "in this manner:Predicate modifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> to1a1<gloss = "knife:Noun"> to1a1<gloss = "knife:Noun"> piN2piN2<gloss = "flat:Stative verb"> iN5iN5<gloss = "round:Stative verb"> a2ne1<gloss = "in this manner:Predicate modifier"> hoN1<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "The shape looks like a silver carp. The blade is short and round."
+
+<S001:A> a2ne1<gloss = "in this manner:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> kah4<gloss = "accompany, go along with:Verb"> thai5<gloss = "cut:Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "Cut it down like this."
+
+<S001:A> chhong4<gloss = "do:Verb"> te7<gloss = "Preposition"> he1<gloss = "that:Demonstrative"> chha5<gloss = "wood:Noun"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> liam5<gloss = "glue:Verb"> te7<gloss = "Preposition"> he1<gloss = "that:Demonstrative"> chha5<gloss = "wood:Noun"> hia1<gloss = "there:Place word"> a2<gloss = "Filler"> nng7<gloss = "two:Number"> piN1<gloss = "edge:Noun"> ah2<gloss = "Sentence final particle">
+   "Assemble the blade on the log. On the both sides of the log."
+
+<S001:A> a2<gloss = "Filler"> tu2<gloss = "exactly:Predicate modifier"> that4<gloss = "stop up:Verb"> phang7<gloss = "crack:Noun"> that4<gloss = "stop up:Verb"> phang7<gloss = "crack:Noun"> that4<gloss = "stop up:Verb"> chit4<gloss = "this:Determiner"> le5<gloss = "Classifier"> phang7<gloss = "crack:Noun"> that4<gloss = "stop up:Verb"> hit4<gloss = "that:Determiner"> lo5<gloss = "Classifier"> phang7<gloss = "crack:Noun"> a2ne1<gloss = "in this manner:Predicate modifier"> hoN1<gloss = "Filler"> 
+   "It is  (?)"
+ 
+<S001:A> he1<gloss = "that:Demonstrative"> a2ne1<gloss = "Quesetion marker"> kah4<gloss = "accompany, go along with:Verb"> koah4<gloss = "cut:Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative"> a2<gloss = "Filler"> lang5<gloss = "person:Noun"> pe5<gloss = "climb:Verb"> khi3<gloss = "go:Verb"> hit4<gloss = "that:Demonstrative"> tin2<gloss = "top:Noun"> kah4<gloss = "accompany, go along with:Verb"> tah8<gloss = "tread:Verb"> le7<gloss = "Preogressive marker"> a2<gloss = "Filler"> i1<gloss = "it:3rd Pronoun SG"> he1<gloss = "that:Demonstrative"> to1a1<gloss = "knife:Noun"> bak8<gloss = "blade:Noun"> to2<gloss = "then:Clause connector"> ui3<gloss = "from:Preposition"> he1<gloss = "that:Demonstrative"> to1<gloss = "soil:Noun"> kang3<gloss = "come down (?):Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> m1<gloss = "Question tag">
+   "Cut it down like that and step on it. The blade will cut into the soil."
+
+<S001:A> a2<gloss = "Filler"> kang3<gloss = "come donw (?):Verb"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> gu5<gloss = "ox:Noun"> to2<gloss = "then:Clause connector"> kiaN5<gloss = "walk:Verb"> a2<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> to2<gloss = "then:Clause connector"> kah4<gloss = "> accompany, go along with:Verb" koah4koah4<gloss = "cut:Verb"> ho7<gloss = "give:Verb"> noaN1<gloss = "soft:Stative verb"> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> "lah3"<gloss = "Sentence terminal"> 
+   "When the blade cut into the soil, the ox will pull. The soil will be cut the soil loose."
+ 
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> koah4<gloss = "cut:Verb"> koah4<gloss = "cut:Verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> koah4<gloss = "cut:Verb"> than2tit4<gloss = "lengthwise:Post verb modifier"> a2<gloss = "Filler"> koh4<gloss = "furthermore:Predicate modifier> tah8<gloss = "tread:Verb"> than2hoaiN5<gloss = "crosswise:Post verb modifier"> to2<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier> hoaiN5<gloss = "?"> lio3<gloss = "Sentence final particle">
+   "Cutting is...it has to be cut lengthwisely and crosswisely."
+
+<S001:A> koah4<gloss = "cut:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> koah4<gloss = "cut:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> chhan5<gloss = "rice paddy:Noun"> chhan5<gloss = "chhan5-rice paddy:Noun:> tho7<gloss = "rice paddy:Noun"> ai3<gloss = "need to:Verb"> kah4<gloss = "accompany, go along with:Verb"> koah4<gloss = "cut:Verb"> than2tit4<gloss = "lenghthwise:Post verb predicate">
+   "Cutting the soil in the field. Cut it vertically."
+
+<S001:A> tah8<gloss = "tread:Verb"> than2tit4<gloss = "lengthwise:Post verb modifier"> e5<gloss = "Attributive marker"> chaih4<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> tah8<gloss = "tread:Verb"> than2hoaiN5<gloss = "crosswise:Post verb Modifier"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "Step on it lengthwisely and step on it crosswisely."
+
+<S001:B> a2<gloss= "Filler">   che1<gloss= "this:Demonstrative">   cho3<gloss=make, do:Verb> liau7<gloss= "finish up:Post verb modifier">  liau2au7<gloss= after:Clause connector>
+   "What is it after this is done?"
+
+<S001:A> a2<gloss = "Filler"> cho3<gloss = "make, do:Verb"> liau2<gloss = "finish up:Post verb modifier"> liau2au7<gloss = "after:Clause connector"> chiah4<gloss = "then:Clause connector"> to2<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> goa2<gloss = "I:1st Pronoun SG"> thau5tu2a2<gloss = "just now:Time word"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> cheng2-peng5<gloss = "cheng2-mend:Verb  peng5-flat:Stative verb"> m1<gloss = "Question tag">
+   "After this, as I just told you, it is levelling."
+
+<S001:A> a2<gloss = "Filler"> cheng2-peng5<gloss = "cheng2-mend:Verb  peng5-flat:Stative verb"> liau2au7<gloss = "after:Clause connector"> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> chhong3<gloss = "make:Verb"> chit8<gloss = "one:Number"> ki1<gloss = "cog:Noun"> hit4<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> hit4<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> chha5<gloss = "wood:Noun"> chin4<gloss = "very:Intensifier"> tao7<gloss = "big:Stative verb"> kho1<gloss = "Classifier"> kong2<gloss = "say,tell, talk:Verb"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> kai3loa7tang7<gloss = "?"> kah4<gloss = "accompany, go along with:Verb"> kai3<gloss = "?"> ho7<gloss = "give:Verb"> peng5<gloss = "flat:Stative verb">
+   "After levelling, we use a big log that is called (?) to level the field."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> kah4<gloss = "accompany, go along with:Verb"> kai3<gloss = "?"> ho7<gloss = "give:Verb"> peng5<gloss = "flat:Stative verb"> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> beh4<gloss = "want, wish:Verb"> po3<gloss = "transplant rice:Verb"> chhan5<gloss = "rice paddy:Noun">
+   "Level it up and then transplant the rice seedlings."
+
+<S001:A> a2<gloss = "Filler"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> long2<gloss = "all:Predicate modifier"> chhong3<gloss = "do:Verb"> chhiu2-kang1<gloss = "workmanship:Noun"> po3<gloss = "translpant rice:Verb"> e5<gloss = "Attributive marker"> heN1a8<gloss = "yes">
+   "In ealier times, we did it manually."
+
+<S001:B> heN1a1<gloss= "yes">
+   "yes"
+
+<S001:A> chit8<gloss = "one:Number"> le5<gloss = "CL"> lang5<gloss = "person:Noun">
+   "one person"
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> long2<gloss = "all:Predicate modifier"> po3<gloss = "transplant rice:Verb"> to2the3<gloss = "moving backward:Verb"> e5<gloss = "Attributive marker"> ah2<gloss = "Sentence final particle"> a2<gloss = "Filler">
+   "We moved backforwardly while transplanting the rice seedlings."
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> chit8<gloss = "one:Number"> kha1<gloss = "Classifier"> ng5<gloss = "yellow:Noun"> chun5a1<gloss = "boat:Noun"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> khau1<gloss = "uproot:Verb"> ng4a1<gloss = "small rice plant:Noun"> khau1<gloss = "uproot:Verb"> ho7<gloss = "give:Verb"> tu2<gloss = "exactly:Predicate modifier"> chit8<gloss = "one:Number"> chit8<gloss = "one:Number"> thai1<gloss = "Classifier"> chit8<gloss = "one:Number"> thai1<gloss = "Classifier"> hoN1<gloss = "Filler"> a2<gloss = "Filler   "> mo3<gloss = "carry:Verb"> lai5<gloss = "come:Verb"> ng5<gloss = "yellow:Noun"> chun5a1<gloss = "boat:Noun"> te7<gloss = "inside:Noun">
+   "There was a yellow container (?). We had to uprooted the rice plants and carried them to the yellow container."
+
+<S001:A> a2<gloss = "Filler"> sak4<gloss = "push:Verb"> to2the3<gloss = "moving backward:Verb"> a2<gloss = "Filler"> lang5<gloss = "person:Noun"> to2<gloss = "then:Clause connector"> aN3<gloss = "bend down:Verb"> le7<gloss = "Progressive verb"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> a2ne1<gloss = "in this manner:Predicate modifier"> to2the3<gloss = "moving backward:Verb">
+   "Moving backward. Squating down by bending at the knees. Moving backward like this."
+
+<S001:A> to2<gloss = "then:Clause connector"> to2the3<gloss = "moving backward:Verb"> lu7<gloss = "slide:Verb"> ah2<gloss = "Sentence final particle"> chhiuN1<gloss = "is like:Verb"> lan2<gloss = "> we:1st Pronoun PL inclusive" lang5<gloss = "person:Noun"> long2<gloss = "all:Predicate modifier"> ma7<gloss = "also:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> lak8<gloss = "six:Number"> chang4<gloss = "Classifier"> to2<gloss = "then:Clause connector"> chu7<gloss = "?"> a2ne1<gloss = "in this manner:Predicate modifier"> po3<gloss = "transplant rice:Verb"> khng3<gloss = "put:Verb"> le7<gloss = "Progressive marker"> hoN1<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifie"> a2ne1<gloss = "in this manner:Predicate modifie"> to2the3<gloss = "moving backward:Verb"> lu7<gloss = "slide:Verb"> hoN1<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifie"> po3<gloss = "transplant rice:Verb"> ng5<gloss = "yellow:Noun"> chun5a<gloss = "boat:Noun"> sak4<gloss = "push:Verb"> khi3<gloss = "go:Verb"> a2<gloss = "Filler"> ng5a1<gloss = "small rice plant:Noun"> theh8<gloss = "take:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> a2<gloss = "Filler"> koh4<gloss = "furthermore:Predicate modifie"> a2ne1<gloss = "in this manner:Predicate modifier"> po3<gloss = "transplant rice:Verb"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "Moving forward like this like this, transplanting six of the rice seedlings, like this like this. Pushing the yellow container and transplanting the seedlings like this."
+
+<S001:A> heN1<gloss = "Filler">  long2<gloss = "all:Predicate modifier"> ma7<gloss = "also:Predicate modifier"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> iong7<gloss = "use:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> po3<gloss = "transplant rice:Verb"> ah2<gloss = "Sentence final particle">
+   "Yes. It had to transplant like this."
+
+<S001:A> heN1<gloss = "Filler"> lah3<gloss = "Sentence terminal"> hit4<gloss = "that:Demonstrative"> chun7a1<gloss = "time:Time word"> hit4<gloss = "that:Demonstrative"> chun7a1<gloss = "time:Time word"> po3<gloss = "transplant rice:Verb"> chhan5<gloss = "rice paddy:Noun"> kan4kho2<gloss = "miserable:Stative verb">
+   "Yes. At that time transplanting was tedious."
+
+<S001:A> a2<gloss = "Filler"> chim2ma2<gloss = "now:Time word"> long2<gloss = "all:Predicate modifier"> bo5<gloss = "Negation"> ah2<gloss = "Sentence final particle"> chim2ma2<gloss = "now:Time word"> lan2<gloss = "we:1st Pronoun PL inclusive"> long2<gloss = "we:1st Pronoun PL inclusive"> che7<gloss = "this:Determiner"> le5<gloss = "Classifier"> che7<gloss = "this:Determiner"> le5<gloss = "Classifier"> bin7-teng2<gloss = "top:Place noun"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> ng5a1<gloss = "small rice plant:Noun"> to2<gloss = "then:Clause connector"> lu7lu7<gloss = "then:Clause connector"> le7<gloss = "Progressive marker"> a2<gloss = "Filler"> cho3<gloss = "make, do:Verb"> chit8<gloss = "one:Number"> pai2<gloss = "Classifier">
+   "Now it is not like that. Now people sit on the machine and push the rice seedlings at a time."
+
+<S001:B> po3<gloss = "transplant rice:Verb"> chhan5<gloss = "rice paddy:Noun"> e8<gloss = "Filler"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> po3<gloss = "transplant rice:Verb"> ng5a8<gloss = "small rice plant:Noun"> liau8<gloss = "finish up:Post verb modifier"> le5<gloss = "Filler"> po3<gloss = "translplant rice:Verb"> ng5a8<gloss = "small rice plant:Noun"> liau2au7<gloss = "after:Clause connector"> beh4<gloss = "want, wish:Verb"> chhong3<gloss = "do:Verb"> saN8<gloss="what:Noun modifier"> 
+   "What is it after transplanting the rice seedlings?"
+
+<S001:A> po3<gloss = "transplant rice:Verb"> ng5a1<gloss = "small rice plant:Noun"> liau2<gloss = "finish up:Post verb modifier"> ma7<gloss = "also:Predicate modifier"> si7<gloss = "is:Copula"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> so1chhau2<gloss = > ah2<gloss = "Sentence final particle">
+   "After transplanting, we still had to do weeding."
+
+<S001:A> ai3<gloss = "need to:Verb"> khau1<gloss = "uproot:Verb"> chhau2<gloss = "weed:Noun"> ah2<gloss = "Sentence final particle">
+   "Pulling out weeds was needed."
+
+<S001:A> khau1<gloss = "uproot:Verb"> chhau2<gloss = "weed:Noun"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> bo5<gloss = "Negation"> bo5<gloss = "Negation"> bo5<gloss = "Negation"> ia7<gloss = "scatter:Verb"> chit4<gloss = "this:Determiner"> le5<gloss = "Classifier"> ti5chhau2<gloss = "weeding:Noun"> che7<gloss = "chemical agent:Noun"> bo5<gloss = "Negation"> chit4<gloss = "this:Determiner"> ti5chhau2<gloss = "weeding:Noun"> che7<gloss = "chemical agent:Noun"> thang4<gloss = "can:Auxiliary"> a2<gloss = "Filler"> ia7<gloss = "scatter:Verb">
+   "In earlier times, for weeding, there was no weed killer. We didn't have weed killer to apply."
+
+<S001:A> long2<gloss = "all:Predicate modifier"> ma7<gloss = "also:Predicate modifier"> ai3<gloss = "need to:Verb"> lang5<gloss = "person:Noun"> lok8<gloss = "lok8:Verb"> khi3<gloss= "go:Verb"> so1<gloss = "weed:Verb (with a rubbing motion)"> ah2<gloss = "Sentence final particle"> he1<gloss = "that:Demonstrative"> chhau2a1<gloss = "weed:Noun"> hoat4<gloss = "grow:Noun"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> ai3<gloss = "need to:Verb"> chit8<gloss = "one:Number"> bok8<gloss = "Classifier"> chit8<gloss = "one:Number"> bok8<gloss = "Classifier"> khi3<gloss = "go:Verb"> khhau2<gloss = "uproot:Verb"> o1<gloss = "Filler"> a2<gloss = "Filler"><gloss = "Filler"> ai3<gloss = "need to:Verb"> koh5<gloss = "furthermore:Predicate modifier"> kui7<gloss = "kneel down:Verb"> le7<gloss = "Progressive marker"> ah2<gloss = "Sentence final particle">
+   "It required man power to weed. The weed grew. Pulling them out one by one. Knees on the ground."
+
+<S001:A> kho3<gloss = "pant:Noun"> kha1<gloss = "foot:Noun"> kui1<gloss = "complete:Determiner"> e5<gloss = "Attributive marker"> khng3<gloss = "put:Verb"> e5<gloss = "Attributive marker"> ah2<gloss = "Sentence final particle"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> kui7<gloss = "kneel:Verb"> kah4<gloss = "reach:Verb"> che1<gloss = "this:Determiner"> kha1thau5u1<gloss = "knee:Noun"> long2<gloss = "all:Predicate modifier"> phoa3kang4<gloss = "break open a hole:Verb"> o1<gloss = "Filler">
+   "(?) Some people got wound on their knees."
+
+<S001:A> o1<gloss = "Filler"> he1<gloss = "that:Determiner"> chin4<gloss = "very:Intensifier"> kho2lian5<gloss = "miserable:Stative verb"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> so2<gloss = "weed:Verb (with a rubbing motion)"> saN1<gloss = "three:Number"> si3<gloss = "four:Number"> chap8<gloss = "ten:Number"> kang4<gloss = "day:Noun"> kha1thau5u1<gloss = "knee:Noun"> long2<gloss = "all:Predicate modifier"> phoa3kang4<gloss = "break open a hole:Verb ">
+   "Oh. It was miserable. In earlier days, we worked on weeding for 30 to 40 days. We got wound on the knees."
+
+<S001:B> a2<gloss = "Filler"> so2-chhau8<gloss = "weeding:Noun"> si7<gloss = "is:Copula> bok8tek4= <"purpose:Noun"> si7<gloss = "is:Copula"> beh4<gloss = "want, wish:Verb"> chhong3<gloss = "do:Verb"> saN8<gloss = "any, some:Pronoun">
+   "What is the purpose of weeding?"
+
+<S001:A> ng1<gloss="Filler"> a2<gloss = "Filler"> bo5<gloss = "negation" > li2<gloss ="you:2nd Pronoun SG" > chhau2<gloss = "weed:Noun" > ho7<gloss = "give:Verb" > toa7<gloss = "large:Stative verb" > chang5<gloss = Classifier > khi3 lai5<gloss = khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">> tiu7a1<gloss = "rice:Noun" > ho7<gloss = give:Verb> ham4<gloss = fall down:Verb" > khi3<gloss = go:Verb > a2<gloss = Filler >
+   "If you don't do that the weed will grow tall and the rice plants will (?)."
+
+<S001:A> tiu7a1<gloss = "rice:Noun"> ham7<gloss = "fall down:Verb"> khi3<gloss = "go:Verb"> he1<gloss = "that:Demonstrative"> chap8chhau2<gloss = "weed:Noun"> goaN5<gloss = "tall:Stative verb"> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> pui5<gloss = "fertilizer:Noun"> koh4<gloss = "furthermore:Predicate modifier"> le7<gloss = "Preogressive marker"> kah4<gloss = > i1<gloss = "it:3rd Pronoun SG"> siong4cheng4<gloss = "compete:Verb"> chiah8<gloss = "eat:Verb"> i1<gloss = "it:3rd Pronoun SG"> e5<gloss = "Possesive marker"> chap8chhau2<gloss = "weed:Noun"> khah4<gloss = "Comparative marker"> kiang5<gloss = "strong:Stative verb"> ah2<gloss = "Sentence final particle">
+   "The rice plants will (?). The weeds are tall and will take most of the fertilizer. Weeds are stronger."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> chap8chhau2<gloss = "weed:Noun"> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> le5<gloss = "Classifier"> ia2sheng4<gloss = "grow wild:Verb">  e5<gloss = "Attributive marker"> khah4<gloss = "Comparative marker"> kiang5<gloss = "stron:Stative verb"> a2<gloss = "Filler"> che1<gloss = "this:Determiner"> tiu7a1<gloss = "rice plant:Noun"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comparative marker"> jiok8<gloss = "weak:Stative verb"> ah2<gloss = "Sentence final particle">
+   "Weeds are wild. It is for sure they are stronger and the rice plants are weaker."
+
+<S001:A> khah4<gloss = "Comparative marker"> jiok8<gloss = "weak:Stative verb"> li2<gloss = "you:2nd Pronoun SG"> to2<gloss = "then:Clause connector"> ho7<gloss = "give:Verb"> ham4<gloss = "fall down:Verb"> khi3<gloss = "go:Verb"> to2<gloss = "then:Clause connector"> bian2<gloss = "Negation"> koah4<gloss = "cut:Verb"> ah2<gloss = "Sentence final particle"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> so1<gloss = "weed:Verb (with a rubbing motion)"> ai3<gloss = "need to:Verb"> khau1<gloss = "uproot:Verb"> chhau2<gloss = "weed:Noun"> m1<gloss = "Question tag">
+   "If the rice plants get (?), there is no need to harvest. So we have to do the weeding, pulling out the weeds."
+
+<S001:A> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> ti5<gloss="get rid of=Verb"> chhau2<gloss="weed">
+   "It is called weeding."
+
+<S001:B> a2<gloss = "Filler"> so1chhau2<gloss = "weeding:Noun"> long2<gloss = "all:Preicate modifier"> ai3<gloss = "need to:Verb"> so1<gloss = "weed:Verb (with a rubbing motion)"> kui1<gloss = "how many:Question word"> kai2<gloss = "Classifier"> ah2<gloss = "Sentence final particle">
+   "How many times did it need to for weeding?"
+
+<S001:A> saN1<gloss = "three:Number"> pai3<gloss = "Classifier"> a2<gloss = "Filler"> heN1<gloss = "Filler"> ah2<gloss = "Sentence final particel">
+   "Three times."
+
+<S001:A> heN1<gloss="Filler"> ah2<gloss="Sentence final particle">
+   "That's right."
+
+<S001:B> saN1<gloss= three:Number> pai3<gloss= Classifer> a2<gloss = "Filler"> so8<gloss = "weed:Verb (with a rubbing motion) liau7au8<gloss="after:Clause connector"> li8<gloss = "you:2nd Pronoun SG"> tan8<gloss = "wait:Verb"> liau7au8<gloss = "after:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> lai5<gloss = "come:Verb"> le7<gloss = "Filler">
+   "Three times. After weeding and waiting, what is next?"
+
+<S001:B> tan2<gloss = "wait:Verb"> tiu7a8<gloss = "rice:Noun"> toa7han3<gloss = "grow up:Verb"> tan2<gloss = "wait:Verb">
+   "Waiting for the rice to grow."
+
+<S001:A> tan2<gloss = "wait:Verb"> ia7<gloss = "scatter:Verb"> pui5<gloss = "fertilizer:Noun"> so1<gloss = "weed:Verb"> chhau2a1<gloss = "weed:Verb"> lia7au2<gloss = "after:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive"> koh4<gloss = "furthermore:Predicate modifier"> ai3<gloss = "need to:Verb"> koh4<gloss = "furthermore:Predicate modifier"> ia7<gloss = "scatter:Verb"> pui5<gloss = "fertilizer:Noun"> ia7<gloss = "scatter:Verb"> pui5<gloss = "fertilizer:Noun"> chiah4<gloss = "then:Clause connector"> tan2<gloss = "wait:Verb"> lang5<gloss = "person:Noun"> be4h<gloss = "want:Verb"> siu1koah4<gloss = "harvest:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> m1<gloss = "Question tag">
+   "Waiting...applying the fertilizer. It is time for fertilizing after weeding. After fertilizing, we waited for harvesting."
+
+<S001:B> hoN5<gloss = "Filler">
+   "Is that so?"
+
+<S001:A> a2<gloss= "Clause connector"> chim2ma2<gloss = "now:Time word"> chim2ma2<gloss = Time word > si7<gloss = "si:Copula"> m5<gloss = "Negation"> bian2<gloss = "unnecessary to:Auxiliary"> chim2ma2<gloss = "now:Time word"> si7<gloss = "is:Copula"> m5<gloss = "Negation"> bian2<gloss = "unnecessary to:Auxiliary"> kong2<gloss = "say,tell, talk:Verb"> so1chhua2<gloss = "weeding:Noun"> ia7<gloss = "apply:Verb"> tichhau2che1<gloss = "weeder:Verb"> heN1<gloss="Filler"> ko2cha2<gloss = "ancient time:Noun"> to2<gloss = "then:Clause connector"> a2ne1<gloss = "in this manner:Predicate modifier"> m1<gloss = "Question tag">
+   Now there is no need to for weeding. Now weeding and ferterlizing are not needed. It was like this in early time.
+
+<S001:B> lan2<gloss = "1st Pronoun PL inclusive"> kong2<gloss = "say;talk;speak"> ko8<gloss = "ancient"> cha8<gloss = "early"> lah3<gloss= "Sentence final particle">
+   "We talk about earlier days."
+
+<S001:A> heN1<gloss = "Filler"> ah2<gloss = "Sentence final particle"> 
+   "That's right"
+
+<S001:A> ko2cha2<gloss = "ancient time:Noun"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> ia7<gloss = "scatter:Verb"> pui5<gloss = "fertilizer:Noun">
+   "In earlier days, we applied fertilizer."
+
+<S001:B> so1<gloss = "weed:Verb (with a rubbing motion)"> eN1<gloss = "Filler"> so1chhau8<gloss = "weeding:Verb"> liau7<gloss = "finish up:Post verb modifier"> ai3<gloss = "need to:Verb"> koh4<gloss = "furthermore:Predicate modifier"> ia7<gloss = "scatter:Verb"> pui5<gloss = "fertilizer:Noun">
+   "After weeding, it has to be fertilized."
+
+<S001:A> heN1<gloss = "Filler"> a2<gloss = "Filler"> ia7<gloss = "scatter:Verb"> pui5<gloss = "fertilizer:Noun"> a2<gloss = "Filler"> tan1<gloss = "wait:Verb"> chim2ma2<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> tan2hau7<gloss = "wait:Verb"> ho7<gloss = "give:Verb"> tan2hau7<gloss = "wait:Verb"> beh4<gloss = "want, wish:Verb"> koah7<gloss = "cut:Verb"> tui7a1<gloss = "rice:Verb"> m1<gloss = "Question tag">
+   "Yes. Fertizing. Now waiting for harvesting."
+
+<S001:A> heN1<gloss = "Filler">
+   "yes"
+
+<S001:B> heN1<gloss= "Filler"> a2<gloss = "Clause connector chim2ma8 "now:Time word"> kau3<gloss = "reach:Verb"> koah8<gloss = "cut:Verb"> tui7a8<gloss = "rice:Noun"> e5<gloss = "Attributive marker"> si5chun7<gloss = "time:Time noun"> le7<gloss = "Filler">
+   "Right. Now how about the time for weeding and pulling the weeds?"
+
+<S001:A> koah8<gloss = "cut:Verb"> tui7a1<gloss = "rice:Noun"> si5chun7<gloss = "time:Time noun"> to2<gloss = "then:Clause connector"> to2<gloss = "then:Clause connector"> khia7<gloss = "stand:Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> pang3phoan7<gloss = "recruit:Verb"> lai5<gloss = "come:Verb">
+   "When harvesting, it was usually the case that people helped each other (?)."
+
+<S001:A> hit4<gloss = "that:Demonstrative"> chun7a1<gloss = "time:Time noun"> si7<gloss = "is:Copula">
+   "At that time it was..."
+
+<S001:B> siaN1mih8<gloss = "what:Noun modifier""> si7<gloss = "is:Copula"> pang3phoan7<gloss = "recruit:Verb">
+   "What is 'pang3phoan7'?"
+
+<S001:A> goa2<gloss = "I:1st Pronoun SG"> chim2ma2<gloss = "now:Time word"> kong2<gloss = "say,tell, talk:Verb"> ho7<gloss = "give:Verb"> li2<gloss = "you:2nd Pronoun SG"> thiaN1<gloss = "hear, listen:Verb"> tai7ke1<gloss = "everbody:Pronoun"> ho7siong7<gloss = "mutually:Predicate modifier"> pang4cho7<gloss = "help:Verb"> pang4cho7<gloss = "help:Verb"> lai5<gloss = "come:Verb"> pang4cho7<gloss = "help:Verb"> khi3<gloss = "go:Verb"> lah3<gloss = "Sentence terminal"> li2<gloss = "you:2nd Pronoun SG"> pang4cho7<gloss = "help:Verb"> goa2<gloss = "I:1st Pronoun SG"> goa2<gloss = "I:1st Pronoun SG"> pang4cho7<gloss = "help:Verb"> li2<gloss = "you:2nd Pronoun SG"> hoN1<gloss = "Filler">
+   "Let me tell you about this. Everybody helps each other. You help me and I help you."
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> tai7ke1<gloss = "everyone:Pronoun"> chio1chio1<gloss = "invite:Verb"> le7<gloss = "Progressive marker"> chhit4<gloss = "seven:Number"> peh4<gloss = "eight:Number"> e5<gloss = "Classifier"> ah2<gloss = "Sentence final particle"> hoN1<gloss = "Filler">
+   "It was like that we invited 7 or 8 people."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> lai5<gloss = "come:Verb"> a2<gloss = "Filler"> chim2ma2<gloss = "now:Time word"> na7<gloss = "if:Clause connector"> pat8<gloss = "other:Determiner"> lang5<gloss = "person:Noun"> bo5<gloss = "Negation"> kah4<gloss = "accompany, go along with:Verb"> lan2<gloss = "person:Noun"> pang4cho7<gloss = "help:Verb"> e5<gloss = "Attributive marker"> lan2<gloss = "person:Noun"> lai5<gloss = " come:Verb"> kah4<gloss = "accompany, go along with:Verb"> i1<gloss = "he:3rd Pronoun SG"> koah8<gloss = "cut:Verb"> u5<gloss = "have:Verb"> chiN1<gloss = "money:Noun"> thang4<gloss = "be able:Auxiliary"> (?)<gloss = "?"> kang4chiN1<gloss = "wage:Noun"> thang4<gloss = "able Auxiliary"> ho2<gloss = "good:Stative verb"> theh8<gloss = "take:Verb"> a2<gloss = "Sentence final particle">
+   "So we came. Now if other people didn't come to help us, we could go help harvesting. And we would get paid."
+
+<S001:A> to2<gloss = "then:Clause connector"> chit8<gloss = "one:Number"> kang4<gloss = "day:Time noun"> khoaN3<gloss = "see, watch, look:Verb"> khoaN3<gloss = "see, watch, look:Verb"> kho2pi2<gloss = "for example:Clause connector"> na4<gloss = "if:Clause connector"> kong2<gloss = "say,tell, talk:Verb"> go7chap8<gloss = "50:Number"> to2<gloss = "then:Clause connector"> go7chap8<gloss = "50:Number">
+   "For a day, say, if it is 50 dollars, then it is 50 dollars."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> siu1siu1<gloss = "collect:Verb"> le7<gloss = "Progressive marker"> li2<gloss = "you:2nd Pronoun SG"> kin4a2jit8<gloss = "today:Time noun"> peh8<gloss = "eight:Number"> e5<gloss = "Classifier"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> koah8<gloss = "cut:Verb"> chit8<gloss = "one:Number"> jit8<gloss = "day:Time noun">
+   "Wrapping it up...there were 8 people helping harvesting for a day."
+
+<S001:A> hoN1<gloss = "Filler"> chit8<gloss = "one"> le5<gloss = "Classifier"> go7chap8<gloss = "50:Number"> chap8<gloss = "10:Number"> e5<gloss = "Classifier"> to2<gloss = "then:Clause connector"> go7pah4<gloss = "500:Number"> ah2<gloss = "Sentence final particle"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> siu1<gloss = "collect:Verb"> kang4chiN1<gloss = "wage:Noun"> ah2<gloss = "Sentence final particle">
+   "One person was 50 dollars, so 10 people would be 500 dollars. And we got the wages."
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> na7<gloss = "if:Clause connector"> lan2<gloss = "we:1st Pronoun PL inclusive"> ka1ki7<gloss = "Pronoun suffix"> koah8<gloss = "cut:Verb"> to2<gloss = "then:Clause connector"> li2<gloss = "you:2nd Pronoun SG"> ho7<gloss = "give:Verb"> goa2<gloss = "I:1st Pronoun SG"> koah8<gloss = "cut:Verb"> kui7<gloss = "how many:Question word"> kang4<gloss = "day:Time noun"> a2<gloss = "Filler"> goa2<gloss = "I:1st Pronoun SG"> ho7<gloss = "give:Verb"> li2<gloss = "you:2nd Pronoun SG"> koah8<gloss = "cut:Verb"> kui7<gloss = "how many:Question word"> kang4<gloss = "day:Time noun"> tai7ke1<gloss = "everyone:Pronoun"> sio1tu2<gloss = "cancel out:Verb"> ah2<gloss = "Sentence final particel"> m5<gloss = "Negation"> bian2<gloss = "unneccssary to:Auxiliary"> sng3<gloss = "calculate:Verb"> chiN1<gloss = "money:Noun"> ah2<gloss = "Sentence final particle">
+   "If we harvested ourselves. I helped you for a certain days and you helped me for a certain days. The wages would be cancelled each other. We didn't have to pay each other."
+
+<S001:A> he1<gloss = "that:Demonstrative"> si7<gloss = "is:Copula"> kan2na4<gloss = "only:Predicate modifier"> chha1<gloss = "be different:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> nia7<gloss = "only:Post clause modifier"> lah3<gloss = "Sentence terminal">
+   "That was the only difference."
+
+<S001:B> hoN1<gloss = "Filler"> a2<gloss = "Filler"> koah8<gloss = "cut:Verb"> e5<gloss = "Attributive marker"> si5chun7<gloss = "time:Time noun"> long2<gloss = "all:Predicate modifier"> koah8<gloss = "cut:Verb"> tiu7a8<gloss = "rice:Noun"> an2na1<gloss = "how:Question word"> koah8<gloss = "cut:Verb">
+   "How do you harvest when you have to harvest?"
+
+<S001:A> koah8<gloss = "cut:Verb"> tui7a1<gloss = "rice:Noun"> ma7<gloss = "also:Predicate modifier"> si7<gloss = "is:Copula"> to2<gloss = "then:Clause connector"> koah8<gloss = "cut:Verb"> chin3cheng5<gloss = "before:Time word"> e5<gloss = "Attributive marker"> to2<gloss = "then:Clause connector"> khoaN3<gloss = "see, watch, look:Verb"> beh4<gloss = "want, wish:Verb"> koah8<gloss = "cut:Verb"> saN1<gloss = "three:Number"> chang5<gloss = "Classifier"> a2<gloss = "Filler"> koah8<gloss = "cut:Verb"> si3<gloss = "four:Number"> chang5<gloss = "Classifier"> a2si7<gloss = "or:Clause connector"> beh4<gloss = "want, wish:Verb"> koah8<gloss = "cut:Verb"> go5<gloss = "five:Number"> chang5<gloss = "Classifier"> koah8<gloss = "cut:Verb"> lak8<gloss = "six:Number"> chang5<gloss = "Classifier"> long2<gloss = "all:Predicate modifier"> chai7<gloss = "act according to:Verb"> lang5<gloss = "person:Noun"> e5<gloss = "Attributive marker"> lah3<gloss = "Sentence terminal">
+   "Harvesting could be done beforehand. It depends on whether you'd like to cut it 3, 4, 5 or 6 of them at a time."
+
+<S001:A> iong7<gloss = "use:Verb"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> liam5to1<gloss = "sickle:Noun"> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> ah2<gloss = "Sentence final particle">
+   "We used so called sickle. Toothed sickle."
+
+<S001:A> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> lan2<gloss = "we:1st Pronoun PL inclusive"> chit4<gloss = "this:Determiner"> le5<gloss = "Classifier"> to1a1<gloss = "knife:Noun"> chiaN5<gloss = "very:Intensifier"> se3<gloss = "small:Stative verb"> pan2<gloss = "Classifier"> hoN1<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive"> chhu3<gloss = "house:Noun"> li2<gloss = "inside:Place word"> ma7<gloss = "also:Predicate modifier"> u5<gloss = "have:Verb"> lah3<gloss = "Sentence terminal">
+   "That kind of knife has a narrow blade. We have it at home."
+
+<S001:A> chiaN5<gloss = "very:Intensifier"> se3<gloss = "small:Stative verb"> khi2<gloss = "Classifier"> o1o1<gloss = "dark:Stative verb"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> a2ne1<gloss = "in this manner:Predicate modifier"> chit8<gloss = "one:Number"> pe2<gloss = "?"> goa2<gloss = "I:1st Pronoun SG"> goa2<gloss = "I:1st Pronoun SG"> o1to2bai2<gloss = "autobike:Noun"> te7<gloss = "inside:Place word"> u5<gloss = "have:Verb">
+   "The blade was small and it was dark. There is one in my mortocycle."
+
+<S001:B> o1<gloss = "Filler"> m5<gloss = "Negation"> bian2<gloss= unnecessary to:Auxiliary"> lah3<gloss = "Sentence terminal"> m5<gloss = "Negation"> bian2<gloss = "unnecessary to:Auxiliary"> lah3<gloss = "Sentence terminal"> kong8<gloss = "say,tell, talk:Verb"> ho7<gloss = "give:Verb"> goa2<gloss = "I:1st Pronoun SG"> thiaN8<gloss = "hear, listen:Verb"> to2<gloss = "then:Clause connector"> ho2<gloss = "good:Stative verb"> ah2<gloss = "Sentence final particel">
+   "Oh. No need to show me with it. Just tell me about it."
+
+<S001:A> kong2<gloss = "say,tell, talk:Verb"> ho7<gloss = "give:Verb"> li2<gloss = "you:2nd Pronoun SG"> thiaN1<gloss = "hear, listen:Verb"> to2<gloss = "then:Clause connector"> ho2<gloss = "good:Stative verb"> o1<gloss = Filler >
+   "Just telling you about it?"
+
+<S001:B> heN1<gloss= "Filler">
+   "yes"
+
+<S001:A> goa2<gloss = "I:1st Pronoun SG"> si7<gloss = "is:Copula"> kong2<gloss = "say,tell, talk:Verb"> na7<gloss = "if:Clause connecctor"> bo5<gloss = "Negation"> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> liam5to1<gloss = "sickle:Noun"> hoN1<gloss = "Filler"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> hoN1<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifier"> koah8<gloss = "cut:Verb"> le7<gloss = "Progressive marker"> i1<gloss = "it:3rd Pronoun SG"> to2<gloss = "then:Clause connector"> sie5<gloss = "Onomatopoeia"> chit8<gloss = "one:Number"> le5<gloss = "Progressive marker"> sie5<gloss = "Onomatopoeia"> chit8<gloss = "one:Number"> le5<gloss = "Progressive marker"> sie5<gloss = "Onomatopoeia"> chit8<gloss = "one:Number"> le5<gloss = "Progressive"> a2ne1<gloss = "in this manner:Predicate modifier">
+   "I am talking about...there is a sickle that is toothed. When cutting, it makes sounds. Like this."
+
+<S001:A> khia1<gloss = "stand:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> koah8<gloss = "cut:Verb"> tng7<gloss = "break apart:Verb"> koah8koah8<gloss = "cut:Verb"> le7<gloss = "Progressive marker"> kong2<gloss = "say,tell, talk:Verb"> beh4<gloss = "want, wish:Verb"> lak8<gloss = "six:Number"> bok8<gloss = "Classifier"> chit8<gloss = "one:Number"> te7<gloss = "Classifier"> a2<gloss = "Filler"> peh4<gloss = "eight:Number"> bok8<gloss = "Classifier"> chit8<gloss = "one:Number"> te7<gloss = "Classifier"> a2ne1<gloss = "in this manner:Predicate modifier"> lah3<gloss = "Sentence terminal">
+   "Cutting like this. It depends on whether you want 6 of them or 8 of them in a bag."
+
+<S001:B> se3ji7<gloss = "be careful:Verb"> se3ji7<gloss = "be careful:Verb"> o6<gloss= "Filler">
+   "Watch out! Watch out."
+
+<S001:A> khoaN3<gloss = "see, watch, look:Verb">
+   "It depends on the sickle."
+
+<S001:A> che1<gloss="this:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> liam5to1<gloss = "sickle:Noun"> lah3<gloss = "Sentence terminal"> che1<gloss = "this:Determiner"> che1<gloss = "this:Determiner"> u5<gloss = "have:Verb"> chit8<gloss = "one:Number"> ki2<gloss = "cog:Noun"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> che1<gloss = "this:Determiner"> u5<gloss = "have:Verb"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> ah2<gloss = "Sentence final particle">
+   "This is called sickle. It is toothed."
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:A> che1 "this"<gloss = "this:Determiner"> a2ne1<gloss = "in this manner:Predicate modifier"> liam5to1<gloss = "sickle:Noun"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> liam5to1<gloss = "sickle:Noun"> che1<gloss = "this:Determiner"> chit4<gloss = "this:Determiner"> khoaN1<gloss = "Classifer"> e5<gloss = "Attributive marker"> kong2<gloss = "say, tell, talk:Verb"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> liam5lek8a2<gloss = "sickle:Noun"> lah3<gloss = "Sentence terminal">
+   "This is sickle. This kind is called  'liamlia'."
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:A> a2<gloss = "Filler"> chit4<gloss = "this:Determiner"> koaN1<gloss = "Classifier"> e5<gloss = "Attributive marker"> le7<gloss = "Progressive marker"> koah8<gloss = "cut:Verb"> to2<gloss = "in this manner:Predicate modifier"> chit8<gloss = "one:Number"> tang4<gloss = "year:Time noun"> na7<gloss = "if"> chit8<gloss = "one:Number"> ki1<gloss = "Classifier"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> lang5<gloss = "person:Noun"> long2<gloss = "all:Predicate modifier"> ai3<gloss = "need to:Verb"> koah8<gloss = "cut:Verb"> chit8<gloss = "one:Number"> ki1<gloss = "Classifier"> lah3<gloss = "Sentence terminal">
+   "Cutting with this kind. It's about one of them per year. One person will use up one every year."
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:A> chit4<gloss = "this:Determiner"> ki1<gloss = "Classifier"> koah8<gloss = "cut:Verb"> me5-ni5<gloss = "next year:Time noun"> to2<gloss = "in this manner:Predicate modifier"> bo5<gloss = "Negation"> iong7<gloss = "use:Verb"> ah2<gloss = "Sentence final particle"> lah3<gloss = "Sentence terminal"> au2<gloss = "next:Prefix"> tang4<gloss = "year:Time noun"> bo5<gloss = "Negation"> iong7<gloss = "use:Verb"> ah2<gloss = "Sentence final particle"> to2<gloss = "in this manner:Predicate modifier"> ui2<gloss = "blunt:Stative verb"> khi3<gloss = "go:Verb">
+   "This one would not be useful for next year. It will become blunt."
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:A> tai7ke1<gloss = "everyone:Pronoun"> hiam5<gloss = "complain:Verb"> tun7<gloss = "blunt:Stative verb"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> e7<gloss = "can possibly, will:Auxiliary"> khi2<gloss = "?"> khi3<gloss = "go:Verb"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> e7<gloss = "can possibly, will:Auxiliary"> poh8<gloss = "thin:Stative verb"> khi3<gloss = "go:Verb"> ah2<gloss = "Sentence final particle">
+   "Everybody will dislike it. Some will be damaged and some will become thin."
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:B> hoN1<gloss="Filler">
+   "Is that right?"
+
+<S001:A> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> e7<gloss = "can possibly, will:Auxiliary"> poh8<gloss = "thin:Stative verb"> khi3<gloss = "go:Verb"> ah2<gloss = "Sentence final particle">
+   "Some will come thinner."
+
+<S001:B> a2<gloss = "Filler"> a2<gloss = "Filler"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> chim2ma8<gloss = "now:Time word"> liN2<gloss = "you:2nd Pronoun PL"> na7<gloss = "if:Clause connector"> long2<gloss = "all:Predicate modifier"> koah8<gloss = "cut:Verb"> liau2au7<gloss = "after:Clause connector"> a2<gloss = "Filler"> tiu7a8<gloss = "rice:Noun"> khng3<gloss = "put:Verb"> te7<gloss = "Preposition"> tah4<gloss = "place:Place noun"> 
+   "I see. Now after the rice plant is harvest. Where do you store the rice grain?"
+
+<S001:A> a2<gloss = "Filler"> tui7a1<gloss = "rice:Noun"> to2<gloss = "in this manner:Predicate modifier"> ai3<gloss = "need to:Verb"> khoaN3<gloss = "see, watch, look:Verb"> li2<gloss = "you:2nd Pronoun SG"> beh4<gloss = "want, wish:Verb"> chap8<gloss = "ten:Number"> bo5<gloss = "Classifier"> chap8<gloss = "ten:Number"> bo5<gloss = "Classifier"> a2<gloss = "Filler"> ji5chap8<gloss = "twenty:Classifier"> bo5<gloss = "Classifier"> hoN1<gloss = "Filler">
+   "About the rice plant, it depends on whether you want 10 of them or 20 of them."
+
+<S001:A> chap8<gloss = "ten:Number"> bo5<gloss = "Classifier"> a2<gloss = "Filler"> ji5chap8<gloss = "twenty:Number"> bo5<gloss = "Classifier"> hoN1<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> a2ne1<gloss = "in this manner:Predicate modifier"> chap8<gloss = "ten:Number"> bo5<gloss = "Classifier"> a2<gloss = "Filler"> ji5chap8<gloss = "twenty:Number"> bo5<gloss = "Classifier"> choaN1<gloss = "?"> khng3<gloss = "put:Verb"> cho3<gloss = "make, do:Verb"> chit8<gloss = "one:Number"> chit8<gloss = "one:Number"> te7<gloss = "Classifier"> m1<gloss = "Question tag"> hoN1<gloss = "Filler"> a2<gloss = "Filler">
+   "10 or 20 of them. We store 10 or 20 of them in a bag."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> chit8<gloss = "one:Number"> se3<gloss = "Classifier"> lah3<gloss = "Sentence terminal">
+   "That is called one 'se'"
+
+<S001:A> a2<gloss = "Filler"> chit8<gloss = "one:Number"> se3<gloss = "Classifier"> chiah4<gloss = "then:Clause connector"> lam2<gloss = "carry:Verb"> lai5<gloss = "come:Verb"> ke1khi2<gloss = "machine:Noun"> ka2<gloss = "thresh or hull rice with a machine:Verb"> a2<gloss = "Filler"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> jit8pun2<gloss = "Japan:Place name"> lang5<gloss = "person:Noun"> u5<gloss = "have:Verb"> siat4<gloss = "set up:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> ke1khi3<gloss = "machine:Noun"> hoN1<gloss = "Filler"> 
+   "We take one 'se' of it to the machine. In earlier days, Japanese had set up machines there."
+ 
+<S001:A> m5<gloss = "Negation"> si7<gloss = "is:Copula"> chhiuN1<gloss = "it looks like:Sentence modifier"> iN1<gloss = "they:3rd Pronoun PL"> chim2ma2<gloss = "now:Time word"> hui1chiu1<gloss = "Africa:Place name"> e5<gloss = "Attributive marker"> koh5<gloss = "?"> siak8<gloss = "thresh:Verb"> e5<gloss = "Attributive marker"> ah2<gloss = "Sentence final particle"> lah3<gloss = "Sentence terminal">
+   "It is not like what Africans do--threshing the rice grain."
+
+<S001:A> lan2<gloss = "we:1st Pronoun PL inclusive"> chia1<gloss = "here:Place noun"> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive"> u5<gloss = "have:Verb"> goa2<gloss = "I:1st Pronoun SG"> cho3<gloss = "make, do:Verb"> gin2a2<gloss = "child:Noun"> ia2<gloss = "still:Predicate modifier"> u5<gloss = "have:Verb"> ia2<gloss = "still:Predicate modifier"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> siak8thang2<gloss = "threshing machine:Noun">
+   "At that time...we...when I was a kid, there was still paddy rice threshing machine."
+
+   "we, we, we"
+<S001:A> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive"> lan2<gloss = "we:1st Pronoun PL inclusive">
+
+<S001:A> he1<gloss = "that:Demonstrative"> bat4<gloss = "have (experienced):Auxiliary"> khi3<gloss = "go:Verb"> ka1 lang5<gloss = "ka1-accompany, go along with:Verb; lang5-person:Noun"> che7<gloss = "sit:Verb"> siak8thang2<gloss = "threshing machine:Noun"> li2<gloss = "you:2nd Pronoun SG"> li2<gloss = "you:2nd Pronoun SG"> na7<gloss = "if:Clause connector"> khi3<gloss = "go:Verb"> khi3<gloss = "go:Verb"> khioh4<gloss = "gather:Verb"> chhek4a1<gloss = "dry rice:Noun"> hoN1<gloss = "Filler">
+   "I was once to sit on the riche threshing machine. If you go and pick up the rice grains..."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> sit8chai7<gloss = "actually:Predicate modifier"> si7<gloss = "is:Copula"> to1so3<gloss = "majority:Noun"> long2<gloss = "all:Predicate modifier"> khi3<gloss = "go:Verb"> ka1-lang5<gloss = "ka1-accompany, go along with:Verb; lang5-person:Noun"> thau1<gloss = "steal:Verb"> theh8<gloss = "take:Verb"> e5<gloss = "Attributive marker"> lah3<gloss = "Sentence terminal">
+   "In fact, most of them were there to steal."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> lam2<gloss = "carry:Verb"> lai5<gloss = "come:Verb"> hoN1<gloss = "Filler"> a2ne1<gloss = "in this manner:Predicate modifier"> lam2<gloss = "carry:Verb"> lai5<gloss = "come:Verb"> beh4<gloss = "want, wish:Verb"> siak8<gloss = "thresh:Verb"> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> lam2<gloss = "carry:Verb"> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> lam2<gloss = "carry:Verb"> be7<gloss = "cannot possibley, will not, will not likely:Auxiliary"> ho2se3<gloss = "proper:Stative verb"> he1<gloss = "that:Demonstrative"> khi3<gloss = "go:Verb"> khioh4<gloss = "gather:Verb"> he1<gloss = "that:Demonstrative"> lam7sam2<gloss = "at random:Stative verb"> koah8<gloss = "cut:Verb"> e5<gloss = "Attrbutive marker"> lam7sam2<gloss = "at random:Stative verb"> ki2a1<gloss = "machine:Noun"> hia1<gloss = "there:Place noun">
+   "Some people took the rice plants to the machine for threshing, but they didn't hold the plants properly. Some people picked up those fall around the machine. (?)"
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"><gloss = "gather:Verb"> khioh4 chhek4a1<gloss = "dry rice:Noun">
+   That is called 'picking-up rice grains'. 
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> khia1<gloss = "stand:Verb"> he1<gloss = "that:Demonstrative"> cho3<gloss = "make, do:Verb"> gin2a2<gloss = "child:Noun"> kang4<gloss = "labor:Noun"> chiah4<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> khi3<gloss = "go:Verb"> he1<gloss = "that:Demonstrative"> saN2<gloss = "what:Noun modifier">
+   "Only working as a child could go like that."
+
+<S001:B> si7<gloss = "is:Copula"> kong8<gloss = "say,tell, talk:Verb"> ko2cha8<gloss = "ancient time:Time word> si7 <"is:Copula"> iong7<gloss = "use:Verb"> iong7<gloss = "use:Verb">
+   "What did you use in earlier days."
+
+<S001:A> koh5<gloss = "?"> siak8<gloss = "thresh:Verb"> e5<gloss = "Attributive marker"> lah3<gloss = "Sentence termianl"> siong7<gloss = "most:Intensifier"> thau5<gloss = "head:Noun"> chit8<gloss = "one:Number"> e5<gloss = "Attributive marker"> koh5 koh5<gloss = "?"> siak8<gloss="thresh:Verb"> e5<gloss = "Attributive marker">
+   "By threshing. By threshing in the beginning."
+
+<S001:B> koh5<gloss = "?"> siak8<gloss = "thresh:Verb"> e5<gloss = "Attributive marker">  
+   "By threshing."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> a2<gloss = "Filler"> liau2au7<gloss = "after:Clause connector"> jip8pun7a1<gloss = "Japanese:Noun"> thong2ti7<gloss = "govern, rul:Verb"> liau2au7<gloss = "after:Clause connector"> chiah4<gloss = "then:Clause connector"> chhong3<gloss = "do:Verb"> he1<gloss = "that:Demonstrative"> le1<gloss = "Classifier"> jip8pun7a1<gloss = "Japanese:Noun"> e5<gloss = "Attributive marker"> ke1khi3thang2<gloss = "machine barrel:Noun"> lai5<gloss = "come:Verb"> 
+   "Under the Japanese rule, they got the Japanese machine here."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> hoN1<gloss = "Filler"> jip8pun7a1<gloss = "Japanese:Noun"> thong2ti7<gloss = "gover, rule:Verb"> chia4<gloss = "then:Clause connector"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> ke1khi3tang2<gloss = "machine barrel:Noun">
+   "Under the Japanese rule, we just got the machine."
+
+<S001:B> a2<gloss = "Filler"> chim2ma8<gloss = "now:Time word"> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> saN8mih8<gloss = "what:Noun modifier "> 
+   "Now...what is it called?"
+
+<S001:A> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> cho3<gloss = "make, do:Verb"> 3 ke1khi3<gloss = "machine:Noun"> m1<gloss = "Question tag"> ke1khi3thang2<gloss = "machine barrel:Noun">
+   "That is called machine, machine barrel."
+
+<S001:B> long2<gloss = "all:Predicate modifier"> li8<gloss = "you:2nd Pronoun SG"> he1 "that:Demonstrative"> he1<gloss = "that:Demonstrative">
+   "It's all that..."
+
+<S001:B> lan2<gloss = "we:1st Pronoun PL inclusive"> chim2ma8<gloss = "now:Time word"> koah8<gloss = "cut:Verb"> tiu7a8<gloss = "dry rice:Noun"> m8<gloss = "Question tag"> a2<gloss = "Filler"> koah8<gloss = "cut:Verb"> tiu7a8<gloss = "dry rice:Noun"> koh4<gloss = "furthermore:Predicate modifier"> lai5<gloss = "come:Verb"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> siak8<gloss = "thresh:Verb"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> siak8<gloss = "thresh:Verb">
+   "We harvest. After harvesting the rice, it is the rice threshing machine."
+
+<S001:A> siak8<gloss= "thresh"> siak8thang2<gloss = "threshing machine:Noun"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> siak8thang2<gloss = "threshing machine:Noun">
+   "Rice threshing machine. That is called rice threshing machine."
+
+<S001:B><gloss = "threshing machine:Noun">
+   "Rice threshing machine."
+
+<S001:B><gloss = "Filler">
+   "Is that so?"
+
+<S001:A> a2<gloss = "Filler"> siak8thang2<gloss = "threshing machine:Noun"> liau2au7<gloss = "after:Clause connector"> to2<gloss = "then:Clause connector"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> siak8thang2<gloss = "threshing machine:Noun">  thang2put4a1<gloss = "barrel:Noun"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> chha2put4to1<gloss = "approximately:Predicate modifier"> chha1put4to1<gloss = "approximately:Predicate modifier"> nng7<gloss = "two:Number"> tng3<gloss = "Classifier"> koaN2<gloss = "high, tall:Stative verb"> o1<gloss = "Filler"> beh4<gloss = "want, wish:Verb"> beh4<gloss = "want, wish:Verb"> beh4<gloss = "want, wish:Verb"> chhaput4to1<gloss = "approximately:Predicate modifier"> beh4<gloss = "want, wish:Verb"> ji5chap8<gloss = "twenty:Number"> chhioh4<gloss = "foot:Measure word"> koaN2<gloss = "high, tall:Stative verb"> o1<gloss = "Filler"> chin4<gloss = "very:Intensifier"> chin4<gloss = "very:Intensifier"> koaN2<gloss = "high, tall:Stative verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "After the rice threshing machine, the barrel of the machine was about 20 feet tall. Anyway, it was very tall."
+
+<S001:A> he1<gloss = "that:Demonstrative"> tiu7a1<gloss = "rice:Noun"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> lan2<gloss = "we:1st Pronoun PL inclusive"> mo2<gloss = "hold:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> mo2<gloss = "hold:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> thau5khhak4<gloss = "head:Noun"> teng2<gloss = "top:Noun suffix"> beh4<gloss = "want, wish:Verb"> siak8<gloss = "thresh:Verb"> lai5<gloss = "come:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> he1<gloss = "that:Demonstrative"> siak8<gloss = "thresh:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> siak8<gloss = "thresh:Verb"> he1<gloss = "that:Demonstrative"> thang2thui1<gloss = "ladder of the barrel:Noun"> hoN1<gloss = "Filler">
+   "For the rice plants, we rose them to the head and did the threshing...for threshing...the ladder."
+
+<S001:A> thang2tui1<gloss = "ladder of the barrel:Noun"> si7<gloss = "is:Copula"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> chit8<gloss = "one:Number"> khi2<gloss = "cog:Noun"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> si7<gloss = "is:Copula"> chhong3<gloss = "do Verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> hit4<gloss = "that:Demonstrative"> lo5<gloss = "Classifier"> thih4pan2a1<gloss = "metal board:Noun"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> si7<gloss = "is:Copula"> chhong3<gloss = "do:Verb"> chha5<gloss = "wood:Noun"> m1<gloss = > hoN1<gloss = "Filler"> chhong3<gloss = "do:Verb"> tek4a1<gloss = "bamboo:Noun"> ah2<gloss = "Sentence final particel"> hoN1<gloss = "Filler">
+   "The ladder to the barrel was made of metal or wood."
+
+<S001:A> a2<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> siak8<gloss = "thresh:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> e5<gloss = "Attributive marker"> si5<gloss = "is:Copula"> hoN1<gloss = "Filler"> ai3<gloss = "need to:Verb"> hiu3hiu3<gloss = "shake:Verb"> le7<gloss = "Pregoressive"> 
+   "When threshing, it was necessary to shake a little bit."
+
+<S001:A> a2<gloss = "Filler"> hiu3<gloss = "shake:Verb"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> kui1<gloss = "complete, whole:Determiner"> sek4<gloss = "Classifier"> kui1<gloss = "kui1"> lak8<gloss = "Classifier"> te7<gloss = "put (something in a container):Verb"> le7<gloss = "Progressive marker"> m1<gloss = "Filler"> hoN1<gloss = "Filler"> 
+   "After the tapping, the lump was there."
+
+<S001:A> li2<gloss = "you:2nd Pronoun SG"> siak8<gloss = "thresh:Verb"> lok8-khi3<gloss = "lok8:Verb; khi3-go:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> tiu7a1<gloss = "rice:Noun"> e7<gloss = "can possibly, will:Verb"> lut4<gloss = "slip out of a place:Verb"> khi3<gloss = "go:Verb"> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> kam5<gloss = "hold (in mouth):Verb"> ti7<gloss = "Preposition"> kam5<gloss = "hold (in mouth) :Verb"> ti7<gloss = "Preposition"> chit4<gloss = "this:Determiner"> le5<gloss = "Classiifier"> lai7te2<gloss = "inside:Place word"> m1<gloss = "Question tag"> hoN1<gloss = "Filler"> 
+   "When threshing, some rice grains will drop and some will still stay inside the stalks."
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = > ai3<gloss = "then:Clause connector"> iaN7<gloss = "shake:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> koh4<gloss = "furthermore:Predicate modifier"> piN3<gloss = "flip over:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> iaN7<gloss = "shake:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> tiu3<gloss = "Preposition"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> thang2thui2<gloss = "ladder of the barrel:Noun"> iaN7<gloss = "shake:Verb"> chit8<gloss = "one:Number"> le7<gloss = "Classifier"> 
+   "So we had to fling a little bit in the barrel."
+
+<S001:A> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"><gloss = ><gloss = "accompany, go along with:Verb"> kah4 lak8<gloss = "tighten:Verb"> ho7<gloss = "give:Verb"> an5<gloss = "tight:Stative verb"> chiah4<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> mo3<gloss = "hold:Verb"> mo3<gloss = "hold:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> chiah4<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> siak8<gloss = "thresh:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb">
+   "Holding it tightly and threshing the rice again."
+
+<S001:A> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> siak8<gloss = "thresh:Verb"> le7<gloss = "Progressive marker"> chhit4<gloss = "seven:Number"> peh4<gloss = "eight:Number"> e5<gloss = "Classifier"> chiah4<gloss = "then:Clause connector"> e7<gloss = "can possibly, will:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> chiah4<gloss = "then:Clause connector"> e7<gloss = "can possibly, will:Verb"> chheng4khi3<gloss = "tidy:Stative verb"> lah3<gloss = "Sentence termial">
+   "Only after threshing about 7 or 8 times, all the rice grains would drop."
+
+<S001:B> hoN1<gloss = "yes"> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> chong2<gloss = "altogether:Predicate modifier"> chong2<gloss = "altogether:Predicate modifier"> iong7<gloss = "use:Verb">
+   "I see. And all these..."
+
+<S001:A> a2<gloss = "Filler"> chiah4<gloss = "then:Clause connector"> chiah4<gloss = "then:Clause connector"> choaN2<gloss = "?"> phiaN1<gloss = "discard:Verb"> hak8kak8<gloss = "?"> khi3<gloss = "go:Verb"> m1<gloss = "Question tag"> phiaN1<gloss = "discard:Verb"> hak8kak8<gloss = "?"> chiah4<gloss = "then:Clause connector"> chaN1<gloss = "?"> chhau2<gloss = "weed:Noun"> m1<gloss = "Question tag">
+   "And we threw away the rest. After throwing away, we (?)."
+
+<S001:B> a2<gloss = "Filler"> long2<gloss = "all:Predicate modifier"> iong7<gloss = "use:Verb"> liau7<gloss = "finish up:Post verb modifier"> liau2au7<gloss = "after:Clause connector"> le7<gloss = "Filler">
+   "What did you do after all these?"
+
+<S001:A> iong7<gloss = "use:Verb"> liau2<gloss = "after:Clause connector"> ai3<gloss = "need to:Verb"> ai3<gloss = "need to:Verb"> chaN1<gloss = "?"> ah2<gloss = "Sentence final particle">
+   "After that, we (?)."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> a2<gloss = "Filler"> chaN1<gloss = "?"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> chaih4<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> kahi1si7<gloss = "start, begin:Verb"> to2<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> le5<gloss = "plow:Verb"> m1<gloss = "Question tag">
+   "After (?), we started tilling the land."
+
+<S001:B> li2<gloss = "you:2nd Pronoun SG"> si7<gloss = "is:Copula"> kong7 ka8<gloss = "say,tell, talk:Verb"> he1<gloss = "that:Demonstrative"> pak8<gloss = "tie:Verb"> khi2 lai5<gloss = "come up:Verb"> o6<gloss = "Filler">
+   "Are you saying you tie it up?"
+
+<S001:A> bo5<gloss = "Negation"> lah3<gloss = "Sentence terminal"> he1<gloss = "that:Demonstrative"> m5<gloss = "Negation"> bian2<gloss = "unneccessary to:Auxiliary"> koh5<gloss = "?"> pak8<gloss = "tie:Verb"> e5<gloss = "Attributive marker"> lah3<gloss = "Sentence terminal"> to2<gloss = "furthermore:Predicate modifier"> chhong3<gloss = "do:Verb"> chhiu2<gloss = "hand:Noun"> lak8<gloss = "seize:Verb"> khng3<gloss = "put:Verb"> nia7<gloss = "only:Post clause modifier"> lah3<gloss = "Sentence terminal">
+   "No. It didn't have to be tied up. We just held it up manually."
+
+<S001:A> kah4<gloss = "accompany, go along with:Verb"> khng3<gloss = "put:Verb"> le7<gloss = "Progressive marker"> a2ne1<gloss = "in this manner:Predicate modifier"> teN7<gloss = "strain:Verb"> khng3<gloss = "put:Verb"> le7<gloss = "Progressive marker"> a2<gloss = "Filler"> siak8siak8siak8<gloss = "thresh:Verb"> le7<gloss = "Progressive marker"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> koh4<gloss = "furthermore:Predicate modifier"> chit4<gloss = "this:Determiner"> le5<gloss = "Classifier"> teN7<gloss = "strain:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> chit4<gloss = "this:Determiner"> le5<gloss = "Classifier"> chhiu2<gloss = "hand:Noun"> to2<gloss = "then:Clause connector"> koh5<gloss = "furthermore:Predicate modifier"> kah4<gloss = "accompany, go along with:Verb"> tian2<gloss = "spread:Verb"> khui1<gloss = "open:Verb"> peng2<gloss = "turn over:Verb"> khui1<gloss = "open:Verb">
+   "Put it there like this, hold it tight, thresh, and spread it by hand."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> peng2<gloss = "turn over:Verb"> khui1<gloss = "open:Verb"> koh4<gloss = "furthermore:Predicate modifier"> lai5<gloss = "come:Verb"> tiong7<gloss = "anew:Predicate modifier"> koh4<gloss = "furthermore:Predicate modifier"> lak8<gloss = "seize:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> koh4<gloss = "furthermore:Predicate modifier"> tiong7<gloss = "anew:Predicate modifier"> koh4<gloss = "furthermore:Predicate modifier"> siak8<gloss = "thresh:Verb">
+   "Turn it over, hold it up, and thresh the rice grains."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> khng3<gloss = "put:Verb"> le7<gloss = "Progressive marker"> siak8thang2<gloss = "threshing barrel:Noun"> e5<gloss = "Attributive marker"> to2<gloss = "then:Clause connector"> koh4<gloss = "accompany, go along with:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> koh4<gloss = "accompany, go along with:Verb"> siak8<gloss = "thresh Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "In the barrel, it had to be threshed again."
+
+<S001:A> he1<gloss = "that:Demonstrative"> siak8<gloss = "thresh:Verb"> ho7<gloss = "give:Verb"> chheng4khi2<gloss = "clean:Stative verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal"> ai3<gloss = "need to:Verb"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> nng7<gloss = "two:Number"> saN1<gloss = "three:Number"> pian3<gloss = "Classifier"> chiah4<gloss = "then:Clause connector"> e7<gloss = "can possibly, will:Verb"> chheng4khi3<gloss = "clean:Stative verb">
+   "Threshing the rice grains thoroughly. All the grains dropped after 2 or 3 times of threshing."
+
+<S001:B> chia1<gloss = "then:Clause connector"> chong8<gloss = "all together:Predicate modifier"> cho3<gloss = "make, do:Verb"> liau8<gloss = "finish up:Post verb modifier"> liau2au7<gloss = "after:Clause connector"> le7<gloss = "Filler">
+   "How about after all these?"
+
+<S001:A> a2<gloss = "Filler"> chia1<gloss = "then:Clause connector"> cho3<gloss = "make, do:Verb"> liau2<gloss = "finish up:Post verb modifier"> liau2au7<gloss = "after:Clause connector"> to2<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> to2<gloss = "then:Clause connector"> tiu7a1<gloss = "rice:Noun"> koah7<gloss = "cut:Verb"> liau2au7<gloss = after:Clause connector"> to2<gloss = "then:Clause connector"> khai1si2<gloss = "start, begin:Verb"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> le5<gloss = "plow:Verb"> chhan5<gloss = "rice paddy:Noun">
+   "After these were done, as I told you, we started tilling the land."
+
+<S001:A> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> koh4<gloss = "accompany, go along with:Verb"> peng2<gloss = "turn over:Verb"> au7<gloss = "next:Prefix"> tang4<gloss = "year:Noun">
+   "?"
+
+   "Didn't you have to dry the rice by leaving it under the sun? I remember in earlier days..."
+<S001:A> a2<gloss = "Filler"> li8<gloss = "you:2nd Pronoun SG"> m5<gloss = "Negation"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> koh4<gloss = "accompany, go along with:Verb"> phak8<gloss = "dry in the sun:Verb"> goa2<gloss = "I:1st Pronoun SG"> e7<gloss = "be able to:Auxiliary"> ki2li8<gloss = "remember:Verb"> ko1cha8<gloss = "ancient time:Time noun">
+
+<S001:A> hoN1<gloss = "Filler"> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> phak8<gloss = "dry in the sun:Verb"> chhek4a1<gloss = "dry rice:Noun"> he1<gloss = "that:Demonstrative"> si7<gloss = "is:Copula"> li2<gloss = "you:2nd Pronoun SG"> to2<gloss = "then:Clause connector"> che1<gloss = "this:Determiner"> to2<gloss = "then:Clause connector"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> taN3<gloss = "carry (on a shoulder pole):Verb"> tng2<gloss = "turn:Verb"> lai5<gloss = "come:Verb"> ah2<gloss = "Sentence final particle">
+   "Oh. As for drying the harvested rice, you have to carry it back."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> he1<gloss = "that:Demonstrative"> si7<gloss = "is:Copula"> ai3<gloss = "need to:Verb"> chhut4<gloss = "come out:Verb"> thang2<gloss = "barrel:Noun"> e5<gloss = "Attributive marker"> si5<gloss = "time:Time noun"> hoN1<gloss = "Filler">
+   "When taking it out from the barrel..."
+
+<S001:A> u5<gloss = "have:Verb"> e5<gloss = "Attributive marker"> to2<gloss = "then:Clause connector"> khi3<gloss = "go:Verb"> koah8<gloss = "cut:Verb"> ah2<gloss = "Sentence final particle"> m1<gloss = "Question tag"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> he1<gloss = "that:Demonstrative"> beh4<gloss = "want, wish:Verb"> chhit4<gloss = "?"> he1<gloss = "that:Demonstrative"> thang2<gloss = "barre:Noun"> tiN7<gloss = "full:Stative verb"> pho5<gloss = "raise:Verb"> bo5<gloss = "Negation"> hoat5<gloss = "way, method:Noun"> e5<gloss = "Attributive marker"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> peng4<gloss = "turn over:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb">
+   "Some went for harvesting. When the barrel was full and there was no way to pull it, it was time to turn it over."
+
+<S001:A> he1<gloss = "that:Demonstrative"> thang2tiu1<gloss = "ladder of the barrel:Noun"> giah8<gloss = "lift:Verb"> au2<gloss = "fold:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> chhong3<gloss = "do:Verb"> chhia1ki2<gloss = "(?) machine:Noun"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> put4<gloss = "shovel:Verb">
+   "Folding up the ladder and shoveling with a (?)."
+
+<S001:A> put4<gloss ="shovel:Verb"> che1<gloss = "this:Determiner"> chhek4a1<gloss = "dry rice:Noun"> put4<gloss = "shovel:Verb"> ho7<gloss = "give:Verb"> tiN7<gloss = "full:Stative verb"> put4<gloss = "shovel:Verb"> ho7<gloss = "give:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> bi2loa5<gloss = "rice miller:Noun (?)"> hia1<gloss = "there:Place noun">
+   Shoveling the harvested rice into the (?) until it was full."
+
+<S001:A> beh4<gloss = "want, wish:Verb"> khah4cha2<gloss = "ancient time:Time noun"> a2<gloss = "Filler"> u5<gloss = "have:Verb"> lang5<gloss = "person:n"> khah4<gloss = "Comparative marker"> u5<gloss = "have:Verb"> chiN15<gloss = "money:Noun"> e5<gloss = "Attribute marker"> to2<gloss = "then:Clause connector"> chhong3<gloss = "do:Verb"> le5a1kak8<gloss = "(?) vehicle:Noun"> kah4<gloss = "accompany, go along with:Verb"> hit4<gloss = "that:Determiner"> lo5<gloss = "Classifier"> put4<gloss = "shovel:Verb"> ho7<gloss = "give:Verb"> kui1<gloss = "complete, whole:Determiner"> pau1<gloss = "Classifier"> hoN1<gloss = "Filler"> le7<gloss = "Progressive marker"> thoa1<gloss = "pull:Verb"> lah3<gloss = "Sentence terminal">
+   "Richer people in earlier days made use of (?) to carry the rice."
+
+<S001:A> a2<gloss = "Filler"> na7<gloss = "if:Clause conncetor"> bo5<gloss = "Negation"> to1-so3<gloss = "majority:Noun"> na7<gloss = "if:Clause connector"> pang3phoan7<gloss = "recruit:Noun"> si7<gloss = "is:Copula"> long2<gloss = "all:Predicate modifier"> koh5<gloss = "?"> taN<gloss = "carry (with a shoulder pole):Verb"> lah3<gloss = "Sentence terminal">
+   "Otherwise, people recruited helpers and carried it home."
+
+<S001:A> to2<gloss = "then:Clause connector"> kin4a1<gloss = "today:Time noun"> liN2<gloss = "you:2nd Pronoun PL"> nng7<gloss = "two:Number"> e5<gloss = "Classifier"> ti7<gloss = "Preposition"> chia1<gloss = "here:Place noun"> siak8<gloss = "thresh:Verb"> chim2ma2<gloss = "now:Time word"> tioh8<gloss = "be someone's turn:Verb"> li2<gloss = "you:2nd Pronoun SG"> taN3<gloss = "carry (with a shoulder pole):Verb"> au7<gloss = "next:Prefix"> hoe5<gloss = "time:Classifier"> chim2ma2<gloss = "now:Time wordx"> na7<gloss = "if:Clause connector"> bi2ka2<gloss = "rice polishing mill:Noun"> to2<gloss = "then:Clause connector"> oaN7<gloss = "change:Verb"> iN1<gloss = "they:3rd Pronoun PL"> iN1<gloss = "they:3rd Pronoun PL"> nng7<gloss = "two:Number"> e5<gloss = "Classifier"> taN3<gloss = "carry (with a shoulder pole):Verb"> a2<gloss = "Filler"> iN1<gloss = "they:3rd Pronoun PL"> nng7<gloss = "two:Number"> e5<gloss = "Classifier"> chim2ma2<gloss = "now:Time word"> na7<gloss = "if:Clause connector"> a2<gloss = "Filler"> tit4tit4<gloss = "keep (doing something):Predicate modifier"> that4<gloss = "stop up:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> tit4tit4<gloss = "keep (doing something):Predicate modifier"> that4<gloss = "stop up:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> to2<gloss = "then:Clause connector"> tioh8<gloss = "correct:Stative verb"> lah3<gloss = "Sentence terminal">
+   "Today you two threshed here. And it was your turn to carry the rice. Next time...(?)..., it was their turn. Everybody took turns. That's it."
+
+<S001:A> ai3<gloss = "need to:Verb"> taN3<gloss = "carry (with a shoulder pole) Verb"> tng2<gloss = "return:Verb"> lai5<gloss = "come:Verb"> koh5<gloss = "?"> taN3<gloss = "carry (with a shoulder pole) Verb"> tng2<gloss = "return:Verb"> lai5<gloss = "come:Verb"> chhu3<gloss = "house:Noun"> e2<gloss = "inside:Place suffix">
+   "It had to be carried back...carried home."
+
+<S001:A> o1<gloss = "Filler"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> taN3<gloss = "carry (with a shoulder pole):Verb"> chin4<gloss = "very:Intensifier"> hng7<gloss = "far:Stative verb"> a2<gloss = "Filler"> khah4<gloss = "early:Stative verb"> cha2<gloss = "early:Stative verb"> long2<gloss = "all:Predicate modifier"> taN3<gloss = "carry (with a shoulder pole):Verb"> long2<gloss = "all:Predicate modifier"> kui2a2<gloss = "several:Noun"> pah4<gloss = "hundred:Number"> bi2<gloss = "meter:Noun"> hng7<gloss = "far:Stative verb"> ah2<gloss = "Sentence final particle">
+   "In earlier days, it was a long distance to carry the rice back. It was about hundreds meters away."
+
+<S001:A> goa2<gloss = "I:1st Pronoun SG"> to2<gloss = "then:Clause connector"> bat4<gloss = "have (experienced):Auxiliary"> ti7<gloss = "Preposition"> he1<gloss = "there:Place noun"> ti7<gloss = "Preposition"> he1<gloss = "there:Place noun"> chun3thau5<gloss = "Place name"> hit4<gloss = "that:Determiner"> piN1<gloss = "side:Place noun">
+   "I was once was at 'Chun Thau' there..."
+
+<S001:B> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> siak8<gloss = "thresh:Verb"> liau7<gloss = "finish up:Post verb modifier"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative">
+   "Those that were threshed..."
+
+<S001:A> siak8<gloss = "thresh:Verb"> liau7<gloss = "finish up:Post verb modifier"> e5<gloss = "Attributive marker"> chhek4a1<gloss = "dry rice:Noun"> ai3<gloss = "need to:Verb"> taN3<gloss = "carry (with a shoulder pole):Verb"> tng7<gloss = "return:Verb"> lai5<gloss = "come:Verb"> koh5<gloss = "?"> taN3<gloss = "carry (with a shoulder pole):Verb"> tng7<gloss = "return:Verb"> lai5<gloss = "come:Verb"> to2<gloss = "then:Clause connector"> to2<gloss = "then:Clause connector"> ti7<gloss = "Preposition"> mng5<gloss = "door:Noun"> khau2<gloss = "mouth:Noun"> teng5<gloss = "yard:Noun"> phak8<gloss = "dry in the sun:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> he1<gloss = "that:Demonstrative"> ah2<gloss = "Sentence final particle">
+   "The threshing the rice, we carried the rice back to the yard of the house."
+
+<S001:B> goa2<gloss = "I:1st Pronoun SG"> e7<gloss = "be able to:Auxiliary">  goa2<gloss = "I:1st Pronoun SG"> e7<gloss= be able to:Auxiliary"> ki3li2<gloss = "remember:Verb"> goa2<gloss = "I:1st Pronoun SG"> se3han3<gloss = "young:Stative verb"> khoaN8<gloss = "see, look:Verb"> lang5<gloss = "person:Noun"> nng7<gloss = "two:Number">
+   "I remember I saw people doing that when I was a kid."
+
+<S001:A> u5<gloss = "have:Verb"> lah3<gloss = "Sentence terminal"> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> to2<gloss = "then:Clause connector"> chhek4a1 "dry rice:Noun"> long2<gloss = "all:Predicate modifier"> seN1seng5<gloss = "naturally:Predicate modifier"> long2<gloss = "all:Predicate modifier"> ai3<gloss = "need to:Verb"> taN3<gloss = "carry (with a shoulder pole):Verb"> taN3<gloss = "carry (with a shoulder pole):Verb"> lai5<gloss = "come:Verb"> chhu3<gloss = "house:Noun"> e2<gloss = "inside:Suffix"> phak8<gloss = "dry in the sun:Verb"> li2<gloss = "you:2nd Pronoun SG"> beh4<gloss = "want, wish:Verb"> he1<gloss = "that:Demonstrative">
+   "Yes. There was. It was a sure thing that the rice was carried home and dried out."
+
+<S001:B> chhek4a1<gloss="dry rice:Noun">
+   "dry rice"
+
+<S001:A> m5<gloss = "Negation"> si7<gloss = "is:Copula"> chhiuN1<gloss = "it looks like:Sentence modifier"> chim2ma2<gloss = "now:Time word"> chim2ma2<gloss = "now:Time word"> lan2<gloss = "we:1st Pronoun PL inclusive"> ?<gloss = > taN3taN3<gloss = "carry (with a shoulder pole) :Verb"> khi3<gloss = "go:Verb"> kah4<gloss = "reach:Verb"> he1<gloss = "that:Demonstrative"> siaN1mih8<gloss = "what:Question word"> liong5si7kiok8<gloss = "Food Bureau:Pronoun"> thong2ti7<gloss = "rule, govern:Verb"> e5<gloss = "Attributive marker"> lo3<gloss = "Filler"> hoN1<gloss = "Filler">
+   "It was not like what it is now. Now we...carried the rice to...what is it called?...governed by Grain Bureau."
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> long2<gloss = "all:Predicate modifierx"> khi3<gloss = "go:Verb"> ai3<gloss = "need to:Verb"> khi3<gloss = "go:Verb"> hia1<gloss = "there:Place noun"> kau1<gloss = "hand over:Verb"> ah2<gloss = "Sentence final Particle"> khi3<gloss = "go:Verb"> hia1<gloss = "there:Place nounc"> m5<gloss = "Negation"> bian2<gloss = "unnecessary to:Auxiliary"> phak8<gloss = "dry in the sun:Verb"> m5<gloss = "Negation"> bian2<gloss = "unnecessary to:Auxiliary"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comparative marker"> u5<gloss = "have:Verb"> chui2hun7<gloss = "moisture:Noun"> a2<gloss = "Filler"> che1<gloss = "this:Determiner"> i2chian5<gloss = "before:Time word"> bo5<gloss = "Negation"> ah2<gloss = "Sentence final Particle">
+   "We had to go there and handed in the rice. There was no need to dry the rice grains if we handed it over there. We didn't have this before."
+
+<S001:B> hoN1<gloss= "Filler"> a2<gloss = "Filler"> chim2ma2<gloss = "now:Time word"> li2<gloss = "you:2nd Pronoun SG"> na7<gloss = "if:Clause connector"> phak8<gloss = "dry in the sun:Verb"> liau8<gloss = "finish up:Post verb modifier"> phak8<gloss = "dry in the sun:Verb"> ta8<gloss = "dry:Stative verb"> liau2au7<gloss = "finish up:Post verb modifier"> a2<gloss = "Filler"> koh4<gloss = "furthermore:Predicate modifier"> lai5<gloss = "come:Verb"> beh4<gloss = "want, wish:Verb"> chhong3<gloss = "do:Verb"> siaN1<gloss = "what:Noun modifier">
+   "I see. Now after your dried the rice, what's next?"<gloss = "Filler">
+
+<S001:A> hm1<gloss = "Filler"> a2<gloss = "Filler"> phak8<gloss = "dry in the sun:Verb"> ta1<gloss = "dry:Stative verb"> li2<gloss = "you:2nd Pronoun SG"> to2<gloss = "then:Clause connector"> cho3<gloss = "make, do:Verb"> chhan5<gloss = "rice paddy:Noun"> phak8<gloss = "dry in the sun:Verb"> ta1<gloss = "dry:Stative verb"> to2<gloss = "then:Clause connector"> kah4<gloss = "then:Clause connector"> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> ai3<gloss = "need to:Verb"> hoan4<gloss = "turn:Verb"> koe2<gloss = "pass through:Verb"> te7ji5<gloss = "second:Ordinal number"> tang4<gloss = "year:Noun"> m1<gloss = "Question tag">
+   "After drying the rice grains, as I told you, it was time for the second period."
+
+<S001:B> m5<gloss = "Negation"> si7<gloss = "is:Copula"> ah2<gloss = "Sentence final particle"> goa2<gloss = "I:1st Pronoun SG"> kong8<gloss = "say,tell, talk:Verb"> hia8<gloss = "there:Place noun"> e5<gloss = "Attributive marker"> chhek4a8<gloss = "dry rice:Noun"> a2<gloss = "Filler"> hia1<gloss = "there:Place noun"> e5<gloss = "Attributive marker"> chhek4a1<gloss = "dry rice:Noun">
+   "No. I mean the rice grains."
+
+<S001:A> a2<gloss = "Filler"> chhek4a1<gloss = "dry rice:Noun"> ai3<gloss = "need to:Verb"> ko2<gloss = "shake:Verb"> ah2<gloss = "Sentence final Particle">
+   "Then it's rice milling."
+
+<S001:A> na7<gloss = "if:Clause connector"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> ka1ki7<gloss = "-self:Pronoun suffix"> phak8<gloss = "dry in the sun:Verb"> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> ko2<gloss = "shake:Verb"> to2<gloss = "then:Clause connector"> chhong3<gloss = "do:Verb"> he1<gloss = "that:Demonstrative"> hong4ko2<gloss = "fanning mill:Noun">
+   "In earlier days, if we dried the rice ourselves, we had to use the rice milling machine."
+
+<S001:A> na7<gloss = "if:Clause connector"> phak8<gloss = "dry in the sun:Verb"> ta1<gloss = "dry:Verb"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> ko2<gloss = "shake:Verb"> hoN1<gloss = "Filler"> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> koah8<gloss = "cut:Verb"> chhek4a1<gloss = "dry rice:Noun"> chin4<gloss = "very:Intensifier"> kho2lian5<gloss = "miserable:Stative verb">
+   "After drying the rice, we did the rice milling. Oh. It was miserable to do the milling."
+
+<S001:B> heN1<gloss= "Filler">
+   "yes"
+
+<S001:A> kah4<gloss = "accompany, go along with:Verb"> liN1<gloss = "you:2nd Pronoun PL"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> chim2ma1<gloss = "now:Time word"> he1<gloss = "that:Demonstrative"> tng3<gloss = "return:Verb"> khi3<gloss = "go:Verb"> he1<gloss = "that:Demonstrative"> pek4kong2a1<gloss = "uncle:Noun"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> ah2<gloss = "Sentence final particle">
+   "And now your uncle who just passed away..."
+
+<S001:B> hm1<gloss = "Filler">
+   "yes"
+
+<S001:A> he1<gloss = "that:Demonstrative"> kah4<gloss = "accompany, go along with:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> hoN1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> a2pek8<gloss = "uncle:Noun"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> o1<gloss = "Filler">
+   "With the uncle, at that time, oh."
+
+<S001:A> i1<gloss = "he:3rd Pronoun SG"> he1<gloss = "that:Demonstrative"> hoN1<gloss = "Filler"> cho3<gloss = "make, do:Verb"> gin2a1<gloss = "child:Noun"> i1<gloss = "he:3rd Pronoun SG"> chiah4<gloss = "only:Clause connector"> ke1<gloss = "more:Predicate modifier"> goa2<gloss = "I:1st Pronoun SG"> saN1<gloss = "three:Number"> hoe3<gloss = "years old:Measure word"> m1<gloss = "Question tag">
+   "He...as a kid, he was only three years older than me."
+
+<S001:A> a2<gloss = "Filler"> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> peng5tong4<gloss = "Place name"> hit4<gloss = "that:Determiner"> le5<gloss = "Classifier"> lah3<gloss = "Sentence terminal"> kah4<gloss = "accompany, go along with:Verb"> hit4<gloss = "that:Determiner"> le5<gloss = "Classifier"> ke3<gloss = "marry:Verb"> tam5a1khi5<gloss = "Place name"> hit4<gloss = "that:Determiner"> le5<gloss = "Classifier"> a2ko1<gloss = "aunt:Noun"> ah2<gloss = "Sentence final particle">
+   "At that time, the one in Peng Dong, the aunt who married and moved to tamakhi."
+
+<S001:A> a2<gloss = "Filler"> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> i1<gloss = "she:3rd Pronoun SG"> to2<gloss = "then:Clause connector"> khah4<gloss = "Comapartive marker"> se3han3<gloss = "young:Stative verb"> lan2<gloss = "we:1st Pronoun PL inclusive"> si7<gloss = "is:Copula"> chhan5<gloss = "rice paddy:Noun"> cho3<gloss = "make, do:Verb"> che3<gloss = "do:Verb"> goaN2<gloss = "I:1st Pronoun SG"> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> hap8<gloss = "bring together:Verb"> khng4<gloss = "put:Verb"> e5<gloss = "Attributive marker"> hoN1<gloss = "Filler"> toa7<gloss = "large:Stative verb"> ke1hoe4lang5<gloss = "family:Noun"> chhan5<gloss = "rice paddy:Noun"> cho3<gloss = "make, do:Verb"> chiaN5<gloss = "very:Intensifier"> che7<gloss = "many, much:Stative verb">
+   "At that time, she was younger. We did a lot of farming. At that time, we were a big family and we did a lot of farming."
+
+<S001:A> a2<gloss = "Filler"> he1<gloss = "that:Demonstrative"> niau1a1<gloss = "cat:Noun"> ah2<gloss = "Sentence final particle"> e7<gloss = "an possibly, will:Verb"> siau3<gloss = "(cat) in heat):Stative verb"> ah2<gloss = "Sentence final particle">
+   "The cat was in heat."
+
+<S001:A> he1<gloss = "that:Demonstrative"> naiu1<gloss = "cat:Noun"> le7<gloss = "Progressive marker"> siau3<gloss = "(cat) in heat:Stative verb"> a2ne1<gloss = "in this manner:Predicate modifier"> ai1oa1oa1<gloss = "Onomatopoeia"> a2ne1<gloss = "in this manner:Predicate modifier"> ai1ai1<gloss = "Onomatopoeia"> kio3<gloss = "make a sound:Verb"> a2ne1<gloss = "in this manner:Predicate modifier"> iauN1iauN1iauN kiau3<gloss = "Onomatopoeia">
+   "The female cat was in heat and screaming all the time."
+
+<S001:A> a2<gloss = "Filler"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> lang5<gloss = "person:Noun"> a2<gloss = "Filler"> long2<gloss = "all:Predicate modifier"> tiam2<gloss = "light (a fire):Verb"> he1<gloss = "that:Demonstrative"> chhiu2kia1<gloss = "kerosene lamp"> am3mi5moN1<gloss = "dark:Stative verb"> le7<gloss = "Progressive marker"> 
+   "In earlier days, people just lighted up a kerosene lamp and it was very dark."
+ 
+<S001:A> "a2"<gloss = "Clause connector"> to2<gloss = "then:Clause connector"> kah4-lang5<gloss = "kah4-accompany, go along with:Verb> lang5<gloss= "person:Noun"> io5<gloss = "rock:Verb"> gin2a2<gloss = "child:Noun"> le7<gloss = "Progressive marker"> a2<gloss = "Filler"> si7<gloss = "(speech error)"> alu7bu2a1<gloss = "mother:Noun"> lau7pe7a1<gloss = "father:Noun"> long2<gloss = "all:Predicate modifier"> ai3<gloss = "need to:Verb"> ko2<gloss = "take care of:Verb"> chhek4a1<gloss = "dry rice:Noun"> ai3<gloss = "need to:Verb"> pe7<gloss = "plow:Verb"> chhek4a1<gloss = "dry rice:Noun">
+   "We had to take care of the younger kids. My parents had to do the rice milling and harrowing the rice."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> a2<gloss = "Filler"> lan2<gloss = "we:1st Pronoun PL inclusive"> gin2a2<gloss = "child:Noun"> be7hiau3<gloss = "not know how to:Auxiliary"> le7<gloss = "Progressive marker"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> toe7<gloss = "Preposition"> hia1<gloss = "there:Place noun"> io5<gloss = "rock:Verb"> gin2a1<gloss = "child:Noun"> ah2<gloss = "Sentence final Particle"> a2<gloss = "Filler"> am3si5a1<gloss = "night:Noun"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> tiam5<gloss = "light (a fire):Verb"> he1<gloss = "that:Demonstrative"> chhiu2kia1a1<gloss = "kerosene lamp"> hoN1<gloss = "Filler"> tiam5<gloss = "light (a fire):Verb"> hit4<gloss = "that:Determiner"> lo5<gloss = "Classifier"> hit4<gloss = "that:Determiner"> lo5<gloss = "Classifier"> hoan4aiu5<gloss = "kerosene:Noun">
+   "We, as kids, were not capable of doing that. So we had to take care of the younger kids. In earlier days, we lighted up the kerosene lamp, the kerosene."
+
+<S001:A> oa1<gloss = "Filler"> he1<gloss = "that:Demonstrative"> chiaN5<gloss = "very:Intensifier"> am3<gloss = "dark:Stative verb"> ah2<gloss = "Sentence final particle"> a2<gloss = "Filler"> hit4<gloss = "that:Determiner"> lo5<gloss = "Classifier"> taN1<gloss = "now:Sentence modifier (?)"> chim2ma2<gloss = "now:Time word"> to2<gloss = "then:Clause connector"> bo5<gloss = "Negation"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> nng7<gloss = "two:Number"> chek4<gloss = "Watt:Noun"> e5<gloss = "Attributive marker"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> am3mi5moN1<gloss = "dark:Stative verb"> a2<gloss = "Filler"> beh4<gloss = "want, wish:Verb"> kiaN1<gloss = "be afraid:Verb"> si3<gloss = "death:Noun">
+   "ah. It was very dark. Now there was no bulb. It was so dark and we were scared to death."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> he1<gloss = "that:Demonstrative"> niau1a1<gloss = "cat:Noun"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> siau3<gloss = "in heat:Verb"> lok8<gloss = "?"> a2<gloss = "Filler"> be4h<gloss = "can possibly, will:Verb"> kiaN1<gloss = "be afraid:Verb"> si3<gloss = "death:Noun">
+   "When the cat was in heat, we got scared."
+
+<S001:A> chia1<gloss = "only:Clause connector"> hit4<gloss = "that:Determiner"> loe5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> io5na5<gloss = "cradle:Noun"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> io5<gloss = "rock:Verb"> lok8<gloss="fall:Verb"> khi3<gloss = "go:Verb"> hoN1<gloss = "Filler"> a2<gloss = "Filler"> lu2<gloss = "the more...the -er"> giu2<gloss = "pull:Verb"> chhong3<gloss = "do:Verb"> he1<gloss = "that:Demonstrative"> aiN7kin4<gloss = "cloth:Noun"> pak8<gloss = "tie:Verb"> le7<gloss = "Progressive marker"> a2<gloss = "Filler"> lang5<gloss = "person:Noun"> bi2<gloss = "hide:Verb"> to2<gloss = "Preposition"> bin5chhng5<gloss = "bed:Noun"> teng2<gloss = "top:Suffix"> hoN1<gloss = "Filler"> chhong3<gloss = "do:Verb"> he1<gloss = "that:Demx"> a2ne1<gloss = "in this manner:Predicate modifier"> lu2<gloss = "the more...-er"> giu2<gloss = "pull:Verb"> lu2<gloss = "the more...-er"> oa2<gloss = "close, near:Stative verb"> lai5<gloss = "come:Verb">
+   "It was that...when we rocked the cradle...the more we pulled...tied with a cloth. We hid on the bed and the more we pulled, the closer it was."
+
+<S001:A> a2<gloss ="Clause connector"> o1<gloss = "Filler"> sit8chai7<gloss = "actually:Sentence modifier"> u5<gloss = "have:Verb"> kau3<gloss = "sufficiency:Noun object of 'u5' and 'bo5'"> kho2lian5<gloss = "miserable:Stative verb">
+   "Ah. It was really miserable."
+
+<S001:A> tan2<gloss = "wait:Verb"> to2<gloss = "then:Clause connector"> oaN7<gloss = "change:Verb"> li2<gloss = "you:2nd Pronoun SG"> lok8 khi3<gloss = "lok8:Verb   khi3-go:Verb"> he1<gloss = "that:Demonstrative"> niau1a1<gloss = "cat:Noun"> to2<gloss = "then:Clause connector"> a2<gloss = "Filler"> iauN1iauN1<gloss = "Onomatopoeia"> kiau3<gloss = "make a sound:Verb"> ah2<gloss = "Sentence final particle"> oaN1<gloss = "?"> beh4<gloss = "want, wish:Verb"> oaN1<gloss = "?"> beh4<gloss = "want, wish:Verb"> kiaN1<gloss = "be afraid:Verb"> si3<gloss = "deatrh:Noun"> e5<gloss = "Attributive marker">
+   "Waiting for your turn to get down. The cat was screaming and it was so scary."
+
+<S001:A> he1<gloss = "that:Demonstrative"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> he1<gloss = "that:Demonstrative"> chhu3<gloss = "house:Noun"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> ku7<gloss = "old:Stative verb"> chhu3<gloss = "house:Noun"> u5<gloss = "have:Verb"> he1<gloss = "that:Demonstrative"> o1<gloss = "Filler"> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> li2<gloss = "you:2nd Pronoun SG"> ai3<gloss = "need to:Verb"> u5<gloss = "have:Verb"> lang5<gloss = "person:Noun"> he1<gloss = "that:Demonstrative"> au7piah4<gloss = "back:Place noun"> keng4<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> ah2<gloss = "Sentence final particle"> am3mi5moN1<gloss = "dark:Stative verb">
+   "In earlier days, the old house, that one. The room at the back...it was dark."
+
+<S001:A> a2<gloss = "Filler"> bo5<gloss = "Negation"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> he1<gloss = "that:Demonstrative"> loe5<gloss = "Classifier"> e5<gloss = "Attributive marker"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> long2<gloss = "all:Predicate modifier"> tiam5<gloss = "light (a fire):Verb"> hoan4a1iu5<gloss = "kerosene"> tiam5<gloss = "light (a fire):Verb"> he1<gloss = "that:Determiner"> le5<gloss = "Classifier"> iu5<gloss = "grease, oil:Noun"> chhong3<gloss = "do:Verb"> chit8<gloss = "one:Number"> le5<gloss = "Classifier">
+   "Without anything like...in earlier days, we used kerosene to light the room."
+
+<S001:B> hoan4a1iu5<gloss = "kerosene:Noun"> o1<gloss = "Filler">
+   "Kerosene?"
+
+<S001:A> hio2a1<gloss = "yes"> chio8iu5<gloss = "petroleum"> lah3<gloss = "Sentence terminal"> chio8iu5<gloss = "petroleum"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> si7<gloss = "is:Copula"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> siong7<gloss = "most:Intensifier"> bai2<gloss = "bad:Stative verb"> e5<gloss = "Attributive"> m5<gloss = "Negation"> si7<gloss = "is:Copula"> chhiuN1<gloss = "it looks like:Sentence modifier"> chim2ma2<gloss = "now:Time word"> chit4<gloss = "this:Determiner"> le5<gloss = "Classifier"> khi3iu5<gloss = "gasoline:Noun"> kong2<gloss = "say,tell, talk:Verb">
+   "Yes. Kerosene. The worst kind. It was not like the gasoline now."
+
+<S001:B> che1<gloss = "this:Determiner"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> kong2<gloss = "say,tell, talk:Verb"> hoan4a1iu5<gloss = "kerosene:Noun">
+   "It was called kerosene in earlier times."
+
+<S001:A> heN1<gloss = "Filler"> lah3<gloss = "Sentence terminal"> khoaN3<gloss = "see, watch, look:Verb"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> hoan4a1iu5<gloss = "kerosene:Noun"> lah3<gloss = "Sentence terminal"> he1<gloss = "that:Demonstrative"> ho7<gloss = "give a name to:Verb"> cho3<gloss = "make, do:Verb"> hoan4a1iu5<gloss = "kerosene:Noun"> lah3<gloss = "Sentence terminal">
+   "Yes. It was called kerosene. It was called kerosene."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> a2<gloss = "Filler"> to2<gloss = "then:Clause connector"> kah4<gloss = "accompany, go along with:Verb"> li2<gloss = "you:2nd Pronoun SG"> kong2<gloss = "say,tell, talk:Verb"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> ko2<gloss = "shake:Verb"> m1<gloss = "Question tag"> a2<gloss = "Filler"> ko2ko2<gloss = "shake:Verb"> le7<gloss = "Progressive marker"> a2<gloss = "Filler"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> toa7<gloss = "Preposition"> hia1<gloss = "there:Place noun"> pe5<gloss = "plow:Verb">
+   "As I told you, rice milling had to be done. Afer milling, one person had to do the harrowing."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> chit8<gloss = "one:Number"> a2<gloss = "Filler"> chit8<gloss = "one:Number"> le5<gloss = "Classifier"> toe7<gloss = "Preposition"> hit4<gloss = "that:Determiner"> piN1<gloss = "side:Place noun"> po3<gloss = "transplant rice:Verb"> che1<gloss = "this:Determiner"> khia2<gloss = "stand:Verb"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> beh4<gloss = "want, wish:Verb"> ko2<gloss = "shake:Verb"> e5<gloss = "Attributive marker"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> phaN5<gloss = "hold and carry:Verb"> khi2<gloss="rise:Verb"> lai5<gloss = "come:Verb"> ti7<gloss = "Preposition"> bin2<gloss = "face:Noun"> tin2<gloss = "top:Suffix"> koe3<gloss = "Pre-verb particle"> he1<gloss = "that:Demonstrative"> le5<gloss = "Classifier"> lau5<gloss = "flow:Verb"> ko3<gloss = "over:Post verb modifier"> lai5<gloss = "come:Verb">
+   "The other at that side. Those that had not been milled had to be moved to the top and (?)."
+
+<S001:A> a2<gloss = "Filler"> chit4<gloss = "this:Determiner"> pin1<gloss = "side:Place noun"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> pe5<gloss = "plow:Verb"> pe5<gloss = "plow:Verb"> ho7<gloss = "give:Verb"> kui2<gloss = "complete, whole:Determiner"> tuN1<gloss = "Classifier"> a2<gloss = "Filler"> thiN1kng4chai1a1<gloss = "dawn:Time noun"> chiah4<gloss = "only:Predicate modifier"> kio3<gloss = "call (person) :Verb"> lang5<gloss = "person:Noun"> khoaN3<gloss = "see, watch, look:Verb"> tan2<gloss = "?"> beh4<gloss = "want, wish:Verb"> li2<gloss = "then:Clause connector"> beh4<gloss = "want, wish:Verb"> ho7<gloss = "give:Verb"> ho7<gloss = "give:Verb"> ta2<gloss = "which:Question word"> chit8<gloss = "one:Number"> keng4<gloss = "unit:Measure word"> e5<gloss = "Attributive marker"> bi2ka2<gloss = "rice polishing mill:Noun"> phah4<gloss = "thresh:Verb">
+   "At this side, we piled it up. The next morning...it depended on which rice polishing mill you'd like it to clean your rice."
+
+<S001:B> hoN1<gloss = "Filler">
+   "Is that so?"
+
+<S001:A> a2<gloss = "Filler"> chiah4<gloss = "only:Clause connector"> ko1chiaN5<gloss = "coax:Verb"> i1<gloss = "he:3rd Pronoun SG"> lai5<gloss = "come:Verb"> phah4<gloss = "thresh:Verb"> m1<gloss = "Quesetion tag">
+   "Then we persuaded him to come."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> hit4<gloss = "that:Determiner"> chun7a1<gloss = "time:Time noun"> kha4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> to2<gloss = "then:Clause connector"> ai3<gloss = "need to:Verb"> khi3<gloss = "go:Verb"> kah4<gloss = "kah4-accompany, go along with:Verb> lang5<gloss= person:Noun"> ko1chiaN5<gloss = "coax:Verb"> kong2<gloss = > a2<gloss = "say,tell, talk:Verb"> goa2<gloss = "I:1st Pronoun SG"> goa2<gloss = "I:1st Pronoun SG"> hia1<gloss = "there:Place noun"> thio3<gloss = "?"> li2<gloss = "you:2nd Pronoun SG"> lah3<gloss = "Sentence terminal"> goa2<gloss = "I:1st Pronoun SG"> hia1<gloss = "there:Place noun"> be7<gloss = "sell:Verb"> li2<gloss = "you:2nd Pronoun SG"> lah3<gloss = "Sentence terminal">
+   "In the earlier days, we had to persuaded the mill to buy our rice."
+
+<S001:A> he1<gloss = "that:Demonstrative"> long2<gloss = "all:Predicate modifier"> ma7<gloss = "also:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> a2<gloss = "Filler"> chiah4<gloss = "only:Clause connector"> u5<gloss = "have:Verb"> hoat4to7<gloss = "way, method:Noun"> ah2<gloss = "Sentence final particle">
+   "It was all like that so there was a way."
+
+<S001:A> m5<gloss = "Negation"> si7<gloss = "is:Copula"> kong2<gloss = "say,tell, talk:Verb"> chhiuN1<gloss = "it looks like:Sentence modifier"> chim2ma<gloss = "now:Time word"> oa1<gloss = "Filler"> a2<gloss = "Filler"> chim2ma<gloss = "now:Time word"> long2<gloss = "all:Predicate modifier"> it4teng2<gloss = "certainly:Predicate modifier"> e5<gloss = "be able to:Auxiliary"> chi2teng2<gloss = "assign:Verb"> chi2teng2<gloss = "assign:Verb"> hit4<gloss = "that:Determiner"> lo2<gloss = "Classifier"> e7tang3<gloss = "can:Auxiliary"> hit4<gloss = "that:Determiner"> lo2<gloss = "Classifier"> a2<gloss = "Filler"> khah4<gloss = "Comparative marker"> cha2<gloss = "early:Stative verb"> a2<gloss = "Filler"> bo5<gloss = "Negation"> ah2<gloss = "Sentence final particle">
+   "It was not like what it is now. Now it is always assigned."
+
+<S001:B> heN1<gloss = "Filler">
+   "yes"
+
+<S001:A> khah4<gloss = "Comparative marker marke"> cha2<gloss = "early:Stative verb"> bi2ka2<gloss = "rice polishing mill:Noun"> long2<gloss = "all:Predicate modifier"> a2ne1<gloss = "in this manner:Predicate modifier"> hia1<gloss = "there:Place noun"> chit8<gloss = "one:Number"> keng4<gloss = "unit:Measure word"> khoaN3<gloss = "see, watch, look:Verb"> li2<gloss = "you:2nd Pronoun SG"> beh4<gloss = "want, wish:Verb"> ho7<gloss = "give:Verb"> ta1<gloss = "which:Quesetion word"> phah4<gloss = "thresh:Verb"> ho7<gloss = "give:Verb"> liong5bak8cheng2<gloss = "food bureau:Noun"> phah4<gloss = "thresh:Verb"> a2si7<gloss = "or:Clause connector"> beh4<gloss = "want, wish:Verb"> ho7<gloss = "give:Verb"> hit4<gloss = "that:Determiner"> lo5<gloss = "Classifier"> tao7to2<gloss = "Place name"> phah4<gloss = "thresh:Verb">
+   "In earlier days, it depended on whether you'd like to which rice mill to mill the rice for you."
+
+<S001:A> long2<gloss = "all:Predicate modifier"> e7sai<gloss = "may, it is permissible to:Auxiliary"> li2<gloss = "?"> chu7iu5<gloss = "free, independent:Stative verb"> chu7iu5<gloss = "free, independent:Stative verb"> be7<gloss = "buy:Verb"> e5<gloss = "sell:Verb"> lah3<gloss = "Sentence terminal"> heN1<gloss = "Filler"> lah3<gloss = "Sentence terminal"> si7<gloss = "is:Copula"> a2ne1<gloss = "in this manner:Predicate modifier"> lah3<gloss = "Sentence terminal">
+   "It could be done in any way. It was free trade."
